@@ -338,6 +338,23 @@
       }).join("");
     }
 
+    function renderBodyPara(p) {
+      var t = p.trim();
+      if (t.indexOf("[[IMAGE:") === 0 && t.slice(-2) === "]]" && t.indexOf("|") > 0) {
+        var inner = t.slice(9, -2);
+        var bar = inner.indexOf("|");
+        if (bar > 0) {
+          var src = pxImg(inner.slice(0, bar).trim(), 1200);
+          var cap = inner.slice(bar + 1).trim();
+          if (src && cap) {
+            return '<figure class="inline-img"><img src="' + esc(src) + '" alt="' + esc(cap) +
+              '" loading="lazy"><figcaption>' + esc(cap) + "</figcaption></figure>";
+          }
+        }
+      }
+      return "<p>" + esc(p) + "</p>";
+    }
+
     // Article page override (lets admin edits show on the article itself).
     var art = $("[data-article-slug]");
     if (art) {
@@ -350,7 +367,7 @@
         var heroBox = $(".article-hero", art);
         if (heroBox) heroBox.innerHTML = tileFor(a, 1600);
         var bodyBox = $(".article-body", art);
-        if (bodyBox) bodyBox.innerHTML = dedupDekBody(a).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+        if (bodyBox) bodyBox.innerHTML = dedupDekBody(a).map(renderBodyPara).join("");
         var src = $(".source-box", art);
         if (src) {
           var srcPhrase = a.source.indexOf("The ") === 0 ? "a report by " + esc(a.source) : "a " + esc(a.source) + " report";

@@ -300,6 +300,8 @@ main > .wrap { padding-top: 1.4rem; }
 .article-hero { margin: 1rem 0 1.4rem; }
 .article-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .article-hero .art { aspect-ratio: 16 / 9; }
+.article-body figure.inline-img { margin: 0 0 1.1rem; }
+.article-body figure.inline-img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .article-body { max-width: 760px; }
 .article-body p { font-size: 1.06rem; line-height: 1.7; margin: 0 0 1.1rem; }
 .article-body h2 { font-size: 1.35rem; margin: 1.6rem 0 0.6rem; }
