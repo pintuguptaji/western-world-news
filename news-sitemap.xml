@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Netanyahu offers Eisenkot first turn as prime minister, but unity talks end without a deal</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban.html</loc>
     <news:news>
       <news:publication>
@@ -296,182 +307,6 @@
       </news:publication>
       <news:publication_date>2026-11-27</news:publication_date>
       <news:title>Threat from China looms large over Taiwan’s local elections</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/huw-edwards-gives-first-interviews-since-child-abuse-image.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Huw Edwards gives first interviews since child abuse image conviction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/nhs-boss-warns-of-horrible-spike-in-flu-as-hospital.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>NHS boss warns of &#x27;horrible spike&#x27; in flu as hospital admissions surge</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/spain-s-de-cos-chosen-as-next-ecb-president.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Spain&#x27;s De Cos chosen as next ECB president</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/son-of-myanmar-s-suu-kyi-relieved-by-first-call-in-five.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Son of Myanmar&#x27;s Suu Kyi &#x27;relieved&#x27; by first call in five years, questions military&#x27;s motives</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/reporters-without-borders-demands-suspension-of.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Reporters Without Borders demands suspension of controversial French TV channel CNews</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/marlboro-maker-altria-considering-takeover-bid-for-imperial.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Marlboro maker Altria considering takeover bid for Imperial Brands</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/germany-ig-metall-union-says-deal-reached-with-employers.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Germany: IG Metall union says deal reached with employers</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/freigang-banned-germany-star-to-miss-2027-world-cup.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Freigang banned, Germany star to miss 2027 World Cup</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/net-migration-to-uk-falls-to-lowest-level-since-1997.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Net migration to UK falls to lowest level since 1997 excluding pandemic</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/tui-boss-wants-eu-to-cut-bureaucracy-attract-talent-and.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>TUI boss wants EU to cut bureaucracy, attract talent and expand green energy</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/uk-sent-sri-lankan-refugee-to-eswatini-in-secret-deal-the.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>UK sent Sri Lankan refugee to Eswatini in secret deal, the BBC says</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/injury-hit-psg-drop-first-points-of-champions-league.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Injury-hit PSG drop first points of Champions League campaign against Roma</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/three-iberian-cities-among-ten-most-sought-by-real-estate.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Three Iberian cities among ten most sought by real estate investors in Europe in 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/uk-to-invest-9-5m-in-ukraine-windfarm-to-bolster-war-hit.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>UK to invest £9.5m in Ukraine windfarm to bolster war-hit energy system</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/extreme-weather-threatens-thanksgiving-festivities-in-us.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>Extreme weather threatens Thanksgiving festivities in US</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/uk-papers-six-day-streak-smashes-global-temperature-record.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-26</news:publication_date>
-      <news:title>UK papers: Six-day streak &#x27;smashes&#x27; global temperature record and &#x27;Gord speed&#x27;</news:title>
     </news:news>
   </url>
 </urlset>

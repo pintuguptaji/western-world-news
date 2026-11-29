@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban"
+    "heroSlug": "netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail"
   },
   "breaking": {
-    "text": "Canada's Supreme Court upholds Quebec's Bill 21 religious symbols ban in landmark ruling",
-    "link": "articles/canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban.html"
+    "text": "Netanyahu offers Eisenkot first turn as prime minister, but unity talks end without a deal",
+    "link": "articles/netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail.html"
   },
   "articles": [
+    {
+      "slug": "netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail",
+      "sections": [
+        "world",
+        "politics"
+      ],
+      "section": "world",
+      "headline": "Netanyahu offers Eisenkot first turn as prime minister, but unity talks end without a deal",
+      "dek": "Israel's caretaker prime minister made a dramatic concession to his chief rival on Saturday, offering Gadi Eisenkot the first turn as premier in a rotating unity government, but four hours of talks on Sunday ended without agreement.",
+      "date": "November 29, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness",
+      "body": [
+        "Israel's caretaker Prime Minister Benjamin Netanyahu has offered his chief rival, Gadi Eisenkot, the first turn as prime minister in a rotating unity government, a dramatic concession. But four hours of talks between the two camps on Sunday ended without an agreement, leaving Israel's month-long political deadlock unresolved.",
+        "Netanyahu made the offer on Saturday in a statement and a post on X. \"Given the gravity of the existential danger and the possibility that a government will be formed that lacks the ability to confront it, my responsibility as a leader requires me to set everything aside, including the principle of the largest party, and agree that Gadi Eisenkot will serve first as prime minister, while I will serve as alternate prime minister at the beginning of the term,\" he said.",
+        "Eisenkot, leader of the centrist Yashar party, responded by giving Likud 24 hours to prove it was serious, and invited Netanyahu to immediate talks in Herzliya on Saturday night. He said a detailed proposal had been sent to Netanyahu last Sunday through a secret channel set up at the prime minister's request, and had still received no reply. \"For nearly three weeks, my team and I have been proposing and trying to conduct genuine, good-faith and accelerated negotiations, but we have encountered refusals and evasions,\" Eisenkot said.",
+        "The two sides met on Sunday morning at the Herzliya hotel, as Likud had announced. After four hours they emerged without a deal. In a joint statement, the parties said: \"The latest round of coalition talks... has concluded. The two sides outlined their positions on a range of substantive issues and discussed them in detail. A follow-up meeting will be held.\" No date was given, and no details were released.",
+        "The standoff follows Israel's inconclusive election on October 27, which left neither camp with the 61 seats needed for a majority in the 120-seat Knesset. Netanyahu's bloc of nationalist and ultra-Orthodox parties won 53 seats, while Eisenkot and his presumed partners won 48. Likud took 27 seats, the largest share; Yashar came second with 21. But President Isaac Herzog gave Eisenkot, not Netanyahu, the mandate to form a government on November 8: 67 of the 120 members of parliament recommended Eisenkot for prime minister, against 46 for Netanyahu. Eisenkot has until December 6 to form a government, with a possible 14-day extension, though he pledged on Friday to meet the deadline without using it.",
+        "The offer came as Eisenkot was closing in on a government without Netanyahu. He had signed coalition agreements with Avigdor Liberman's Yisrael Beytenu and Yair Golan's Democrats, and Channel 13 reported he had planned to announce on Saturday night that he had mustered a viable coalition, which, the report said, prompted Netanyahu's offer. Channel 12 reported that Naftali Bennett, leader of B'Yachad, had also pressed Netanyahu: unless he offered Eisenkot the first turn by Sunday, B'Yachad would drop its push for unity and sign with Yashar.",
+        "Netanyahu's proposed unity government would include the ultra-Orthodox United Torah Judaism and Shas parties but exclude the Arab-led parties, which he again accused of seeking Israel's destruction, saying they would \"establish a Palestinian state under Iranian sponsorship on the ruins of Israel\". He promised to settle military conscription with the ultra-Orthodox parties, the issue that drove UTJ towards Eisenkot after he failed to resolve it in the previous government. The Jerusalem Post reported that a Likud-Yashar deal could give Eisenkot 63 seats without ultra-Orthodox or Arab support, rising to 82 if B'Yachad and Bezalel Smotrich's Religious Zionist Party joined.",
+        "The offer split Eisenkot's own bloc. Bennett welcomed it but said the burden of proof was on Netanyahu. \"The burden of proof now lies with Netanyahu to show that this is genuine intent and not lip service,\" he said. Yair Lapid, Bennett's deputy, rejected it outright, calling it a \"transparent con\" and Netanyahu a \"serial deceiver who has cheated every partner and broken every agreement\". Democrats leader Yair Golan said: \"Enough tricks and deceitful tactics; Netanyahu has lost, and our duty is to respect the will of the voter and form a government of change and rescue.\" Liberman had warned on Friday that such an offer was coming, dismissing it in advance as a \"ploy\".",
+        "The ultra-Orthodox UTJ party was itself divided. Its MK Meir Porush said he would prefer a unity government with Likud to one headed by Eisenkot alone, while an anonymous senior UTJ official dismissed the offer, accusing Netanyahu of sidelining his long-time allies to keep Likud in power. Likud denied it planned to abandon the ultra-Orthodox parties. Eisenkot said the unity Israel needs is \"unity among Israeli citizens based on shared values\", and that he was prepared to pay a political price for it.",
+        "Eisenkot's options remain open but narrow. Even with Bennett's B'Yachad, his four-party bloc holds only 48 seats, 13 short of a majority. To close the gap he would need the support of the ultra-Orthodox parties, the Arab-led parties, or some mixture of the two, or a deal with Likud. Reports say he intends to swear in a government backed by UTJ and the Arab-led Ra'am party. With the December 6 deadline a week away, the failed talks leave both men little time: either the follow-up meeting produces a breakthrough, or Eisenkot must find a majority without the man he campaigned to replace.",
+        "Sources: Al Jazeera; The Times of Israel; Reuters."
+      ],
+      "related": [
+        "gadi-eisenkot-invites-netanyahu-s-likud-party-for-marathon",
+        "netanyahu-rival-condemns-settler-arson-attacks-on"
+      ],
+      "image": "https://images.pexels.com/photos/15442791/pexels-photo-15442791/free-photo-of-jerusalem-cityscape-drone-shot.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Jerusalem's skyline. Photo: Ioannis Stavrakakis / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban",
       "sections": [
@@ -4682,6 +4715,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Nov 29, 09:05",
+      "text": "Netanyahu offers Eisenkot first turn as prime minister, but unity talks end without a deal",
+      "link": "articles/netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail.html"
+    },
+    {
       "time": "Nov 28, 13:08",
       "text": "Canada's Supreme Court upholds Quebec's Bill 21 religious symbols ban in landmark ruling",
       "link": "articles/canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban.html"
@@ -4725,21 +4763,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 28, 02:39",
       "text": "Australia’s east coast deluged by storms as roads flood and damaging winds forecast for NSW and Victoria",
       "link": "https://www.theguardian.com/australia-news/2026/nov/28/australias-east-coast-deluged-by-storms-as-roads-flood-and-damaging-winds-forecast-for-nsw-and-victoria"
-    },
-    {
-      "time": "Nov 28, 02:37",
-      "text": "Polls open in Taiwan's closely watched local elections",
-      "link": "articles/polls-open-in-taiwan-s-closely-watched-local-elections.html"
-    },
-    {
-      "time": "Nov 28, 02:20",
-      "text": "Set time aside for children to read for pleasure, schools to be told",
-      "link": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo"
-    },
-    {
-      "time": "Nov 28, 02:08",
-      "text": "Hunted beyond borders: Allegations of Tanzanian repression in Kenya",
-      "link": "https://www.aljazeera.com/news/2026/11/28/hunted-beyond-borders-allegations-of-tanzanian-repression-in-kenya"
     }
   ],
   "liveUpdates": [
