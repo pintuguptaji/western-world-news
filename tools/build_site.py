@@ -620,6 +620,8 @@ main > .wrap { padding-top: 1.4rem; }
 .article-hero { margin: 1rem 0 1.4rem; }
 .article-hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .article-hero .art { aspect-ratio: 16 / 9; }
+.article-body figure.inline-img { margin: 0 0 1.1rem; }
+.article-body figure.inline-img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .article-body { max-width: 760px; }
 .article-body p { font-size: 1.06rem; line-height: 1.7; margin: 0 0 1.1rem; }
 .article-body h2 { font-size: 1.35rem; margin: 1.6rem 0 0.6rem; }
@@ -1608,8 +1610,24 @@ def _dedup_dek_body(dek, body):
     return paras
 
 
+def _render_body_item(p):
+    """Render one article-body item: an [[IMAGE: url | caption]] marker
+    becomes a captioned figure inside the article; anything else is a
+    paragraph. Articles without markers render exactly as before."""
+    t = p.strip()
+    if t.startswith("[[IMAGE:") and t.endswith("]]") and "|" in t:
+        inner = t[len("[[IMAGE:"):-2]
+        url, _, cap = inner.partition("|")
+        url, cap = url.strip(), cap.strip()
+        if url and cap:
+            return (f'<figure class="inline-img"><img src="{hescape(pximg(url, 1200))}" '
+                    f'alt="{hescape(cap)}" loading="lazy">'
+                    f'<figcaption>{hescape(cap)}</figcaption></figure>')
+    return f"<p>{p}</p>"
+
+
 def build_article(s):
-    body_paras = "".join(f"<p>{p}</p>" for p in _dedup_dek_body(s["dek"], s["body"]))
+    body_paras = "".join(_render_body_item(p) for p in _dedup_dek_body(s["dek"], s["body"]))
     # Short stories are summaries of the source's own report (feed
     # description), not original WWN reporting — say so, for auto and
     # seed stories alike. Full researched articles (600+ words, written
@@ -2234,6 +2252,23 @@ MAIN_JS = """// Western World News: front-end behavior (v4 redesign).
       }).join("");
     }
 
+    function renderBodyPara(p) {
+      var t = p.trim();
+      if (t.indexOf("[[IMAGE:") === 0 && t.slice(-2) === "]]" && t.indexOf("|") > 0) {
+        var inner = t.slice(9, -2);
+        var bar = inner.indexOf("|");
+        if (bar > 0) {
+          var src = pxImg(inner.slice(0, bar).trim(), 1200);
+          var cap = inner.slice(bar + 1).trim();
+          if (src && cap) {
+            return '<figure class="inline-img"><img src="' + esc(src) + '" alt="' + esc(cap) +
+              '" loading="lazy"><figcaption>' + esc(cap) + "</figcaption></figure>";
+          }
+        }
+      }
+      return "<p>" + esc(p) + "</p>";
+    }
+
     // Article page override (lets admin edits show on the article itself).
     var art = $("[data-article-slug]");
     if (art) {
@@ -2246,7 +2281,7 @@ MAIN_JS = """// Western World News: front-end behavior (v4 redesign).
         var heroBox = $(".article-hero", art);
         if (heroBox) heroBox.innerHTML = tileFor(a, 1600);
         var bodyBox = $(".article-body", art);
-        if (bodyBox) bodyBox.innerHTML = dedupDekBody(a).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+        if (bodyBox) bodyBox.innerHTML = dedupDekBody(a).map(renderBodyPara).join("");
         var src = $(".source-box", art);
         if (src) {
           var srcPhrase = a.source.indexOf("The ") === 0 ? "a report by " + esc(a.source) : "a " + esc(a.source) + " report";
