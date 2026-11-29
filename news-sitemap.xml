@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/magnitude-5-0-earthquake-rattles-los-angeles-plane-aborts-landing-at-lax.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Magnitude 5.0 earthquake rattles Los Angeles as plane aborts landing at LAX</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/taiwan-dpp-gains-ground-in-local-elections-as-kmt-holds-taipei-loses-taichung.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Taiwan&#x27;s DPP gains ground in local elections as KMT holds Taipei but loses Taichung</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/trump-backs-iraq-takeover-of-kurdish-oilfields-in-smuggling-crackdown.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Trump backs Iraq&#x27;s takeover of Kurdish oilfields in crackdown on smuggling</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Israeli strike on Doctors Without Borders clinic in Gaza kills two staff</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail.html</loc>
     <news:news>
       <news:publication>
