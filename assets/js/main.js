@@ -352,7 +352,29 @@
           }
         }
       }
-      return "<p>" + esc(p) + "</p>";
+      var html = esc(p), out = "", i = 0;
+      while (true) {
+        var j = html.indexOf("[[LINK:", i);
+        if (j < 0) { out += html.slice(i); break; }
+        var k = html.indexOf("]]", j);
+        if (k < 0) { out += html.slice(i); break; }
+        var inner = html.slice(j + 7, k);
+        var bar = inner.indexOf("|");
+        if (bar > 0) {
+          var slug = inner.slice(0, bar).trim();
+          var anchor = inner.slice(bar + 1).trim();
+          out += html.slice(i, j);
+          if (slug && anchor) {
+            out += '<a href="' + esc(slug) + '.html">' + anchor + "</a>";
+          } else {
+            out += html.slice(j, k + 2);
+          }
+        } else {
+          out += html.slice(i, k + 2);
+        }
+        i = k + 2;
+      }
+      return "<p>" + out + "</p>";
     }
 
     // Article page override (lets admin edits show on the article itself).

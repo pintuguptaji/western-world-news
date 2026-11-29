@@ -1610,6 +1610,34 @@ def _dedup_dek_body(dek, body):
     return paras
 
 
+def _linkify(p):
+    """Replace [[LINK: slug | anchor]] markers inside a paragraph with
+    internal links to another article on this site. A marker whose slug
+    is not a real article (or has empty parts) is left as plain text,
+    so a typo can never produce a broken link."""
+    out = []
+    i = 0
+    while True:
+        j = p.find("[[LINK:", i)
+        if j < 0:
+            out.append(p[i:])
+            break
+        k = p.find("]]", j)
+        if k < 0:
+            out.append(p[i:])
+            break
+        inner = p[j + len("[[LINK:"):k]
+        slug, sep, anchor = inner.partition("|")
+        slug, anchor = slug.strip(), anchor.strip()
+        out.append(p[i:j])
+        if sep and slug and anchor and slug in BY_SLUG:
+            out.append(f'<a href="{hescape(slug)}.html">{hescape(anchor)}</a>')
+        else:
+            out.append(p[j:k + 2])
+        i = k + 2
+    return "".join(out)
+
+
 def _render_body_item(p):
     """Render one article-body item: an [[IMAGE: url | caption]] marker
     becomes a captioned figure inside the article; anything else is a
@@ -1623,7 +1651,7 @@ def _render_body_item(p):
             return (f'<figure class="inline-img"><img src="{hescape(pximg(url, 1200))}" '
                     f'alt="{hescape(cap)}" loading="lazy">'
                     f'<figcaption>{hescape(cap)}</figcaption></figure>')
-    return f"<p>{p}</p>"
+    return f"<p>{_linkify(p)}</p>"
 
 
 def build_article(s):
@@ -2266,7 +2294,29 @@ MAIN_JS = """// Western World News: front-end behavior (v4 redesign).
           }
         }
       }
-      return "<p>" + esc(p) + "</p>";
+      var html = esc(p), out = "", i = 0;
+      while (true) {
+        var j = html.indexOf("[[LINK:", i);
+        if (j < 0) { out += html.slice(i); break; }
+        var k = html.indexOf("]]", j);
+        if (k < 0) { out += html.slice(i); break; }
+        var inner = html.slice(j + 7, k);
+        var bar = inner.indexOf("|");
+        if (bar > 0) {
+          var slug = inner.slice(0, bar).trim();
+          var anchor = inner.slice(bar + 1).trim();
+          out += html.slice(i, j);
+          if (slug && anchor) {
+            out += '<a href="' + esc(slug) + '.html">' + anchor + "</a>";
+          } else {
+            out += html.slice(j, k + 2);
+          }
+        } else {
+          out += html.slice(i, k + 2);
+        }
+        i = k + 2;
+      }
+      return "<p>" + out + "</p>";
     }
 
     // Article page override (lets admin edits show on the article itself).
