@@ -9,13 +9,49 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "iran-rial-hits-record-low-3-million-per-dollar-us-blockade"
+    "heroSlug": "india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff"
   },
   "breaking": {
-    "text": "Iran's rial hits record low of 3 million to the dollar as US blockade bites",
-    "link": "articles/iran-rial-hits-record-low-3-million-per-dollar-us-blockade.html"
+    "text": "India and US begin fresh trade talks in Delhi as Trump's 25% tariff threat hangs over a deal",
+    "link": "articles/india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff.html"
   },
   "articles": [
+    {
+      "slug": "india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff",
+      "sections": [
+        "business-finance",
+        "politics"
+      ],
+      "section": "business-finance",
+      "headline": "India and US begin fresh trade talks in Delhi as Trump's 25% tariff threat hangs over a deal",
+      "dek": "US chief negotiator Brendan Lynch opened two to three days of talks in New Delhi on Monday, days after Washington proposed tariffs of up to 25% on Indian goods, a rate that would fall to 17% if the two sides strike a trade agreement.",
+      "date": "November 30, 2026",
+      "source": "The Hindu BusinessLine",
+      "source_url": "https://www.thehindubusinessline.com/economy/us-team-in-india-for-trade-pact-talks-after-new-tariff-proposal/article71761707.ece",
+      "body": [
+        "India and the United States opened a fresh round of trade talks in New Delhi on Monday, with Washington's threat of tariffs of up to 25% on Indian goods hanging over the negotiations. The discussions, expected to last two to three days, are the latest attempt to conclude the first phase of a bilateral trade agreement in the works since February.",
+        "The US delegation is led by Brendan Lynch, the Assistant US Trade Representative for South and Central Asia and Washington's chief negotiator. Darpan Jain, an Additional Secretary in India's Department of Commerce, leads the Indian team, and the US deputy chief negotiator is also in Delhi. The team landed on Sunday night and met Commerce Secretary Rajesh Agrawal on Monday.",
+        "The talks open days after the US Trade Representative (USTR) proposed tariffs of up to 25% on Indian imports, following an investigation into alleged structural excess manufacturing capacity. The November 25 proposal carries an explicit offer: the rate would be capped at 17% if the two sides agree to a deal addressing the investigation's findings. India faces the second-highest rate among the 14 economies named, after Vietnam at 35%. It is not final: comments are due by January 5 and hearings begin January 25.",
+        "Washington's case is that Indian state-backed industrial policies produce more than the market can absorb, at American producers' expense. It flagged the Make in India initiative and production-linked incentive schemes, weak enforcement of labor protections, and solar module capacity of 154 gigawatts against domestic demand of 53 gigawatts. It also pointed to Indian exporters' dependence on inputs from China and other non-market economies.",
+        "India has rejected the allegation and says it wants an early conclusion of the agreement, with concerns handled inside the negotiations. Industry has pushed back: the Indian Stainless Steel Development Association says 85 to 90% of steel capacity is privately owned and expansion is driven by commercial demand. \"India is both the second-largest producer as well as the second largest consumer of steel. So, there is no question of any lack of alignment between production and consumption,\" said Rajamani Krishnamurti, its president.",
+        "Commerce and Industry Minister Piyush Goyal said last week the deal was nearing completion, with the roadmap for finalising it now taking shape. The two sides announced in February that they had finalised the contours for the first phase of the agreement, and Commerce Secretary Agrawal said on Monday the interim framework agreed then \"now provides a foundation for deeper engagement\". India is seeking lower tariffs than its competitors, such as Bangladesh, Vietnam and Cambodia.",
+        "[[IMAGE: https://images.pexels.com/photos/28438281/pexels-photo-28438281.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: a crane loading containers at a port. Photo: Simon R. Minshall / Pexels]]",
+        "The tariff fight has run since last year. Washington announced a 26% reciprocal tariff on April 2, 2025, then a 25% rate in July and a separate 25% penalty over Russian oil purchases from August 27, taking the burden to 50%. Relations took a sharp downturn, and [[LINK: us-announces-new-tariffs-on-host-of-countries-including | Washington's earlier round of tariffs]] elsewhere added to the uncertainty. The new Section 301 proposal is a different instrument, by tying a lower rate to a deal, it gives the US leverage to press for wider concessions.",
+        "The stakes for Indian exporters are substantial. The United States has been India's largest trading partner since 2021-22: exports reached $87.3 billion in 2025-26, imports $52.9 billion, and the trade surplus narrowed to $34.4 billion. Goods exports to the US in April to September this year stood at more than $50 billion. Most exposed are textiles, gems and jewellery, shrimp, solar products, pharmaceuticals and engineering goods. \"Tariffs raise landed costs and retail prices, potentially dampening US consumer demand,\" said Kirit Bhansali, chairman of the Gem & Jewellery Export Promotion Council, noting the US jewellery market supports roughly 200,000 jobs.",
+        "The arithmetic is also a contest with India's rivals. If a deal is signed, India's 17% rate would sit one point below the 18% offered to Bangladesh and four other Southeast Asian economies, and three points below the 20% offered to Vietnam and China, according to the Global Trade Research Initiative. Without a deal, Indian goods would face 25% while rivals pay less, a gap exporters fear would push American buyers to shift orders to Vietnam and Bangladesh. Steel, aluminium, copper and vehicles are exempt under national-security tariffs.",
+        "The politics around the talks are unusually warm. President Donald Trump praised Prime Minister Narendra Modi at the White House on Sunday: \"He's a great leader. He's a great man. He's done a fantastic job in India.\" Modi is likely to visit the US for the G20 summit in Miami on December 14 and 15, where the two leaders may meet. Parliament is also holding a special sitting today on the government's delimitation bill, [[LINK: india-delimitation-bill-lok-sabha-seats-freeze-2051 | which would expand the Lok Sabha and freeze state seat shares until 2051]]. Washington has also kept open the option of restoring the 25% Russian-oil penalty if India resumes those purchases.",
+        "Much now depends on the next two to three days in Delhi, and then in Washington. If the negotiators close the first phase, India locks in the 17% cap and a small edge over its Asian rivals; if they cannot, exporters face months of uncertainty until the USTR decides after its January hearings, with further duties possible. Both sides say they want a deal, and [[LINK: trump-backs-iraq-takeover-of-kurdish-oilfields-in-smuggling-crackdown | the Trump administration has shown it will use trade pressure to get its way]]. The question is whether the price of one is one either side is willing to pay.",
+        "Sources: The Hindu BusinessLine (Nov 30, 2026); The Telegraph (India) (Nov 30, 2026); The New Indian Express (Nov 28, 2026)."
+      ],
+      "related": [
+        "us-announces-new-tariffs-on-host-of-countries-including",
+        "india-delimitation-bill-lok-sabha-seats-freeze-2051",
+        "trump-backs-iraq-takeover-of-kurdish-oilfields-in-smuggling-crackdown"
+      ],
+      "image": "https://images.pexels.com/photos/16691791/pexels-photo-16691791.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: cargo ships at sea. Photo: Ekaterina Dotsenko / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "iran-rial-hits-record-low-3-million-per-dollar-us-blockade",
       "sections": [
@@ -5069,6 +5105,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Nov 30, 18:07",
+      "text": "India and US begin fresh trade talks in Delhi as Trump's 25% tariff threat hangs over a deal",
+      "link": "articles/india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff.html"
+    },
+    {
       "time": "Nov 30, 16:29",
       "text": "Iran's rial hits record low of 3 million to the dollar as US blockade bites",
       "link": "articles/iran-rial-hits-record-low-3-million-per-dollar-us-blockade.html"
@@ -5112,11 +5153,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 29, 09:54",
       "text": "Taiwan's DPP gains ground in local elections as KMT holds Taipei but loses Taichung",
       "link": "articles/taiwan-dpp-gains-ground-in-local-elections-as-kmt-holds-taipei-loses-taichung.html"
-    },
-    {
-      "time": "Nov 29, 09:54",
-      "text": "Magnitude 5.0 earthquake rattles Los Angeles as plane aborts landing at LAX",
-      "link": "articles/magnitude-5-0-earthquake-rattles-los-angeles-plane-aborts-landing-at-lax.html"
     }
   ],
   "liveUpdates": [
