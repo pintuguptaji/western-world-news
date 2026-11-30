@@ -9,13 +9,45 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff"
+    "heroSlug": "duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings"
   },
   "breaking": {
-    "text": "India and US begin fresh trade talks in Delhi as Trump's 25% tariff threat hangs over a deal",
-    "link": "articles/india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff.html"
+    "text": "Duterte pleads not guilty at ICC trial over Philippines drug war killings",
+    "link": "articles/duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings.html"
   },
   "articles": [
+    {
+      "slug": "duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Duterte pleads not guilty at ICC trial over Philippines drug war killings",
+      "dek": "The former Philippine president, 81, denied three counts of murder and attempted murder as crimes against humanity as his landmark trial opened in The Hague, where prosecutors say his anti-drug crackdown killed thousands of civilians.",
+      "date": "November 30, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial",
+      "body": [
+        "Former Philippine President Rodrigo Duterte pleaded not guilty on Monday to three counts of murder and attempted murder as crimes against humanity, as his trial opened at the International Criminal Court in The Hague over a 'war on drugs' that prosecutors say killed thousands of civilians.",
+        "Duterte, 81, was led in flanked by armed guards and rose to answer Presiding Judge Joanna Korner. 'I plead not guilty to all the three charges,' he said in English. He sat behind his defense team, wearing headphones for the translation. Judges Keebong Paek and Nicolas Guillou complete the panel.",
+        "Prosecutors say the killings amounted to crimes against humanity; if convicted, he faces life imprisonment. The first covers his time as mayor of Davao City, where he allegedly founded and led the Davao Death Squad. The second covers targeted killings in 2016 and 2017 as president; the third, alleged murders and attempted murders in clearance operations in 2016-2018. Judges have already found 'substantial grounds to believe' he was responsible as an indirect co-perpetrator for crimes from 2011 to 2019.",
+        "Deputy Prosecutor Nazhat Khan told the court the war on drugs 'resulted in the killings of thousands of civilians', and the charges cover only a fraction of the true death toll. Prosecutors said he set up death squads, kept kill lists and paid police rewards, and that quotas and promises of immunity 'encouraged' and 'emboldened' the killers. Senior trial lawyer Julian Nicholls said: 'Decades of murdering his own people, decades of murdering the children of the Philippines, he claims he did it all for his country.'",
+        "The court's representative for victims quoted one woman whose husband was shot in the chest, then five more times as he lay face down. Police acknowledge just over 6,000 deaths; rights groups say up to 30,000.",
+        "Soon after taking office in 2016, he told residents of a Manila slum: 'If you know of any addicts, go ahead and kill them yourself, as getting their parents to do it would be too painful.' He later compared it to the Nazis' mass murder of Jews: 'Hitler massacred three million Jews. Now there are three million drug addicts. I'd be happy to slaughter them.'",
+        "[[IMAGE: https://images.pexels.com/photos/188916/pexels-photo-188916.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: the Manila skyline at night. Photo: Picasso Dela Cruz / Pexels]]",
+        "His lawyers say the campaign was 'totally lawful', the killings 'minimal', and the deaths do not amount to crimes against humanity. They say prosecutors 'cherry picked' his most inflammatory remarks and ignored his orders to kill only in self-defense. They also cite his frail health, but judges ruled in October that he is fit for trial.",
+        "More than 500 relatives of alleged victims are taking part, and 70 to 100 witnesses are expected. Relatives in the Philippines watched on big screens, and a priest said Mass for about 50 of them in Malabon City. 'It's bittersweet,' said Gina Alejandro Era, 41, whose brother was killed. 'Nothing can bring back my brother, but at least, even in a foreign court that is so far away, Duterte will now be made to answer for the deaths of so many innocent people.' Outside the court, supporters chanted 'bring him home'. Human Rights Watch called the trial 'a testament to the courage of victims' families'.",
+        "He was arrested in March 2025 at Manila airport on his return to the Philippines, then put on a plane to The Hague after a chaotic standoff. He has been held in Scheveningen since March. He had taunted prosecutors to 'hurry up', but by then he and his family had fallen out spectacularly with President Ferdinand Marcos Jr's government. He built his reputation as mayor of Davao, then swept to the presidency in 2016 promising to take his home city's hardline tactics nationwide. He became known as 'the Punisher'.",
+        "He is the first former Asian leader to stand trial at the ICC, and only the second former national leader to face the court, after Ivory Coast's Laurent Gbagbo, acquitted in 2019. 'It's the trial of a century for the ICC and for the victims in the Philippines who thought they'd never see the light of justice,' political analyst Richard Heydarian told Al Jazeera.",
+        "The trial opens at a difficult moment for the court: the Trump administration sanctioned the ICC last month, in what Washington calls an effort to dismantle it 'brick by brick', partly over alleged bias against Israel. The court also has warrants out for Vladimir Putin over Ukraine and Benjamin Netanyahu over the war in Gaza, where a force has been approved to disarm Hamas under [[LINK: israel-approves-international-force-to-disarm-hamas-in-gaza | Trump's Gaza peace plan]]. The court is also losing members: [[LINK: tajikistan-follows-us-call-withdraws-from-icc | Tajikistan followed the US call and withdrew from the ICC]]. Trump, who on Sunday [[LINK: zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line | called Zelenskyy's ceasefire offer progress]], has taken a sharply different line toward the court. The trial will test whether the court can prosecute leaders for alleged crimes in office.",
+        "Opening statements come first: six hours for the prosecution, three for the victims' representatives, across four sessions a day. The first witnesses are expected in the coming weeks, before the winter recess on December 18. The trial is expected to run well into next year, with a verdict unlikely before 2028. The Philippines left the court in 2019, but it keeps jurisdiction over alleged crimes from before then.",
+        "Sources: Al Jazeera (Nov 30, 2026); Associated Press via The Times of Israel (Nov 30, 2026); CNN (Nov 30, 2026); International Criminal Court (Nov 30, 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/40038209/pexels-photo-40038209/free-photo-of-historic-binnenhof-and-modern-skyline-in-the-hague.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: the Binnenhof in The Hague, the Dutch city where the International Criminal Court sits. Photo: Lajos Kristóf Kántor / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff",
       "sections": [
@@ -5105,6 +5137,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Nov 30, 19:25",
+      "text": "Duterte pleads not guilty at ICC trial over Philippines drug war killings",
+      "link": "articles/duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings.html"
+    },
+    {
       "time": "Nov 30, 18:07",
       "text": "India and US begin fresh trade talks in Delhi as Trump's 25% tariff threat hangs over a deal",
       "link": "articles/india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff.html"
@@ -5148,11 +5185,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 29, 09:54",
       "text": "Trump backs Iraq's takeover of Kurdish oilfields in crackdown on smuggling",
       "link": "articles/trump-backs-iraq-takeover-of-kurdish-oilfields-in-smuggling-crackdown.html"
-    },
-    {
-      "time": "Nov 29, 09:54",
-      "text": "Taiwan's DPP gains ground in local elections as KMT holds Taipei but loses Taichung",
-      "link": "articles/taiwan-dpp-gains-ground-in-local-elections-as-kmt-holds-taipei-loses-taichung.html"
     }
   ],
   "liveUpdates": [
