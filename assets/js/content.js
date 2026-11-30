@@ -9,13 +9,47 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "spain-election-results-feijoo-wins-sanchez-concedes-vox-surge"
+    "heroSlug": "israel-approves-international-force-to-disarm-hamas-in-gaza"
   },
   "breaking": {
-    "text": "Spain's right wins snap election as Sánchez concedes defeat and Vox surges",
-    "link": "articles/spain-election-results-feijoo-wins-sanchez-concedes-vox-surge.html"
+    "text": "Israel approves international force to disarm Hamas in Gaza in 'turning point' for Trump's peace plan",
+    "link": "articles/israel-approves-international-force-to-disarm-hamas-in-gaza.html"
   },
   "articles": [
+    {
+      "slug": "israel-approves-international-force-to-disarm-hamas-in-gaza",
+      "sections": [
+        "war-conflict",
+        "politics"
+      ],
+      "section": "war-conflict",
+      "headline": "Israel approves international force to disarm Hamas in Gaza in 'turning point' for Trump's peace plan",
+      "dek": "Israel's security cabinet has approved the first deployment of the US-backed International Stabilization Force into Gaza, with a single mission, disarming Hamas. The Board of Peace called the decision a turning point for Donald Trump's peace plan, but when the troops actually arrive, and whether Hamas will hand over its weapons, remain open questions.",
+      "date": "November 30, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/israel-says-it-will-allow-an-initial-pilot-international-stabilization-force-2026-11-29/",
+      "body": [
+        "Israel's security cabinet approved on Sunday the entry of an initial pilot of the US-backed International Stabilization Force into Gaza, with one defined mission: disarming Hamas. \"The cabinet decided this evening to allow an initial pilot of the International Stabilization Force (ISF) to enter Gaza with one defined mission: disarming Hamas,\" Israel's Foreign Ministry announced. \"Israel's goal is clear and has not changed: the disarmament of Hamas.\"",
+        "The decision is the first step toward putting foreign troops into Gaza under President Donald Trump's peace plan, and the first test of whether Hamas will actually give up its weapons. Nickolay Mladenov, the Board of Peace's high representative for Gaza, confirmed that Israel had also signed a Status of Forces Agreement, the legal framework for the multinational force's operations. He called it \"a critical and meaningful step on the long and difficult road ahead\" that \"paves the way for the initial deployment\".",
+        "The announcement came a day before a White House briefing on Monday, when Trump is due an update on his 20-point peace plan from his son-in-law and adviser Jared Kushner, former British Prime Minister Tony Blair and Mladenov. Kushner welcomed the decision as \"a positive step in the right direction\", adding: \"The focus now must be squarely on implementation.\" A Board of Peace official called the vote \"a turning point in our ability to implement Trump's 20-point plan\" and said Trump remained determined to see Hamas disarmed, \"either the easy way through the 20-point plan or the hard way\".",
+        "How big the first deployment will be, and when it will arrive, is less clear, and the sources do not agree. The initial authorization reportedly covers 4,000 international troops, commanded by a two-star American general. The Times of Israel reported hundreds of troops from Morocco and Uganda would deploy first, along the Yellow Line ceasefire demarcation, with the pilot likely to begin in January. Haaretz, citing defense sources, was more cautious: work on the force's outposts should start after the signing, but the deployment itself is not expected before early 2027. Al Jazeera reported the force's commander, US Major-General Jasper Jeffers, has said it would ultimately comprise 20,000 foreign troops and 12,000 Palestinian police, and that US troops are not going into Gaza.",
+        "[[IMAGE: https://upload.wikimedia.org/wikipedia/commons/7/7b/Flags_at_the_UN.jpg | Flags outside the United Nations headquarters in New York. The force was authorised by UN Security Council Resolution 2803. Photo: WorldIslandInfo.com / Wikimedia Commons (CC BY)]]",
+        "The force was authorised by UN Security Council Resolution 2803, adopted in November 2025, which endorsed Trump's 20-point plan. Beyond collecting weapons, its mandate covers securing Gaza's borders, protecting civilians and aid routes, dismantling military infrastructure, and supporting a new Palestinian police force. Indonesia, Morocco, Kazakhstan, Kosovo, Albania and Uganda have pledged troops, although Indonesia paused its deployment in March. Under the plan, the force is meant to help dismantle the military capabilities of Hamas and other armed groups while supporting the transition to a Palestinian technocratic administration. A separate initiative would train 4,000 Palestinian police officers in Egypt before their deployment to Gaza.",
+        "Sunday's decision also settles, for now, a dispute that has held the plan up for months. Israel first approved the force's deployment in July, but Prime Minister Benjamin Netanyahu withdrew the approval within weeks under pressure from far-right ministers Bezalel Smotrich and Orit Strock. Last week, the Board of Peace announced that Hamas and other Palestinian armed factions had agreed to a roadmap to relinquish their weapons and hand civilian and security authority to a transitional administration. That roadmap also calls for a two-week ceasefire first, a condition Israel has yet to accept, according to Axios.",
+        "Whether Hamas will honour the commitment remains the central question. Netanyahu has said he doubts the group will voluntarily relinquish its weapons, warning it is instead rearming and rebuilding its military capabilities. Board of Peace officials say the deployment will put Hamas's stated commitment to the test. \"The plan is not built on trust but on verification and implementation,\" a senior official said. The ministry accused Hamas of violating existing agreements, called it \"the only obstacle to progress in Gaza\", and repeated that \"no reconstruction in Gaza will begin before Hamas is disarmed and the entire Strip is demilitarized.\"",
+        "The announcement comes from Israel's caretaker government, with coalition talks still under way after last month's elections. [[LINK: netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail | Netanyahu offered opposition leader Gadi Eisenkot the first turn as prime minister in a rotating unity government, but the talks appeared to collapse]] National Security Minister Itamar Ben-Gvir was the only minister to vote against it, arguing foreign forces should not enter before Hamas gives up its weapons, Israeli media reported.",
+        "The force arrives in a Gaza where the October 2025 ceasefire exists largely on paper. Despite the ceasefire, Israeli attacks have continued, Al Jazeera reported, and Gaza's Ministry of Health says at least 1,720 Palestinians have been killed and 6,201 wounded since it began. On Friday, Israel struck a Doctors Without Borders clinic in Gaza City, killing two of the charity's employees. [[LINK: israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff | Israel struck a Doctors Without Borders clinic in Gaza City on Friday, killing two of the charity's staff]] The Israeli military said the two were Hamas members, without providing evidence; the charity said they were watchmen.",
+        "Mladenov is due to brief the UN Security Council on Monday, the same day Trump is briefed at the White House. Then comes the hard part: getting the first troops into Gaza and finding out whether Hamas hands over weapons or keeps them. Critics in Israel and beyond will count what is actually collected, and what is not.",
+        "Sources: Reuters (Nov 29, 2026); Al Jazeera (Nov 30, 2026); Breitbart (Nov 29, 2026); Times of Israel, Jerusalem Post and Haaretz (Nov 29-30 2026, via search)."
+      ],
+      "related": [
+        "netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail",
+        "israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Bombed_buildings_on_Al_Thawra_Street_in_the_Gaza_Strip.jpg",
+      "imageCaption": "Bombed buildings on Al Thawra Street in the Gaza Strip, photographed in February 2025. Photo: Hla.bashbash / Wikimedia Commons (CC BY)",
+      "reviewed": true
+    },
     {
       "slug": "spain-election-results-feijoo-wins-sanchez-concedes-vox-surge",
       "sections": [
@@ -4962,6 +4996,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Nov 30, 04:46",
+      "text": "Israel approves international force to disarm Hamas in Gaza in 'turning point' for Trump's peace plan",
+      "link": "articles/israel-approves-international-force-to-disarm-hamas-in-gaza.html"
+    },
+    {
       "time": "Nov 30, 03:18",
       "text": "Spain's right wins snap election as Sánchez concedes defeat and Vox surges",
       "link": "articles/spain-election-results-feijoo-wins-sanchez-concedes-vox-surge.html"
@@ -5005,11 +5044,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 28, 13:08",
       "text": "Canada's Supreme Court upholds Quebec's Bill 21 religious symbols ban in landmark ruling",
       "link": "articles/canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban.html"
-    },
-    {
-      "time": "Nov 28, 11:44",
-      "text": "Houthi strike on Saudi Aramco's Jazan refinery kills worker as Saudi Arabia bombs Yemen in return",
-      "link": "articles/houthi-strike-saudi-aramco-jazan-refinery-kills-worker.html"
     }
   ],
   "liveUpdates": [
