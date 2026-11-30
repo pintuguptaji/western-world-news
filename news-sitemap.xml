@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/spain-election-results-feijoo-wins-sanchez-concedes-vox-surge.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-30</news:publication_date>
+      <news:title>Spain&#x27;s right wins snap election as Sánchez concedes defeat and Vox surges</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>Pakistan deploys troops to Saudi Arabia under Mecca defense pact as Houthi attacks continue</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line.html</loc>
     <news:news>
       <news:publication>
@@ -164,204 +186,6 @@
       </news:publication>
       <news:publication_date>2026-11-28</news:publication_date>
       <news:title>&#x27;Poison seller&#x27; Kenneth Law apologises in court to the families of his victims</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/openai-countersues-apple-for-allegedly-stealing-trade.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>OpenAI countersues Apple for allegedly stealing trade secrets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/us-military-says-it-disabled-merchant-ship-trying-to-breach.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>US military says it disabled merchant ship trying to breach Iran blockade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/spanish-pm-and-rivals-rally-supporters-in-final-pitch-for.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Spanish PM and rivals rally supporters in final pitch for votes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/europe-tonight-how-do-opposing-spanish-parties-expect-to.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Europe Tonight: How do opposing Spanish parties expect to address housing or imiigration issues?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/graham-thorpes-widow-takes-legal-action-against-nhs-trust.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Graham Thorpe’s widow takes legal action against NHS trust after inquest</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/estonia-will-close-border-with-russia-to-secure-europe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Estonia will close border with Russia &#x27;to secure Europe,&#x27; foreign minister says during Baku visit</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/zelensky-criticises-strange-trump-putin-friendship-in-bbc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Zelensky criticises &#x27;strange&#x27; Trump-Putin friendship in BBC interview</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/norse-atlantic-airways-files-for-bankruptcy-and-cancels-all.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Norse Atlantic Airways files for bankruptcy and cancels all future flights</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/with-new-law-iraq-sees-rise-in-child-marriage-custody.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>With new law, Iraq sees rise in child marriage, custody battles</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/risks-of-child-marriage-in-iran-complicated-by-war.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Risks of child marriage in Iran complicated by war</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/russias-hybrid-war-on-europe-evolving-but-failing-iiss.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Russia’s hybrid war on Europe evolving, but failing: IISS</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/israeli-justice-system-at-tipping-point-as-judges-call-for.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Israeli justice system at tipping point as judges call for end to Netanyahu trial</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/shanghai-named-the-world-s-best-shopping-city-and-europe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Shanghai named the world&#x27;s best shopping city, and Europe has just six entries in the top 20</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/half-of-new-hiv-diagnoses-in-greece-are-made-late-early.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Half of new HIV diagnoses in Greece are made late, early data shows</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/race-hate-exploded-in-this-spanish-town-last-year-now-its.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Race hate exploded in this Spanish town last year. Now its residents are bracing for more</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/asian-stock-markets-rise-after-earlier-tech-rout.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Asian stock markets rise after earlier tech rout</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/new-zealand-election-final-results-show-ruling-coalition.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>New Zealand election: final results show ruling coalition needs minor party to govern</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/threat-from-china-looms-large-over-taiwans-local-elections.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-27</news:publication_date>
-      <news:title>Threat from China looms large over Taiwan’s local elections</news:title>
     </news:news>
   </url>
 </urlset>

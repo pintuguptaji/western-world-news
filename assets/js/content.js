@@ -9,13 +9,85 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line"
+    "heroSlug": "spain-election-results-feijoo-wins-sanchez-concedes-vox-surge"
   },
   "breaking": {
-    "text": "Zelenskyy says Ukraine ready for ceasefire along current front line",
-    "link": "articles/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line.html"
+    "text": "Spain's right wins snap election as Sánchez concedes defeat and Vox surges",
+    "link": "articles/spain-election-results-feijoo-wins-sanchez-concedes-vox-surge.html"
   },
   "articles": [
+    {
+      "slug": "spain-election-results-feijoo-wins-sanchez-concedes-vox-surge",
+      "sections": [
+        "europe",
+        "politics"
+      ],
+      "section": "europe",
+      "headline": "Spain's right wins snap election as Sánchez concedes defeat and Vox surges",
+      "dek": "Alberto Núñez Feijóo's People's Party won the most seats in Sunday's snap election and, with the far-right Vox, a clear majority in parliament, ending eight years of Socialist rule under Pedro Sánchez, who conceded defeat on a night of record turnout.",
+      "date": "November 30, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/liveblog/2026/11/29/spain-election-results-live-exit-polls-soon-as-sanchez-feijoo-in-pm-race",
+      "body": [
+        "Spain's conservative People's Party won Sunday's snap general election, with its leader Alberto Núñez Feijóo on course to become prime minister after eight years of Socialist rule, and the far-right Vox set to enter national government for the first time since the return to democracy.",
+        "With virtually all ballots counted in the Interior Ministry's count, the PP had won 134 of the 350 seats in the Congress of Deputies, ahead of Pedro Sánchez's Socialists on 116. Vox won 52 seats, up 19 on the 33 it won in 2023. Together, the PP and Vox held 186 seats, ten more than the 176 needed for an absolute majority. The Socialists and their left-wing and regional allies held 157 seats. The count is provisional, but the outcome is no longer in doubt.",
+        "Sánchez conceded within hours. \"A few minutes ago I called Alberto Núñez Feijóo to congratulate him and wish him well. The ballot boxes have spoken and we democrats will respect their verdict,\" he said at his party's headquarters. \"We accept the result without reservation.\" He called it \"a sad night for the country\" but said his party would lead the opposition. The PP declared victory on X: \"The PP is going to win the elections and Alberto Núñez Feijóo is going to be prime minister of Spain.\"",
+        "Feijóo, 65, a former leader of Galicia who campaigned as a competent technocrat promising to tackle the housing crisis and cut taxes, told supporters that \"a great victory brings great responsibility\" and promised to govern \"for all Spaniards, regardless of who they voted for\". He congratulated Vox leader Santiago Abascal, but stayed silent on coalition plans, and cut off crowd members chanting \"Off to prison with Pedro Sánchez!\". Abascal was blunt: \"Mission accomplished. Pedro Sánchez is leaving.\"",
+        "Turnout surged. It approached 80 percent, 79.1 percent when polls closed, against 66.6 percent at the same point in 2023, the highest since 1982. \"No one had contemplated (these levels of participation),\" the Socialists' spokeswoman Rebeca Torró said soon after polls closed. Many saw the vote as a watershed: \"These are existential elections,\" former prime minister José María Aznar said last Thursday.",
+        "[[IMAGE: https://upload.wikimedia.org/wikipedia/commons/e/e8/Madrid_-_Hemiciclo_del_Congreso_-_141203_100648.jpg | The chamber of the Congress of Deputies in Madrid, where 176 seats are needed for an absolute majority. Photo: Barcex / Wikimedia Commons (CC BY-SA 3.0)]]",
+        "Sánchez called the snap election on October 5, after the PP, Vox and Junts voted down two emergency housing decrees, an eviction ban until 2030 and new rules on temporary and room-by-room lettings. The next election had not been due until 2027. Sánchez has been in office since 2018 and led a minority coalition with the left-wing Sumar alliance that has been unable to pass a budget since 2023. [[LINK: spanish-pm-and-rivals-rally-supporters-in-final-pitch-for | In the final days of the campaign, Sánchez and his rivals rallied supporters across the country]]",
+        "Housing dominated the campaign, weeks of protest over rents, including the Madrid eviction of 87-year-old Maricarmen Abascal after her rent rose 230%. Two other shocks shaped the race: the high-speed train crash near Toledo on October 28, in which 69 people were killed; and migration, after around 70,000 people crossed from Morocco into Ceuta within 48 hours this summer, which Vox campaigned on with calls for \"remigration\". Corruption cases close to the prime minister also hung over the Socialists: his brother was barred from public office for nine years in July, and his wife Begoña Gómez is charged with embezzlement and influence peddling and due to stand trial, both deny wrongdoing. [[LINK: europe-tonight-how-do-opposing-spanish-parties-expect-to | The parties' housing and migration plans]] were a central question of the campaign.",
+        "The count broadly matched the final polls, PP about 31.5%, Socialists 29%, Vox around 18%, with seat projections of 127-136 for the PP, 116-127 for the Socialists and 51-61 for Vox. One forecast was clearly wrong: the state pollster CIS had put the Socialists ahead, 34.4% to 24.9%, a lead the count did not produce. Notably, the PP won while losing ground, three fewer than the 137 it won in 2023, and the Socialists were down five from 121. Vox was the night's biggest winner in seat terms.",
+        "Reactions abroad were swift. US President Donald Trump, with whom Sánchez has repeatedly clashed over NATO spending, called it \"great news\". \"He lost? Oh, that's a good thing. He did a terrible job. He deserves to lose,\" Trump said. Hungary's Viktor Orbán congratulated Abascal, saying \"the Spanish patriots now hold the key to a new right-wing government\". Italy's Giorgia Meloni congratulated both men, calling the record turnout \"a strong sign for all of Europe of democratic vitality\".",
+        "The final debate, the only four-way encounter of the campaign, set the tone for the closing days: Feijóo told Ada Colau of the left-wing Frente Amplio to \"calladita\", keep quiet, and she called it sexist. Feijóo said he would accept the result and leave politics if he lost; Sánchez asked the right-wing leaders whether they would accept it.",
+        "What happens next is a negotiation, not a coronation. Even with a majority in the count, Feijóo needs 176 votes in the investiture vote, or more votes for than against in a second vote 48 hours later, and whether Vox joins the cabinet or supports him from outside is now the question that decides Spain's next government. The two already govern together in four regions. The definitive count, including votes from Spaniards abroad, runs from 4 to December 7, and the new Cortes meet within 25 days.",
+        "Sources: Spain's Interior Ministry provisional count; Wall Street Journal; The Times; Al Jazeera; The Jerusalem Post; FirstPost; El País final polling; Reuters."
+      ],
+      "related": [
+        "spanish-pm-and-rivals-rally-supporters-in-final-pitch-for",
+        "europe-tonight-how-do-opposing-spanish-parties-expect-to"
+      ],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Congreso_de_los_Diputados_%28Espa%C3%B1a%29_17.jpg",
+      "imageCaption": "The Congress of Deputies in Madrid. Photo: Luis García (Zaqarbal) / Wikimedia Commons (CC BY-SA 4.0)",
+      "reviewed": true
+    },
+    {
+      "slug": "pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks",
+      "sections": [
+        "war-conflict",
+        "world"
+      ],
+      "section": "war-conflict",
+      "headline": "Pakistan deploys troops to Saudi Arabia under Mecca defense pact as Houthi attacks continue",
+      "dek": "Pakistan's military says the troops will strengthen Saudi Arabia's defenses against Houthi attacks, in the first public test of the Mecca defense pact the three countries signed in August.",
+      "date": "November 29, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/asia-pacific/pakistan-deploys-troops-saudi-arabia-army-says-2026-11-29/",
+      "body": [
+        "Pakistan is sending army troops to Saudi Arabia to help defend the kingdom against attacks by Yemen's Houthi rebels, its military announced on Sunday, in the first public test of the Mecca defense pact the three countries signed in August.",
+        "The announcement from the military's media wing, Inter-Services Public Relations, followed a send-off ceremony in Lahore on Saturday. Defense Minister Khawaja Muhammad Asif was the chief guest; the Saudi ambassador to Pakistan, Rajeh Tami Albugamy, attended with the army's chief of general staff, Lieutenant General Omer Ahmed Bokhari, and Lahore Corps commander Lieutenant General Muhammad Umer Bashir. \"The military deployment reflects Pakistan's unwavering commitment to the security, sovereignty and territorial integrity of the Kingdom of Saudi Arabia, rooted in the longstanding strategic partnership and fraternal bonds between the two brotherly countries,\" the military said in its statement.",
+        "The troops will carry out their duties inside Saudi territory under existing defense cooperation, the statement said, adding that the deployment would \"contribute towards further strengthening the Kingdom's defensive capabilities amid emerging security concerns\". It also reaffirmed Pakistan's commitment to the kingdom's security and the sanctity of the Haramain Sharifain, the two holy mosques in Mecca and Medina.",
+        "[[IMAGE: https://images.pexels.com/photos/13884417/pexels-photo-13884417.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: the Saudi Arabian flag flying in Riyadh. Photo: aboodi vesakaran / Pexels]]",
+        "The military did not say how many soldiers were being sent, what their assignments would be, how long they would stay, or when they would arrive. Al Jazeera's bureau chief in Islamabad reported the force included about 100 soldiers of various ranks from the army's Lahore Corps, a figure the military has not confirmed. Pakistani troops have been stationed in the kingdom since the early 1980s, training and advising Saudi forces. Reuters reported in May that Pakistan sent thousands of troops and a squadron of jets during the US-Israeli war with Iran earlier this year, and in October, citing a Pakistani official, that 30,000 to 40,000 soldiers had been deployed to defend the kingdom's land borders from drone and missile attacks.",
+        "The announcement came a day after the second meeting of the Mecca Alliance for Defense's Strategic Political and Defense Committee, held in Islamabad on Friday with senior civilian and military leaders from the three countries. At that meeting, the three allies denounced the \"persistent and heinous\" Houthi attacks Saudi Arabia has faced in recent weeks.",
+        "The Mecca Joint Defense Agreement, signed on August 7, states that an armed attack on any one member will be treated as an attack on all three. It builds on a bilateral Strategic Mutual Defense Agreement signed on September 17 last year, during Prime Minister Shehbaz Sharif's visit to Riyadh. Their first committee meeting, in Istanbul on August 31, agreed a permanent secretariat in Saudi Arabia, initially headed by a Pakistani secretary-general for three years. At meetings in Riyadh in October, they agreed to start deploying forces and equipment to the kingdom.",
+        "Pakistan and Turkey have stressed their support is defensive: aimed at protecting Saudi territory, not attacking the Houthis inside Yemen. Pakistan's Foreign Office clarified last month that troops under the Mecca alliance would not cross into Yemen. At a national security workshop in Islamabad on Sunday, Sharif said the pact was \"against no country at all; it has no aggressive design whatsoever\". He called Iran a \"brotherly country\", said Pakistan had helped reduce tensions during the US-Iran war, and added that the partnership with Turkey would protect the region's security and its \"progress and prosperity\".",
+        "[[IMAGE: https://images.pexels.com/photos/38096888/pexels-photo-38096888.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: the Riyadh skyline at sunset. Photo: Tayssir Kadamany / Pexels]]",
+        "The deployment comes as the Houthi campaign against Saudi Arabia intensifies. The Saudi-led coalition has fought the Houthis in Yemen for more than a decade, since they seized Sanaa in 2014, and fighting escalated sharply this summer, in what analysts view as an extension of the US-Israel war on Iran. The Houthis have attacked Saudi Arabia directly, killing dozens of people, and last week a [[LINK: houthi-strike-saudi-aramco-jazan-refinery-kills-worker | Houthi strike on Saudi Aramco's Jazan refinery killed a worker]]. Shortly before the announcement, the Houthi-affiliated al-Masirah outlet reported a Saudi attack on Yemen's Ras Isa port, where the coalition had warned civilians to evacuate. Coalition spokesman Turki al-Maliki said its forces were answering the Houthis' \"targeting of civilians and civilian objects\".",
+        "The announcement lands in a Gulf already on edge: Egypt said just over a month ago it would provide military support to Saudi Arabia against Houthi attacks. Tensions with Iran have spilled across the region, [[LINK: kuwait-summons-iran-ambassador-after-drone-attack-kills-two-italians | Kuwait summoned Iran's ambassador after a drone attack killed two Italian technicians]], and [[LINK: iran-claims-it-struck-us-aircraft-carrier-as-hormuz-blockade-battle-escalates | Iran claims it struck a US aircraft carrier as its blockade battle in the Strait of Hormuz escalates]]. Riyadh has said the war in Yemen could end if the Houthis sit down for talks.",
+        "For the Mecca alliance, the deployment is where its promise meets reality. The Jerusalem Post, analysing the announcement, said the move gave the agreement \"teeth\", turning a paper commitment into practical military cooperation. But questions remain: the alliance has yet to publicly define its doctrine, force composition, command arrangements or procedures for a collective response. Islamabad is meanwhile mediating between Washington and Tehran, and will want its commitment to Riyadh not to drag it into a wider confrontation with Iran or its proxies.",
+        "What happens next will be watched in Riyadh, Ankara and Tehran alike: whether Turkey follows with its own deployment, whether more Pakistani troops are sent, and whether the Houthis answer with further attacks on Saudi cities will show whether the pact deters, or deepens, a conflict already spreading beyond Yemen's borders.",
+        "Sources: Reuters; Al Jazeera; Dawn; The Jerusalem Post."
+      ],
+      "related": [
+        "houthi-strike-saudi-aramco-jazan-refinery-kills-worker",
+        "kuwait-summons-iran-ambassador-after-drone-attack-kills-two-italians",
+        "iran-claims-it-struck-us-aircraft-carrier-as-hormuz-blockade-battle-escalates"
+      ],
+      "image": "https://images.pexels.com/photos/35761/pexels-photo.jpg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: the Kingdom Center Tower in Riyadh at twilight. Photo: Abdulmeilk Aldawsari / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line",
       "sections": [
@@ -4890,6 +4962,16 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Nov 30, 03:18",
+      "text": "Spain's right wins snap election as Sánchez concedes defeat and Vox surges",
+      "link": "articles/spain-election-results-feijoo-wins-sanchez-concedes-vox-surge.html"
+    },
+    {
+      "time": "Nov 29, 16:47",
+      "text": "Pakistan deploys troops to Saudi Arabia under Mecca defense pact as Houthi attacks continue",
+      "link": "articles/pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks.html"
+    },
+    {
       "time": "Nov 29, 13:02",
       "text": "Zelenskyy says Ukraine ready for ceasefire along current front line",
       "link": "articles/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line.html"
@@ -4928,16 +5010,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 28, 11:44",
       "text": "Houthi strike on Saudi Aramco's Jazan refinery kills worker as Saudi Arabia bombs Yemen in return",
       "link": "articles/houthi-strike-saudi-aramco-jazan-refinery-kills-worker.html"
-    },
-    {
-      "time": "Nov 28, 11:01",
-      "text": "India's delimitation bill proposes 50% more seats and a freeze on state shares until 2051",
-      "link": "articles/india-delimitation-bill-lok-sabha-seats-freeze-2051.html"
-    },
-    {
-      "time": "Nov 28, 08:33",
-      "text": "Kuwait summons Iran ambassador after drone attack kills two Italian technicians",
-      "link": "articles/kuwait-summons-iran-ambassador-after-drone-attack-kills-two-italians.html"
     }
   ],
   "liveUpdates": [
