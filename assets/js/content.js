@@ -9,13 +9,106 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat"
+    "heroSlug": "trump-blocks-netanyahu-plan-to-strike-iran-this-week"
   },
   "breaking": {
-    "text": "Pedro Sánchez resigns as Socialist leader after Spain election defeat",
-    "link": "articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html"
+    "text": "Trump blocks Netanyahu's plan to strike Iran this week",
+    "link": "articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html"
   },
   "articles": [
+    {
+      "slug": "trump-blocks-netanyahu-plan-to-strike-iran-this-week",
+      "sections": [
+        "war-conflict",
+        "politics"
+      ],
+      "section": "war-conflict",
+      "headline": "Trump blocks Netanyahu's plan to strike Iran this week",
+      "dek": "The Israeli leader sought US approval for a fresh strike and said Israel would act alone, but was discouraged by the Trump administration, which wants a new Israeli government in place first.",
+      "date": "December 2, 2026",
+      "source": "Associated Press",
+      "source_url": "https://www.arabnews.com/middle-east/netanyahu-backed-off-from-striking-iran-this-week-after-failing-to-get-us-support-officials-say-3014729",
+      "body": [
+        "President Donald Trump has blocked a plan by Israel's caretaker prime minister, Benjamin Netanyahu, to launch a fresh strike on Iran this week, discouraging him from going ahead after weeks of pressing for American approval, officials have told the Associated Press.",
+        "Mr Netanyahu sought Washington's permission for the operation and said Israel would act alone, but asked the United States to help defend Israel against any Iranian counterattack, a regional diplomat told the news agency. The request met resistance, and a regional security official said Israel was \"a step away\" from launching a strike this week.",
+        "Mr Trump confirmed on Sunday that he had not given the go-ahead. \"You have to find out who the government is before you go on a strike against Iran,\" he told the news site Axios. He also cast doubt on Mr Netanyahu's claims about Iranian chemical weapons efforts and, according to Axios, intends to defer any decision on further action until the new year.",
+        "Mr Netanyahu's office rejected the account, calling the Associated Press report \"fake news\". The New York Times, meanwhile, reported that Mr Netanyahu was still preparing to attack in the coming days despite Mr Trump's public opposition, a sign that the plan may be paused rather than abandoned.",
+        "The pressure on Mr Trump has been matched by manoeuvring in Jerusalem. At a two-hour meeting on Sunday at the Kirya military headquarters in Tel Aviv, Mr Netanyahu asked his main rival, former military chief Gadi Eisenkot, to back a strike as early as this week and offered to arrange a joint call with Mr Trump, CNN reported, citing two sources familiar with the matter. Mr Eisenkot refused, arguing that there was no immediate need for another operation and opposing any Israeli strike carried out without American involvement. Mr Netanyahu's office said the reports about the conversation were \"totally false\".",
+        "Mr Netanyahu leads a caretaker government after his coalition lost its parliamentary majority in the October 27 election, and he is fighting for his political survival as opponents try to build a coalition to replace him. He had already offered Mr Eisenkot [[LINK: netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail | the first turn as prime minister under a unity rotation]], but those efforts appear to have stalled. Mr Eisenkot, who has signed coalition agreements with Yair Golan's Democrats and Avigdor Liberman's Yisrael Beytenu, has three weeks left under the mandate given to him by President Isaac Herzog. According to the Associated Press, another round of fighting could help Mr Netanyahu form an emergency government and stay in office, but it would also risk significant Iranian retaliation and a renewed war. Mr Netanyahu has indicated he would give up the post, Axios reported, but only after he had \"finished the job\" with Iran and the security situation had stabilised.",
+        "[[IMAGE: https://images.pexels.com/photos/27358607/pexels-photo-27358607.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: Jerusalem's historic skyline. Photo: Viktor Solomonik / Pexels]]",
+        "The two countries have already fought a short, destructive war this year. In February, Israel and the United States launched a surprise attack on Iran, followed by weeks of heavy air strikes on its leaders and nuclear and military sites. Iran hit back at Israel and American allies in the Gulf and effectively closed the Strait of Hormuz, the waterway through which a fifth of the world's traded oil and gas had passed before the conflict. A June ceasefire quickly crumbled, and sporadic exchanges have continued since. The United States has since restored some traffic, but at a heavy cost, and ships continue to come under attack, just days ago, [[LINK: us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz | the US destroyed an Iranian sea drone laying mines in the strait]].",
+        "For Mr Trump, the timing is awkward. New strikes would come as he prepares to deal with a Democratic-controlled Congress after Democrats defeated Republicans in last month's midterm elections, in part by attacking his handling of the war. American officials have pressed Mr Netanyahu on the wisdom of striking before a new Israeli government is formed, and regional allies have spent days in round-the-clock diplomacy to head it off, with European officials joining over fears of a winter spike in energy prices. The economic pressure on Tehran is already severe: [[LINK: iran-rial-hits-record-low-3-million-per-dollar-us-blockade | Iran's currency has fallen to a record low against the dollar as the US blockade bites]]. Earlier this month Mr Trump was reported to be weighing a new round of extensive strikes on Iran; in October he reportedly opposed Mr Netanyahu's plans ahead of the midterms.",
+        "No strike order has been issued, American and Israeli officials told Axios, although US Central Command has been told to stay ready to resume major combat operations against Iran if required. \"We are waiting to hear back from the Americans after the Thanksgiving holiday,\" an Israeli official told the news site. Mr Trump was expected to consult his national security team on Monday. Iran, for its part, has threatened massive retaliation if it is attacked. The dispute has also complicated Mr Trump's Gaza diplomacy: he has been meeting his Board of Peace officials, who oversee the ceasefire in effect since October 2025, about the plan, including the disarmament of Hamas and [[LINK: israel-approves-international-force-to-disarm-hamas-in-gaza | the deployment of an international stabilisation force]].",
+        "For now the strike is off, but with the decision deferred rather than settled and Mr Netanyahu still pressing his case, the question is likely to return in the new year. Two American officials told Axios they believed the remarks reflected his actual position, while cautioning it could change.",
+        "Sources: Associated Press (via Arab News, Dec 1, 2026); The Jerusalem Post (Dec 1, 2026); CNN (via ABP Live, Dec 1, 2026); Axios (via Moneycontrol, Nov 30, 2026); The New York Times (via Gulf News, Dec 1, 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/16701076/pexels-photo-16701076.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: The White House in Washington, DC. Photo: Soly Moses / Pexels",
+      "reviewed": true
+    },
+    {
+      "slug": "lok-sabha-passes-delimitation-bill-363-166",
+      "sections": [
+        "politics",
+        "world"
+      ],
+      "section": "politics",
+      "headline": "Lok Sabha passes Delimitation Bill 363-166, clearing the way for 850 seats and women's quota",
+      "dek": "The 363-166 vote, ten more than the two-thirds majority required, came after two days of heated debate that split the opposition INDIA bloc, and it is only the first hurdle, with the Rajya Sabha and 14 state legislatures still to come.",
+      "date": "December 1, 2026",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
+      "body": [
+        "India's Lok Sabha on Tuesday passed the delimitation package by 363 votes to 166, clearing the two-thirds majority the government failed to win in April and setting in motion the biggest redrawing of the country's electoral map in decades, along with a one-third quota for women in Parliament.",
+        "Speaker Om Birla announced the result on Tuesday evening. Of the 539 MPs in the Lok Sabha, one seat vacant after the death of BJP MP Abhijit Gangopadhyay that morning, 530 were present, with 363 in favor, 166 against and one abstention. The constitutional amendment needed 353 votes, two-thirds of those present and voting, and cleared the mark by ten. The package comprises the Constitution (132nd Amendment) Bill, 2026, the Delimitation (Second) Bill, 2026, and the Union Territories Laws (Amendment) Second Bill, 2026.",
+        "The package expands the Lok Sabha from 543 seats to a maximum of 850, 815 from the states and 35 from the Union Territories, and raises the maximum size of state assemblies from 500 to 650. Crucially, it freezes each state's share until 2051, while boundaries inside each state will be redrawn on the 2011 Census. The 33% women's reservation takes effect only after the first delimitation under the new framework, tying the quota to the 2029 election. It is the framework [[LINK: india-delimitation-bill-lok-sabha-seats-freeze-2051 | approved by the Cabinet days earlier]].",
+        "[[IMAGE: https://images.pexels.com/photos/789750/pexels-photo-789750.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: India Gate in New Delhi. Photo: Asif Methar / Pexels]]",
+        "The vote reversed a defeat in April, when the same constitutional amendment won 298 votes against 230 and fell short of the two-thirds mark. The original plan would have redistributed seats on population, and southern states feared losing ground: projections showed Tamil Nadu falling from 39 seats to 32, while Uttar Pradesh rose from 80 to 89. The revised framework, introduced in November, raises every state's seats by the same 50% instead. That change brought the DMK on board.",
+        "But the victory came at a public cost. Ahead of the vote, Rahul Gandhi called support for the bill a test of courage: 'Jo dar gaya, woh mar gaya', those who are afraid are finished. He alleged MPs were being threatened into backing the bill, naming Supriya Sule of the NCP(SP). Sule rejected the claim at once: 'Rahul ji, that is not true. Don't say. That is very unfair.' Kanimozhi defended the DMK's support, saying: 'We stood for fair delimitation, not no delimitation.' She added: 'You dare to call us traitors. I proudly say in this House that we are the Kattabommans who are standing for Tamil rights.'",
+        "The hours before the vote were chaotic. Congress MP Prashant Padole was injured in a road accident near Nagpur. The Congress alleged he was being prevented from leaving hospital and approached the Supreme Court, which said there should be no obstruction to his travel but did not order clearance for his flight. Padole waited at Nagpur airport while Gandhi called the episode 'vote chori' playing out live. Shah denied any minister had ordered the aircraft stopped, though the delay's cause was not established. Gaurav Gogoi claimed a BJP MP was offering 'bags of money' for votes; an NCP(SP) legislator alleged three MPs had been offered 90 to 130 crore rupees each. Neither claim was independently established. RJD MPs tore copies of the bill, and opposition amendments were rejected.",
+        "The vote exposed the fractures in [[LINK: indias-opposition-stages-protests-against-meta-over-account | India's opposition]]. The BJP-led National Democratic Alliance holds 301 MPs; with 22 from the DMK, 20 from the Nationalist Citizens Party of India, the breakaway Trinamool faction, eight from Sharad Pawar's NCP(SP) and four from the YSR Congress, its tally reached 355. At least seven MPs appear to have cross-voted. Ten MPs were absent, among them Kalyan Banerjee, suspended since the monsoon session, and Sajda Ahmed and Shatrughan Sinha, unwell. Kirti Azad, a Trinamool MP aligned with Banerjee, voted for the bill, prompting Mahua Moitra to call him and Ahmed 'two traitors within the TMC', her allegation.",
+        "The debate also raised questions about a bigger Parliament. Congress MP Shashi Tharoor warned of 'more representatives, less representation', noting the first Lok Sabha sat about 135 days a year, against about 55 for the 17th. AIMIM chief Asaduddin Owaisi noted Muslims held 4.42% of seats in the 18th Lok Sabha, against about 9% in 1980. Shah replied that this was Parliament, not a Congress office, and ruled out religion-based reservation: 'As long as even a single BJP MP is present in this House, we will not allow Muslim reservation.'",
+        "DMK chief M.K. Stalin posted: 'DMK has fought! Tamil Nadu has won!'. Kanimozhi said Tamil Nadu had kept its 7.18% share and extended the freeze for 25 years. The vote came as the government also [[LINK: india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff | opened fresh trade talks with Washington]]. The Lok Sabha vote is only the first hurdle. The amendment must now pass the Rajya Sabha under Article 368, needing a majority of the House's total membership, at least 123 of 245, and two-thirds of those present and voting, or 164 if all vote. Because it changes how states are represented, it must then be ratified by at least half the state legislatures, 14 of 28, before going to the President for assent. Whether the same arithmetic holds in the Upper House and the state capitals will decide if the redrawing becomes law.",
+        "Sources: The Hindu (live blog, Dec 1, 2026); Outlook India (Dec 1, 2026); The Print (Dec 1, 2026)."
+      ],
+      "related": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/1280px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
+      "imageCaption": "File photo: The new Parliament building in New Delhi, where the Lok Sabha passed the delimitation package on Tuesday. Photo: Ministry of Parliamentary Affairs / PIB (Government Open Data License, India)",
+      "reviewed": true
+    },
+    {
+      "slug": "us-military-kills-six-in-strike-on-alleged-drug-boat-in-caribbean-sea",
+      "sections": [
+        "war-conflict",
+        "us"
+      ],
+      "section": "war-conflict",
+      "headline": "US military kills six in strike on alleged drug boat in Caribbean Sea",
+      "dek": "The strike on Monday brings the death toll from the Trump administration's campaign against suspected drug-trafficking boats to at least 246 since September 2025, as legal challenges and questions over the operation's lawfulness continue to grow.",
+      "date": "December 1, 2026",
+      "source": "Associated Press",
+      "source_url": "https://www.thehindu.com/news/international/us-military-kills-6-in-strike-on-alleged-drug-boat-in-caribbean-sea/article71764072.ece",
+      "body": [
+        "The United States military said it blew up a boat accused of smuggling drugs in the Caribbean Sea on Monday, killing six people, in the latest strike in President Donald Trump's campaign against alleged traffickers in Latin America.",
+        "US Southern Command said the strike was carried out by Joint Task Force Western Hemisphere against a 'go-fast' vessel traveling along established narco-trafficking routes. In a post on social media, the command described it as a 'lethal, kinetic strike' and said: 'Confirmed intelligence revealed the vessel's active involvement in narco-trafficking.' It did not say what drugs, if any, were on board, and it published no evidence that the boat was carrying narcotics. A black-and-white video posted alongside the announcement showed a small boat riding the waves before it disappeared in an explosion.",
+        "[[IMAGE: https://images.pexels.com/photos/8002151/pexels-photo-8002151.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: a speedboat cruising in the Caribbean Sea off Bonaire. Photo: Chris Jones / Pexels]]",
+        "The six deaths bring the number of people killed in such boat strikes to at least 246 since the Trump administration began targeting vessels it calls 'narcoterrorists' in September 2025, according to counts by the Associated Press and Al Jazeera. The strikes have taken place in the Caribbean Sea and the eastern Pacific Ocean. An AFP tally puts the toll at more than 200.",
+        "Mr Trump has said the United States is in 'armed conflict' with drug cartels, and that the strikes cut the supply of drugs reaching the country and the overdose deaths they cause among Americans. But his administration has offered little evidence to support its description of the people killed as 'narcoterrorists', and it has not published the intelligence behind individual strikes.",
+        "The boat campaign is one of several fronts on which the US military has used force under Mr Trump in recent days, including [[LINK: us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz | a strike on an Iranian sea drone that was laying mines in the Strait of Hormuz]].",
+        "The strikes have drawn intense scrutiny from Democratic lawmakers and military legal scholars, who say the attacks amount to extrajudicial killings on the high seas. A United Nations human rights expert concluded last month that the US attacks in the Caribbean and the Pacific violate international law and may amount to crimes against humanity.",
+        "Questions of accountability for killings carried out in the name of fighting drugs are also being tested in court elsewhere. [[LINK: duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings | Former Philippine president Rodrigo Duterte pleaded not guilty at the International Criminal Court on Monday]] over killings during his own anti-drugs campaign. The case is being watched as a test of whether leaders can be held criminally responsible for drug-war deaths.",
+        "Critics have also questioned whether the strikes work. The fentanyl behind many drug deaths in the United States is typically trafficked over land from Mexico, where it is produced with chemicals imported from China and India, rather than carried in small boats across the Caribbean. The administration has not directly answered that criticism.",
+        "The campaign has already spawned two lawsuits against the Trump administration: one from Ecuadorian fishermen who survived a boat strike, and another from the families of two Trinidadian nationals killed in a separate attack.",
+        "There is no sign the campaign is slowing. Mr Trump has continued to defend the strikes even as the legal and political pressure builds, and the issue now sits alongside his wider foreign policy agenda, from [[LINK: trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks | his push for a Ukraine peace deal]] to [[LINK: israel-approves-international-force-to-disarm-hamas-in-gaza | the Gaza stabilisation force approved by Israel on Monday]]. What happens in the courts, and in Congress, may matter more than what happens at sea.",
+        "The military has not named the six people killed on Monday, and no independent account of what the boat was carrying has been published. For now, the only public record of the strike is the military's statement that the intelligence was confirmed, and a video of the explosion.",
+        "Sources: Associated Press, via The Hindu; Al Jazeera; US Southern Command (all Dec 1, 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/8002149/pexels-photo-8002149.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: a speedboat in the Caribbean Sea off Bonaire. Photo: Chris Jones / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat",
       "sections": [
@@ -5198,6 +5291,21 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 1, 21:28",
+      "text": "Trump blocks Netanyahu's plan to strike Iran this week",
+      "link": "articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html"
+    },
+    {
+      "time": "Dec 1, 17:27",
+      "text": "Lok Sabha passes Delimitation Bill 363-166, clearing the way for 850 seats and women's quota",
+      "link": "articles/lok-sabha-passes-delimitation-bill-363-166.html"
+    },
+    {
+      "time": "Dec 1, 12:44",
+      "text": "US military kills six in strike on alleged drug boat in Caribbean Sea",
+      "link": "articles/us-military-kills-six-in-strike-on-alleged-drug-boat-in-caribbean-sea.html"
+    },
+    {
       "time": "Dec 1, 08:44",
       "text": "Pedro Sánchez resigns as Socialist leader after Spain election defeat",
       "link": "articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html"
@@ -5231,21 +5339,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 30, 04:46",
       "text": "Israel approves international force to disarm Hamas in Gaza in 'turning point' for Trump's peace plan",
       "link": "articles/israel-approves-international-force-to-disarm-hamas-in-gaza.html"
-    },
-    {
-      "time": "Nov 30, 03:18",
-      "text": "Spain's right wins snap election as Sánchez concedes defeat and Vox surges",
-      "link": "articles/spain-election-results-feijoo-wins-sanchez-concedes-vox-surge.html"
-    },
-    {
-      "time": "Nov 29, 16:47",
-      "text": "Pakistan deploys troops to Saudi Arabia under Mecca defense pact as Houthi attacks continue",
-      "link": "articles/pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks.html"
-    },
-    {
-      "time": "Nov 29, 13:02",
-      "text": "Zelenskyy says Ukraine ready for ceasefire along current front line",
-      "link": "articles/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line.html"
     }
   ],
   "liveUpdates": [

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/lok-sabha-passes-delimitation-bill-363-166.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Lok Sabha passes Delimitation Bill 363-166, clearing the way for 850 seats and women&#x27;s quota</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/us-military-kills-six-in-strike-on-alleged-drug-boat-in-caribbean-sea.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>US military kills six in strike on alleged drug boat in Caribbean Sea</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html</loc>
     <news:news>
       <news:publication>
