@@ -9,13 +9,45 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings"
+    "heroSlug": "trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks"
   },
   "breaking": {
-    "text": "Duterte pleads not guilty at ICC trial over Philippines drug war killings",
-    "link": "articles/duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings.html"
+    "text": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
+    "link": "articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html"
   },
   "articles": [
+    {
+      "slug": "trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks",
+      "sections": [
+        "politics",
+        "war-conflict"
+      ],
+      "section": "politics",
+      "headline": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
+      "dek": "After about three hours at Mar-a-Lago, the two leaders said security guarantees were nearly settled and it would be clear within weeks whether a deal is possible, but the fate of the Donbas and the Zaporizhzhia nuclear plant remain open.",
+      "date": "December 1, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/europe/zelenskiy-meet-trump-florida-talks-ukraine-peace-plan-2025-12-28/",
+      "body": [
+        "Donald Trump said the United States and Ukraine were “getting a lot closer, maybe very close” to a deal to end the war in Ukraine, after about three hours of talks with Volodymyr Zelenskyy at his Mar-a-Lago resort in Florida on Sunday. But both acknowledged the hardest questions, the Donbas and the Zaporizhzhia nuclear plant, remain unresolved.",
+        "The two presidents spoke at a joint news conference late on Sunday afternoon after the meeting, in a markedly warmer tone than their earlier encounters. Trump said it would be clear “in a few weeks” whether the negotiations would succeed, adding: “We are close to the end of the process.” He set no firm deadline.",
+        "On the question of what would protect Ukraine after any deal, Zelenskyy said an agreement on security guarantees had been reached. Trump was slightly more cautious, saying they were 95 percent of the way there, and that European countries would “take over a big part” of the effort with American backing.",
+        "The tone of the day was the clearest change. Trump praised Zelenskyy’s leadership and described the Ukrainian president and his people as courageous. Zelenskyy, in turn, thanked Trump repeatedly, a contrast with earlier tensions over Kyiv’s gratitude for American mediation. Zelenskyy later called it a “strong and substantive meeting” covering the full range of issues.",
+        "“It’s unresolved, but it’s getting a lot closer. That’s a very tough issue,” Trump said of the Donbas, the eastern region Russia wants in full. Kyiv wants the map frozen at the current lines; Moscow wants the whole region. The US has proposed a compromise, a free economic zone if Ukraine pulls out, though how it would work is unclear.",
+        "Zelenskyy said ahead of the talks that about 90 percent of a peace framework was agreed, the rest being the hardest issues. He has said he would consider putting any final agreement to a national referendum, but stressed a ceasefire would be essential to ensure any deal holds. [[LINK: zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line | Zelenskyy said Ukraine was ready to stop fighting along the current front line]] Asked about the offer later the same day after returning to Washington, Trump called it “progress”: “Yeah, I think so. I do believe so.”",
+        "The Zaporizhzhia nuclear power plant is the other open question. US negotiators have proposed shared control of the plant, and Trump said progress had been made on its fate, citing Russian restraint around the facility as a positive signal. Power-line repairs have begun there after a local ceasefire brokered by the International Atomic Energy Agency.",
+        "Putin’s shadow hung over the talks even though he was not there. Trump said he spoke to Putin shortly before Zelenskyy arrived, in a call he described as productive; the Kremlin called it friendly. Kremlin aide Yuri Ushakov said Putin told Trump a 60-day ceasefire proposed by the EU and Ukraine would prolong the war, and that Kyiv needed to decide on the Donbas “without further delay”. Moscow also agreed to set up working groups on economic and security concerns. Trump said he would call Putin again, and repeated his belief that Putin is serious about a settlement, a view that worries Kyiv’s allies. [[LINK: zelensky-criticises-strange-trump-putin-friendship-in-bbc | Zelenskyy criticises the ‘strange’ Trump-Putin friendship in a BBC interview last week]]",
+        "[[IMAGE: https://images.pexels.com/photos/13172742/pexels-photo-13172742.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: Kyiv, seen from above along the Dnipro River. Photo: Kostiantyn Klymovets / Pexels]]",
+        "The talks sit on weeks of competing drafts. A 20-point plan friendlier to Kyiv was spun off from a Russian-led 28-point plan drawn up with US envoy Steve Witkoff, Trump’s son-in-law Jared Kushner and Russian envoy Kirill Dmitriev, which became public in November. US-mediated trilateral talks in Abu Dhabi have so far produced only a prisoner exchange. Zelenskyy says Ukrainian and US delegations will meet again this week to finalize key elements of the framework, and European officials plan to travel to Washington.",
+        "The fighting has not paused for the diplomacy. The day before the meeting, Russian forces struck Kyiv and other Ukrainian cities with hundreds of missiles and drones, knocking out power and heating in parts of the capital. Zelenskyy said Russia had fired more than 1,960 drones, 1,600 guided bombs and eight missiles at Ukraine in the past week alone. A strike on Zaporizhzhia overnight injured 10 people, including two children; a drone strike on a Dnipro apartment block a day earlier killed one man and injured two others, including a six-year-old boy; and a strike in Odesa on November 29 killed at least one woman. [[LINK: russia-ukraine-missile-attack | Russia launched one of the largest missile attacks of the war on Ukraine earlier this month]]",
+        "Not everyone is convinced the momentum is real. Thomas Melia, a former senior US State Department official now at Georgetown University, told RFE/RL he doubted the ceasefire offer changed Kyiv’s long-standing position, “let’s stop shooting and then let’s talk”, as he put it, and warned a ceasefire without credible monitoring could let Russia regroup. But Kushner says talks are progressing and Moscow is open to robust guarantees. “We agreed that a security guarantee is the key milestone in achieving lasting peace,” Zelenskyy said after the meeting. Whether the two sides can close the last, hardest gap, and whether Moscow will accept what Washington and Kyiv agree, remains to be seen.",
+        "Sources: Reuters; CNN, via The Gaze; RFE/RL, via OilPrice (all Nov 29-30 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/10906970/pexels-photo-10906970.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: West Palm Beach, Florida, where Donald Trump's Mar-a-Lago resort hosted the talks. Photo: Lauren Hedges / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings",
       "sections": [
@@ -5137,6 +5169,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Nov 30, 20:45",
+      "text": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
+      "link": "articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html"
+    },
+    {
       "time": "Nov 30, 19:25",
       "text": "Duterte pleads not guilty at ICC trial over Philippines drug war killings",
       "link": "articles/duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings.html"
@@ -5180,11 +5217,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 29, 09:54",
       "text": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
       "link": "articles/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff.html"
-    },
-    {
-      "time": "Nov 29, 09:54",
-      "text": "Trump backs Iraq's takeover of Kurdish oilfields in crackdown on smuggling",
-      "link": "articles/trump-backs-iraq-takeover-of-kurdish-oilfields-in-smuggling-crackdown.html"
     }
   ],
   "liveUpdates": [
