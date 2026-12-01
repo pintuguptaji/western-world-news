@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Pedro Sánchez resigns as Socialist leader after Spain election defeat</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-01</news:publication_date>
+      <news:title>Trump and Zelenskyy &#x27;a lot closer&#x27; to Ukraine peace deal after Florida talks, but Donbas still unresolved</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings.html</loc>
     <news:news>
       <news:publication>
@@ -142,105 +164,6 @@
       </news:publication>
       <news:publication_date>2026-11-29</news:publication_date>
       <news:title>Netanyahu offers Eisenkot first turn as prime minister, but unity talks end without a deal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Canada&#x27;s Supreme Court upholds Quebec&#x27;s Bill 21 religious symbols ban in landmark ruling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/houthi-strike-saudi-aramco-jazan-refinery-kills-worker.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Houthi strike on Saudi Aramco&#x27;s Jazan refinery kills worker as Saudi Arabia bombs Yemen in return</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/india-delimitation-bill-lok-sabha-seats-freeze-2051.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>India&#x27;s delimitation bill proposes 50% more seats and a freeze on state shares until 2051</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/kuwait-summons-iran-ambassador-after-drone-attack-kills-two-italians.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Kuwait summons Iran ambassador after drone attack kills two Italian technicians</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/iran-claims-it-struck-us-aircraft-carrier-as-hormuz-blockade-battle-escalates.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Iran claims it struck US aircraft carrier as Hormuz blockade battle escalates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/hackers-break-into-us-air-force-flagship-cloud-platform.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Hackers break into US Air Force&#x27;s flagship cloud platform in major security breach</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/carly-rae-jepsen-s-viral-hit-proves-what-fans-knew-all-along.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Carly Rae Jepsen&#x27;s viral hit proves what fans knew all along</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/polls-open-in-taiwan-s-closely-watched-local-elections.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>Polls open in Taiwan&#x27;s closely watched local elections</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/poison-seller-kenneth-law-apologises-in-court-to-the.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-28</news:publication_date>
-      <news:title>&#x27;Poison seller&#x27; Kenneth Law apologises in court to the families of his victims</news:title>
     </news:news>
   </url>
 </urlset>

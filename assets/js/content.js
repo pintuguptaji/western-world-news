@@ -9,13 +9,42 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks"
+    "heroSlug": "pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat"
   },
   "breaking": {
-    "text": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
-    "link": "articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html"
+    "text": "Pedro Sánchez resigns as Socialist leader after Spain election defeat",
+    "link": "articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html"
   },
   "articles": [
+    {
+      "slug": "pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat",
+      "sections": [
+        "europe",
+        "politics"
+      ],
+      "section": "europe",
+      "headline": "Pedro Sánchez resigns as Socialist leader after Spain election defeat",
+      "dek": "Spain's prime minister stepped down as leader of the Socialist Party on Monday, a day after voters ended his eight years in power, and said he would give up his seat in parliament too, as the right prepares to govern with the far right.",
+      "date": "December 1, 2026",
+      "source": "Al Jazeera | **Source URL:** https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
+      "source_url": "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat",
+      "body": [
+        "Pedro Sánchez announced on Monday that he was stepping down as leader of Spain's Socialist Party, a day after voters ended his eight years as prime minister. Sánchez, who has led the Spanish Socialist Workers' Party (PSOE) since 2017 and governed since 2018, said he would also give up his seat in parliament, saying he wanted his party to make \"a fresh start\". He will stay on as acting prime minister until a new government is formed.",
+        "\"Obviously the result of yesterday's election is unequivocal,\" he said. \"The left doesn't have the votes, and another alternative majority has won, so ignoring it is not an option.\" He said he was quitting \"out of coherence, out of responsibility to the country, and of course to my organisation\", and predicted that the century-old party \"that has survived dictatorships, exile and defeats far harsher than this one, can rise to its feet once again, as it always has, and embark on a new beginning\". \"From now on, I'm just another party militant,\" he added. He also stepped down as president of the Socialist International. An interim leadership committee will run the PSOE until an extraordinary congress, expected after elections in May 2027.",
+        "In Sunday's snap election, [[LINK: spain-election-results-feijoo-wins-sanchez-concedes-vox-surge | the conservative People's Party won 132 of the 350 seats in the Congress of Deputies]], with the far-right Vox on 52 and Sánchez's Socialists on 116. With two seats held by the Navarrese People's Union, the right holds 186, ten more than the 176 needed for an absolute majority. Vox, which took about 16% of the vote and 19 more seats than in 2023, is now the kingmaker, set to enter national government for the first time since the end of Francisco Franco's dictatorship more than 50 years ago. The Socialists won 28.9% of the vote, down from 31.7% in 2023. Turnout passed 79%, the highest since Spain's return to democracy.",
+        "[[IMAGE: https://images.pexels.com/photos/14366474/pexels-photo-14366474.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: Plaza Mayor in Madrid. Photo: Luis Quintero / Pexels]]",
+        "Sánchez called the snap election in October, gambling on a fresh mandate after parliament voted down two emergency housing decrees. Instead, voters punished him for the cost of living, the housing crisis and two deadly rail disasters this year, including the high-speed crash near Toledo in October in which 69 people were killed, and for corruption cases close to the prime minister: his brother was barred from public office for nine years in July, while his wife faces trial on embezzlement and influence-peddling charges that both deny. His minority government had not passed a budget since 2023, and a 2025 nationwide power outage damaged its reputation. [[LINK: spanish-pm-and-rivals-rally-supporters-in-final-pitch-for | In the final days of the campaign, Sánchez and his rivals criss-crossed the country]], but the Socialists lost five seats on 2023 while the PP emerged as the largest party.",
+        "Sánchez's exit removes the last left-wing leader of a major European Union country, and the reaction from the European right was swift. France's Marine Le Pen said the vote confirmed \"a patriotic wave is sweeping across Europe\", while Germany's far-right AfD leader Alice Weidel wrote that \"we will make the much-needed change possible in Germany too!\" Donald Trump, with whom Sánchez repeatedly clashed over NATO spending, called the outcome \"great news\" and congratulated the PP leader, Alberto Núñez Feijóo, on a \"very big and important win\". \"Spain has a chance to be great again,\" Trump wrote. \"Liberal 'leadership' under Sanchez, a DISASTER, has been soundly defeated.\"",
+        "Sánchez had stood out in Europe for positions that set him apart from most of his counterparts. On migration, Spain welcomed newcomers while hardline stances became the norm across the continent, and his government sought to regularise the status of hundreds of thousands of migrants. On Gaza, Spain was among the first Western European countries to recognize Palestine as a state in 2024, alongside Ireland and Norway, and imposed a sweeping arms embargo on Israel. Nic Lawley of the Chatham House think tank said the EU's anti-immigration hawks would be happy to see Sánchez go. [[LINK: in-charts-how-power-could-shift-in-europes-big-year-of | Europe now enters a year of elections]] in which the right hopes to build on Spain's result, with a presidential poll in France and legislative elections in Poland and Italy ahead.",
+        "The question now is what kind of government Feijóo forms. The PP leader, 65, a former president of Galicia who campaigned on tackling the housing crisis and cutting taxes, said after Sánchez's announcement that \"respect is the only response\" and that \"Spain is turning the page\". Vox leader Santiago Abascal said forming a government could take \"days or weeks\". The two parties, which already govern together in four regions, have yet to say whether Vox will join the cabinet or support Feijóo from outside. The new lower house meets on December 23 to elect a speaker. Feijóo will then need 176 votes in an investiture vote, or more votes for than against in a second vote 48 hours later. For the Socialists, the search for a successor begins now; Sánchez has not said what he plans to do next.",
+        "Sánchez leaves office after eight and a half years in power, a period of healthy economic growth and a large increase in the minimum wage that ended in a defeat he himself described as unequivocal. His snap-election gamble has instead handed power to the right, with the far right poised to enter national government for the first time in more than 50 years.",
+        "Sources: CNN; Al Jazeera; Le Monde; Reuters; Dawn (all Nov 30-Dec 1, 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/11807423/pexels-photo-11807423.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: the Palacio de Cibeles in Madrid. Photo: Alex Quezada / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks",
       "sections": [
@@ -5169,6 +5198,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 1, 08:44",
+      "text": "Pedro Sánchez resigns as Socialist leader after Spain election defeat",
+      "link": "articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html"
+    },
+    {
       "time": "Nov 30, 20:45",
       "text": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
       "link": "articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html"
@@ -5212,11 +5246,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 29, 13:02",
       "text": "Zelenskyy says Ukraine ready for ceasefire along current front line",
       "link": "articles/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line.html"
-    },
-    {
-      "time": "Nov 29, 09:54",
-      "text": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
-      "link": "articles/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff.html"
     }
   ],
   "liveUpdates": [
