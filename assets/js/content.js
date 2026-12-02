@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu"
+    "heroSlug": "russia-daytime-missile-attack-on-kyiv-kills-five"
   },
   "breaking": {
-    "text": "Eisenkot signs coalition deal with Bennett and Lapid, moving closer to ousting Netanyahu",
-    "link": "articles/eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu.html"
+    "text": "Russia launches daytime missile attack on Kyiv, killing five and wounding 58",
+    "link": "articles/russia-daytime-missile-attack-on-kyiv-kills-five.html"
   },
   "articles": [
+    {
+      "slug": "russia-daytime-missile-attack-on-kyiv-kills-five",
+      "sections": [
+        "war-conflict",
+        "world"
+      ],
+      "section": "war-conflict",
+      "headline": "Russia launches daytime missile attack on Kyiv, killing five and wounding 58",
+      "dek": "Four ballistic missiles, 36 cruise missiles and nearly 100 drones struck the Ukrainian capital in a rare daytime attack that also hit a bridge in Cherkasy and left power out in nine regions.",
+      "date": "December 2, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv",
+      "body": [
+        "Russia launched a rare daytime missile and drone attack on Kyiv on Tuesday, killing at least five people and wounding 58, hours after President Volodymyr Zelenskyy warned residents a strike was imminent.",
+        "Zelenskyy said the attack involved four ballistic missiles, 36 cruise missiles and nearly 100 drones of various types. Some were shot down, he said, but others struck their targets. Explosions rang out across the capital shortly after the warning.",
+        "In Kyiv's northern Obolonskyi district, debris struck the first floor of a 25-storey residential building and damaged a school, a kindergarten and a hospital, Mayor Vitali Klitschko said. At least 58 people were wounded, 25 of them taken to hospital. Thousands of residents took shelter in underground metro stations as temperatures hovered around minus 3C, and the city's bridges were closed for several hours during the attack.",
+        "A sixth person was killed elsewhere in the Kyiv region, officials said. In Zaporizhzhia, in the south-east, an overnight Russian strike hit a three-storey residential building, killing one person and injuring several others, the regional governor said.",
+        "The attack also struck the bridges Zelenskyy says Russia is targeting to split Ukraine in two. In the central Cherkasy region, a road bridge across the Dnipro River was hit and traffic rerouted while authorities assessed the damage. Cherkasy governor Igor Taburets said \"transport infrastructure\" had been targeted; Russia's defense ministry said a span of a road-rail bridge there had been destroyed, claiming it moved troops and military supplies. Zelenskyy has said Moscow is repeatedly striking the Dnipro crossings to split Ukraine in two, and wants to make its cities unlivable by hitting power and water as winter sets in.",
+        "[[IMAGE: https://images.pexels.com/photos/14056950/pexels-photo-14056950.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: The Paton Bridge over the Dnipro in Kyiv. Photo: Nadin Nandin / Pexels]]",
+        "Russian attacks on energy infrastructure cut power on Tuesday in nine Ukrainian regions, Deputy Energy Minister Artem Nekrasov said: Vinnytsia, Donetsk, Dnipropetrovsk, Zhytomyr, Zaporizhia, Rivne, Sumy, Kharkiv and Kherson. In Kyiv, Klitschko reported disruption to electricity, heating and water. Prime Minister Sergiy Koretskyi said energy facilities in seven regions were damaged, along with transport links, businesses and homes. \"This is how the Russians are trying to paralyze life in the cities, including the capital,\" he said.",
+        "Drone fragments also hit the residence of Britain's ambassador in Kyiv, slightly damaging it. No one was harmed, a British spokesman said. Prime Minister Andy Burnham called it a \"reckless Russian attack\", and Foreign Secretary Ed Miliband said Britain had summoned Russia's charge d'affaires in London.",
+        "Zelenskyy vowed Ukraine would respond. \"We will respond to Russia for this strike and all its other attacks,\" he said. He accused Moscow of trying to break Ukraine by exploiting its shortage of air defenses. \"We know what Russia's up to: they want to break Ukraine and are exploiting the fact that, unfortunately, there is a shortage of air defense assets and delays in deliveries from partners,\" he wrote on social media. For weeks he has urged the Trump administration to deliver promised US-made Patriot interceptors, the only weapon Kyiv has that can down a ballistic missile, and warned of further Russian attacks on logistics and transport links.",
+        "The strikes came a day after Zelenskyy held what he called an \"unprecedented meeting\" in Kyiv with General Alexus Grynkewich, NATO's Supreme Allied Commander Europe, on concrete options for the security guarantees Ukraine wants in any settlement. Senior European Union representatives also took part, and Zelenskyy said documents on the guarantees were already being considered. In an interview broadcast on Sunday, he [[LINK: zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line | said Kyiv was ready for a ceasefire along the current front line]] but would not recognize Russia's annexation of Ukrainian land.",
+        "NATO Secretary General Mark Rutte, speaking in Brussels as the attacks went ahead, called the campaign \"desperate\" and \"reckless\". \"The 32 allies standing together in NATO are not a threat to you. But we are more powerful than you. You cannot beat our unity, and you cannot defeat our military,\" he told Russia and other \"potential adversaries\". Poland's defense minister, Wladyslaw Kosiniak-Kamysz, said Warsaw would immediately support any eastern-flank ally under attack, even if the alliance did not mobilise at once. On Monday, [[LINK: estonia-will-close-border-with-russia-to-secure-europe | Estonia closed all of its land border crossings with Russia]] for at least six months after a suspected sabotage attack on a defense company that Tallinn blames on Moscow.",
+        "US-brokered peace talks restarted in October after a nine-month pause, and both sides expect a fresh round before the end of the year, though no breakthrough is in sight. [[LINK: trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks | Trump and Zelenskyy met in Florida last week]], saying afterwards they were \"a lot closer\" to a peace deal, though the status of the Donbas region remains unresolved. Trump said last week he had asked President Vladimir Putin to \"pull back all military aggression\" against Europe, and that he did not know whether Putin would attend the G20 summit in Miami later this month. Russia is also seeking a local truce to repair the sole external power line to the Zaporizhzhia nuclear plant, held by Moscow since 2022, its nuclear provider Rosatom confirmed. Russia's war against Ukraine will enter its sixth year in 2027.",
+        "Russia said its forces downed 408 Ukrainian drones overnight, and reported one person killed and seven injured in a Ukrainian drone attack on Henichesk, in Russian-held Kherson region. The claims could not be independently verified. [[LINK: russia-ukraine-missile-attack | Russia's last large-scale missile attack on Ukraine came on November 20]], when it launched one of the largest barrages of the war.",
+        "Sources: Al Jazeera; Channel NewsAsia (Reuters); The Jerusalem Post (Reuters) (all Dec 1-2 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/8735108/pexels-photo-8735108.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An aerial view of Kyiv and the Dnipro River. Photo: Daniel Eliashevsky / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu",
       "sections": [
@@ -5417,6 +5450,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 2, 08:44",
+      "text": "Russia launches daytime missile attack on Kyiv, killing five and wounding 58",
+      "link": "articles/russia-daytime-missile-attack-on-kyiv-kills-five.html"
+    },
+    {
       "time": "Dec 2, 04:44",
       "text": "Eisenkot signs coalition deal with Bennett and Lapid, moving closer to ousting Netanyahu",
       "link": "articles/eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu.html"
@@ -5460,11 +5498,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 30, 19:25",
       "text": "Duterte pleads not guilty at ICC trial over Philippines drug war killings",
       "link": "articles/duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings.html"
-    },
-    {
-      "time": "Nov 30, 18:07",
-      "text": "India and US begin fresh trade talks in Delhi as Trump's 25% tariff threat hangs over a deal",
-      "link": "articles/india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff.html"
     }
   ],
   "liveUpdates": [
