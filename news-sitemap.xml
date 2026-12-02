@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/supreme-court-hears-arguments-in-ar-15-ban-case.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Supreme Court hears arguments in AR-15 ban case in major Second Amendment test</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html</loc>
     <news:news>
       <news:publication>

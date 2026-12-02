@@ -9,13 +9,42 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty"
+    "heroSlug": "supreme-court-hears-arguments-in-ar-15-ban-case"
   },
   "breaking": {
-    "text": "Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security",
-    "link": "articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html"
+    "text": "Supreme Court hears arguments in AR-15 ban case in major Second Amendment test",
+    "link": "articles/supreme-court-hears-arguments-in-ar-15-ban-case.html"
   },
   "articles": [
+    {
+      "slug": "supreme-court-hears-arguments-in-ar-15-ban-case",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "Supreme Court hears arguments in AR-15 ban case in major Second Amendment test",
+      "dek": "The justices heard challenges to bans in Illinois and Connecticut that could decide whether states may outlaw the country's most popular rifle. A ruling is expected by June 2027.",
+      "date": "December 2, 2026",
+      "source": "NPR",
+      "source_url": "https://www.wamc.org/2026-12-02/supreme-court-tackles-its-latest-gun-controversy-in-test-of-ar-15-style-weapons-bans",
+      "body": [
+        "The US Supreme Court heard arguments on Wednesday in the biggest gun-rights case in years, weighing whether the Second Amendment protects the right to own AR-15-style rifles, the most popular rifle in America, and whether states may ban them at all. The two consolidated cases, Khaya v. Cook County and Grant v. Higgins, challenge bans in Cook County, Illinois, and in Connecticut, and the court's answer could decide the fate of similar laws in 11 states and the District of Columbia.",
+        "[[IMAGE: https://images.pexels.com/photos/36623409/pexels-photo-36623409/free-photo-of-united-states-supreme-court-building-in-black-and-white.jpeg?auto=compress&cs=tinysrgb&w=1200 | The US Supreme Court building in Washington, D.C. Photo: Quang Vuong / Pexels]]",
+        "The justices heard an hour of argument on a single question: whether the Second and Fourteenth Amendments guarantee the right to possess AR-15 platform and similar semiautomatic rifles. A decision is expected by the end of the court's term, around June 2027, and the bans remain in force while the justices decide. Cook County's ordinance dates to 2006 and names about 125 rifles; Connecticut expanded its ban after the 2012 shooting at Sandy Hook Elementary School. Lower courts upheld both laws.",
+        "The weapon at the center of the case is a lightweight semiautomatic rifle, weighing about seven pounds, that can fire around 100 rounds a minute. It is derived from the military's M16, the \"AR\" in its name comes from ArmaLite, the original manufacturer, and the court itself noted last year that the AR-15 is \"the most popular rifle in the country.\" A National Firearms Survey published in April found that about 26.4 million Americans own an AR-15 or a similarly styled rifle.",
+        "The hearing came almost exactly 14 years after the December 2012 shooting at Sandy Hook, where a gunman killed 20 first-graders and six educators with a semiautomatic rifle. AR-15-style rifles have been used in several of the country's deadliest mass shootings since, including Las Vegas in 2017, where 60 people were killed, and Uvalde, Texas, in 2022, where 21 people were killed. Everytown Research found that all 10 of the highest-casualty mass shootings of the past decade involved assault weapons with large-capacity magazines.",
+        "Lawyers for the challengers argue the case turns on one phrase from the court's 2008 decision in District of Columbia v. Heller: weapons in \"common use\" cannot be banned. The plaintiffs used the phrase \"common use\" 56 times in their main brief. [[LINK: trump-blocks-netanyahu-plan-to-strike-iran-this-week | The Trump administration]], which is backing the challengers, used it 49 times in its own brief filed in September. Their lawyer, Peter Patterson, told NPR that the right to bear arms \"takes certain policy choices off the table for states.\"",
+        "Former Solicitor General Donald Verrilli Jr., arguing for the bans, told NPR the AR-15 is \"a military weapon that has just been downgraded a little bit,\" adding that \"in all other respects, it's as lethal as the M16 rifle that our ... infantry men and women are equipped with.\" In 1791, he noted, rifles could fire only two or three bullets in rapid succession. Cook County State's Attorney Eileen O'Neill Burke said the weapon is \"incredibly dangerous in a densely populated area like Chicago,\" and that \"one hundred percent of the children who were hit with this weapon at Sandy Hook died.\"",
+        "The legal fight turns on two of the court's own precedents. In Heller in 2008, Justice Antonin Scalia wrote that the Second Amendment protects an individual right to keep a handgun at home, and that bans are proper only if a weapon is \"dangerous and unusual\", though NPR noted Scalia misquoted Blackstone, whose passage says \"dangerous or unusual.\" In 2022, in New York State Rifle & Pistol Association v. Bruen, the court ruled that modern gun regulations must be consistent with \"the nation's historical tradition of firearm regulation.\" A federal ban on semiautomatic weapons was in force from 1994 until it expired in 2004. Cook County had also asked the justices to dismiss its case as moot; the court deferred that question until after the argument.",
+        "The court has a 6-3 conservative majority, and at least four conservative justices have already signalled scepticism about the bans. Justice Clarence Thomas wrote last year that he \"would not wait to decide whether the government can ban the most popular rifle in America.\" Justice Samuel Alito wrote in 2016 that a weapon's dangerousness is \"irrelevant\" when it belongs to a class of arms in common use. Justice Neil Gorsuch voted last year to hear Maryland's ban challenge, and Justice Brett Kavanaugh has said there is a \"strong argument\" that AR-15s are protected. That leaves the focus on Chief Justice John Roberts and Justice Amy Coney Barrett. Billy Clark of the Giffords Law Center said Roberts \"recognizes the consequences\" and is likely to be \"cautious\" about enshrining such weapons in the Constitution. [[LINK: canada-supreme-court-upholds-quebec-bill-21-religious-symbols-ban | Canada's Supreme Court]] recently upheld Quebec's ban on religious symbols for public servants.",
+        "Nothing changes until the ruling, which is expected by June 2027. If the court strikes the bans down, the decision would reach every state with a similar law and could stop Congress from imposing new prohibitions. Any federal response would fall to the new Congress after [[LINK: democrats-win-congress-midterms | the Democrats' midterm win]]. Adam Winkler, a law professor at the University of California, Los Angeles, told Al Jazeera that striking down the bans would \"feed the growing public backlash\" against easy access to deadly weapons. For now, the bans stand, and the country waits until next summer to learn whether they survive.",
+        "Sources: NPR; CNN; Al Jazeera (November 27, December 2, 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/36984943/pexels-photo-36984943/free-photo-of-sunny-day-at-the-united-states-supreme-court.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "The US Supreme Court building in Washington, D.C. Photo: Mark Stebnicki / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty",
       "sections": [
@@ -5478,6 +5507,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 2, 15:25",
+      "text": "Supreme Court hears arguments in AR-15 ban case in major Second Amendment test",
+      "link": "articles/supreme-court-hears-arguments-in-ar-15-ban-case.html"
+    },
+    {
       "time": "Dec 2, 12:43",
       "text": "Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security",
       "link": "articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html"
@@ -5521,11 +5555,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 1, 08:44",
       "text": "Pedro Sánchez resigns as Socialist leader after Spain election defeat",
       "link": "articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html"
-    },
-    {
-      "time": "Nov 30, 20:45",
-      "text": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
-      "link": "articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html"
     }
   ],
   "liveUpdates": [
