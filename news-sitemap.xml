@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Eisenkot signs coalition deal with Bennett and Lapid, moving closer to ousting Netanyahu</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/at-cop31-conflict-over-climate-science-slows-action-on.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>At COP31, conflict over climate science slows action on global warming</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s.html</loc>
     <news:news>
       <news:publication>
