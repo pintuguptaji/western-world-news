@@ -9,13 +9,41 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "russia-daytime-missile-attack-on-kyiv-kills-five"
+    "heroSlug": "kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty"
   },
   "breaking": {
-    "text": "Russia launches daytime missile attack on Kyiv, killing five and wounding 58",
-    "link": "articles/russia-daytime-missile-attack-on-kyiv-kills-five.html"
+    "text": "Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security",
+    "link": "articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html"
   },
   "articles": [
+    {
+      "slug": "kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security",
+      "dek": "North Korea's leader received a 21-gun salute on his first state visit to China in 44 years, as the two leaders pledged closer strategic cooperation and said nothing in public about Pyongyang's nuclear program.",
+      "date": "December 2, 2026",
+      "source": "Yonhap News Agency",
+      "source_url": "https://m-en.yna.co.kr/view/AEN20261202001454315",
+      "body": [
+        "North Korean leader Kim Jong Un and Chinese President Xi Jinping agreed on Tuesday to jointly defend their countries' sovereignty, security and development interests, as Kim made his first state visit to China, the first by a North Korean leader in 44 years. The two leaders reached the agreement during talks at the Great Hall of the People in Beijing, North Korea's state news agency KCNA reported on Wednesday, describing the meeting as taking place in a “constructive and trustworthy” atmosphere.",
+        "Kim arrived in Beijing on Tuesday afternoon aboard his armoured train, accompanied by his wife, Ri Sol Ju, and senior officials including Foreign Minister Choe Son Hui and party secretary Jo Yong Won. Xi welcomed him with a 21-gun salute, a military band and an honour guard at the Great Hall of the People, where children sang “North Korea-China Friendship is Everlasting” in Korean and Chinese. The two leaders then held talks lasting about two hours before a state banquet and an artistic performance in the evening. Kim's sister, Kim Yo Jong, was seen in Chinese state media footage of the delegation.",
+        "[[IMAGE: https://images.pexels.com/photos/5075259/pexels-photo-5075259.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: Tiananmen Square in Beijing, where the Great Hall of the People stands. Photo: Markus Winkler / Pexels]]",
+        "According to KCNA, the talks reached “a satisfactory consensus of views on the issue of further consolidating the political and comradely relations of trust and jointly defending the sovereignty, security and development interests of the two countries by ensuring close strategic communication through high-level visits.” Kim told Xi that developing ties with China was North Korea's “primary strategic task”, calling it “a firm choice of the party and the republic” to build the relationship into “the most unique, sincere and solid strategic partnership”. Xi said China would remain unchanged in its steadfast support for the friendship, and that its determination to defend the two countries' common interests would hold “no matter how the international situation may change”.",
+        "The leaders also agreed to develop cooperation in political, economic, cultural and other areas, with KCNA saying ties had “entered a new phase of vitality into the most powerful, forward-looking and strategic relations”. Xi called on both sides to unlock the potential for “practical cooperation”, including cross-border infrastructure and trade. Trade between the two countries has been recovering since the New Yalu River Bridge linking them opened in October after a 12-year delay. Analysts say Kim is likely to be seeking tangible economic help from China, North Korea's key lifeline and trade partner, whose isolation was underlined last week when Pyongyang expelled a Swiss diplomat in a sanctions row [[LINK: north-korea-expels-swiss-diplomat-in-sanctions-row | North Korea expels Swiss diplomat in sanctions row]].",
+        "On the second day of the visit, Kim and Ri had tea with Xi and his wife, Peng Liyuan, at Zhongnanhai, the leadership compound in central Beijing. Xi said the two sides had reached a “new important” understanding on high-level exchanges and practical cooperation, and called for their agreements to be implemented smoothly. Kim said he hoped to draw on China's experience in areas including urban construction and rural development, and to raise ties to “a new historical level” through party and provincial exchanges.",
+        "The visit comes at a moment when North Korea is being courted by Russia, China and the United States at once. Pyongyang has drawn closer to Moscow through cooperation over the war in Ukraine [[LINK: russia-daytime-missile-attack-on-kyiv-kills-five | Russia's latest daytime missile attack on Kyiv]], while Beijing is keen to cement its influence over its neighbour. The trip is also widely seen as preparation for possible renewed diplomacy with Washington: US President Donald Trump has repeatedly said he wants to re-engage with Kim, days after telling Volodymyr Zelenskyy in Florida that a Ukraine peace deal was “a lot closer” [[LINK: trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks | Trump told Zelenskyy a Ukraine peace deal was a lot closer]]. Xi is expected to meet Trump at the Group of 20 summit in Miami later this month. Trump met Kim several times during his first term, in unprecedented direct diplomacy that did not persuade Pyongyang to give up its nuclear weapons.",
+        "Notably, neither side's state media mentioned North Korea's nuclear weapons program or the possibility of dialogue between Pyongyang and Washington. Xi's reference to defending the two countries' “strategic interests” prompted speculation that Beijing could be moving towards effectively acknowledging North Korea's nuclear arsenal, given that Pyongyang has long treated its weapons as a core strategic interest. South Korea has been watching the visit closely, amid concern in Seoul that Kim could seek Beijing's help in securing US recognition of North Korea as a nuclear-armed state.",
+        "The visit is the reciprocal of Xi's state visit to Pyongyang in June, and Kim's seventh trip to China since he took power in late 2011. It is the first state visit by a North Korean leader since Kim's grandfather, state founder Kim Il Sung, traveled to Beijing in 1982. Kim last visited the Chinese capital in September 2025, when he attended a military parade alongside Xi and Russian President Vladimir Putin. South Korea's intelligence service has said Kim is expected to return home on Thursday. Attention will then turn to whether Xi carries any message from Kim when he meets Trump in Miami.",
+        "Sources: Yonhap News Agency; Reuters; Al Jazeera (all Dec 1-2 2026)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/5075264/pexels-photo-5075264.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Tiananmen Square in Beijing, where Kim Jong Un and Xi Jinping held talks at the Great Hall of the People. Photo: Markus Winkler / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "russia-daytime-missile-attack-on-kyiv-kills-five",
       "sections": [
@@ -5450,6 +5478,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 2, 12:43",
+      "text": "Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security",
+      "link": "articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html"
+    },
+    {
       "time": "Dec 2, 08:44",
       "text": "Russia launches daytime missile attack on Kyiv, killing five and wounding 58",
       "link": "articles/russia-daytime-missile-attack-on-kyiv-kills-five.html"
@@ -5493,11 +5526,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 30, 20:45",
       "text": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
       "link": "articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html"
-    },
-    {
-      "time": "Nov 30, 19:25",
-      "text": "Duterte pleads not guilty at ICC trial over Philippines drug war killings",
-      "link": "articles/duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings.html"
     }
   ],
   "liveUpdates": [
