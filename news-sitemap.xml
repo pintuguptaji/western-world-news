@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/white-house-removes-cyber-security-chief-after-series-of.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>White House removes cyber chief Sean Cairncross after tech outages, names Kirsten Davies as successor</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html</loc>
     <news:news>
       <news:publication>

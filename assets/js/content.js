@@ -9,13 +9,74 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-blocks-netanyahu-plan-to-strike-iran-this-week"
+    "heroSlug": "trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s"
   },
   "breaking": {
-    "text": "Trump blocks Netanyahu's plan to strike Iran this week",
-    "link": "articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html"
+    "text": "Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s",
+    "link": "articles/trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s.html"
   },
   "articles": [
+    {
+      "slug": "trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s",
+      "sections": [
+        "war-conflict",
+        "politics"
+      ],
+      "section": "war-conflict",
+      "headline": "Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s",
+      "dek": "Ankara has agreed to get rid of the Russian air defense system that saw it thrown out of the F-35 program in 2019, the US president said, but the jets will only follow once the S-400s have been moved out and their removal verified.",
+      "date": "December 2, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/1/trump-says-turkiye-will-give-up-russian-defense-system-and-get-f-35s",
+      "body": [
+        "President Donald Trump has said Turkey has agreed to get rid of its Russian-made S-400 air defense systems, clearing the way for Washington to sell Ankara the F-35 fighter jets it has wanted for years. \"What's going to happen is, we're going to get Turkey the F-35s,\" Mr Trump said at the White House on Tuesday, after a meeting with Azerbaijan's President Ilham Aliyev.",
+        "Turkey has sought the advanced stealth jets since it was thrown out of the F-35 program in 2019, after buying the S-400s from Russia. Washington said the Russian system could not operate alongside NATO equipment and could compromise the jets' security, and a year and a half later it imposed sanctions on Turkey's defense procurement agency under the Countering America's Adversaries Through Sanctions Act. Mr Trump described the S-400 as a \"bad form\" of the American-made Patriot air defense system.",
+        "The president was upbeat about Ankara's chances of getting the jets, but he was clear about the order of events: Turkey must first give up the S-400s. \"Turkey, as you know, wants to buy a lot of the F-35s, and we can't do that if they have the 400,\" he told reporters in the Oval Office. \"So they've agreed to get rid of the 400.\"",
+        "The deal is not done yet. Defense Secretary Pete Hegseth, who met his Turkish counterpart, Yaşar Güler, at the Pentagon on Monday, said Ankara was looking for a country to take the S-400s. If a transfer happens, he said, he and Secretary of State Marco Rubio would have to verify that it had actually taken place before the president could approve an F-35 sale. Turkey's Defense Ministry did not immediately respond to a request for comment on giving up the systems.",
+        "Ankara has never publicly said what it would do with the S-400s, although reports in July said it could send them to a third country, with Azerbaijan and Saudi Arabia reported among the possible destinations. Turkish officials have said they are working to lift the American sanctions, and on Monday the broadcaster CNN Turk quoted Mr Güler as saying Ankara was ready to give up the S-400s and that the issue should be settled before early 2027, when he said the Democrats would control Congress.",
+        "[[IMAGE: https://images.pexels.com/photos/34098828/pexels-photo-34098828.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: An F-35 fighter jet taking off in Spain. Photo: Rafael Minguet Delgado / Pexels]]",
+        "The stakes for Ankara are high. At Monday's Pentagon talks, Mr Güler said returning to the F-35 program, and fulfilling Turkey's original order for 100 aircraft under the terms of the original contract, were among the country's top strategic priorities. Mr Trump has hinted at a sale several times, including before a NATO summit in July, and in July he told President Recep Tayyip Erdoğan he would look into lifting the sanctions.",
+        "The announcement also exposes a fault line in the region. Israel has said it opposes Turkey obtaining the F-35s: in July, Prime Minister Benjamin Netanyahu said a sale would \"upset the power balance in the Middle East, which is ultimately guaranteed by Israeli air superiority, and also by, I think, by America's posture in the Middle East.\" The disagreement adds to the strain between the two American allies: [[LINK: trump-blocks-netanyahu-plan-to-strike-iran-this-week | Trump blocked an Israeli strike on Iran this week]], after Mr Netanyahu sought American backing for the operation.",
+        "Congress is the other obstacle. A law passed in late 2019 bars any F-35 sale to Turkey for as long as it keeps the S-400s, on the grounds that the Russian system is a security risk to American combat aircraft, and lawmakers from both parties have opposed any deal that would let Ankara keep the systems. Congress can also block major arms sales outright, and the White House would need its backing even after the S-400s are gone.",
+        "The F-35 decision fits a wider pattern of Mr Trump using arms sales as diplomacy. In September, his administration asked Congress to approve the sale of 48 F-35 jets to [[LINK: pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks | Saudi Arabia]] for an estimated $24.3 billion, and Turkey's return to the program would put another of the region's big military spenders in the queue for the jet.",
+        "For [[LINK: shenzhen-aftermath-europe-pushback | NATO]], the deal would close one of the alliance's longest-running internal disputes. The row over the S-400s has chilled relations between the United States and Turkey, both members of the alliance, for seven years. Mr Trump's announcement suggests he now sees the S-400 question as solvable, and the F-35 as the reward for solving it. Whether the jets ever arrive, though, will depend on what happens to the Russian systems first, and on whether Congress agrees.",
+        "What happens next turns on the S-400s themselves. No destination for the systems has been named, and no timetable has been set. Mr Hegseth's test is a verified transfer out of Turkey's arsenal; Mr Güler's is speed, before the political calendar turns in early 2027. Until both are met, the F-35s remain a promise, not a purchase.",
+        "Sources: Al Jazeera; Reuters via The Jerusalem Post; Hürriyet Daily News."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/18119106/pexels-photo-18119106.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: F-35 fighter jets on the tarmac at an air show. Photo: Soly Moses / Pexels",
+      "reviewed": true
+    },
+    {
+      "slug": "white-house-removes-cyber-security-chief-after-series-of",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "White House removes cyber chief Sean Cairncross after tech outages, names Kirsten Davies as successor",
+      "dek": "Sean Cairncross was fired after losing the confidence of chief of staff Stephen Miller, reports say, and President Donald Trump said he was not “good enough”. Kirsten Davies, the Pentagon’s technology chief, has been formally nominated to replace him.",
+      "date": "December 2, 2026",
+      "source": "BBC",
+      "source_url": "https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo",
+      "body": [
+        "President Donald Trump has formally nominated Kirsten Davies, the Pentagon’s chief information officer, to be the next White House national cyber director, succeeding Sean Cairncross, who was fired last month after a string of technology outages rattled banks, air travel and federal computer networks.",
+        "Trump sent 10 nominations to the Senate on Monday, with Davies among them, according to a White House press release. Davies, from Tennessee, had already been named to the cyber director’s job on an acting basis on November 19, as the country dealt with widespread technology disruptions. Because federal rules prevent a formal nominee from serving in an acting capacity for the same post, Director of National Intelligence Jay Clayton has been serving as acting national cyber director while Davies works as a senior adviser in the office, pending her Senate confirmation.",
+        "Cairncross, a lawyer who had served as the White House national cyber director since August 2025, was fired after losing the confidence of White House chief of staff Stephen Miller, CBS News, the BBC’s US news partner, reported. The news was first reported by Axios. Sources cited by CBS and AFP said the removal had President Trump’s support, although the White House has not publicly confirmed the departure or given a reason for it. Asked about it on Friday, Trump said Cairncross was not “good enough”.",
+        "Other accounts of his exit have differed. Two sources told Axios that Cairncross chose to leave rather than serve another two years, so that the White House could get a successor confirmed in good time. But a White House official said he “did not leave, he was fired”, and that Trump fully supported the decision. The Washington Post and CBS reported that Miller pushed for the change over concerns about Cairncross’s cybersecurity expertise, and that Miller set in motion the search that led to Davies.",
+        "Cairncross came to the job from Republican politics rather than from technology. He had been a lawyer in the Republican Party and chief operating officer of the Republican National Committee, and he served on the White House chief of staff’s team during the first Trump administration before working in the private sector. He returned to government in August 2025.",
+        "His firing followed a week of outages that hit some of the country’s most relied-upon systems. A global Microsoft 365 outage knocked out email and workplace services, the Federal Aviation Administration ordered a nationwide ground stop that disrupted flights across the country, and there were problems at JPMorgan Chase, United Airlines and inside the National Security Agency’s own network. US officials have insisted the outages were not caused by cyberattacks, and the blackouts brought demands from members of Congress for a clearer explanation of what went wrong.",
+        "[[IMAGE: https://images.pexels.com/photos/5483248/pexels-photo-5483248.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: a laptop displaying cyber security text. Photo: cottonbro studio / Pexels]]",
+        "Director of National Intelligence Jay Clayton said the incidents were “separate service outages associated with maintenance and technical changes”. Secretary of State Marco Rubio said there was “zero evidence” the outages were connected, adding: “we are not under systemic attack”. But the fact that so many happened in quick succession has left many people worried about the safety of the technology that daily life now depends on.",
+        "The change at the top of America’s cyber defenses comes at a crowded moment for the administration’s technology leadership. [[LINK: republican-senator-blocks-trump-cyber-nominee-over-january | The Senate hold on Michael LoSapio’s nomination to lead the cybersecurity agency CISA]] has left another senior post in limbo, while [[LINK: fbi-investigates-apparent-hack-of-national-crime-database | the FBI is investigating an apparent hack of its national crime database]] and [[LINK: hackers-break-into-us-air-force-flagship-cloud-platform | hackers broke into the US Air Force’s flagship cloud platform]].",
+        "The national cyber director advises the president on cybersecurity policy and coordinates cyber strategy across the federal government, so the post sits at the center of how Washington responds to exactly the kind of failures that preceded Cairncross’s exit. The episode also follows wider security concerns, including the ability of advanced artificial intelligence models, mostly from US companies, to discover vulnerabilities that humans would not find on their own.",
+        "Davies now faces confirmation in the Senate, where the nomination will test whether the White House can steady an office that has changed hands in the middle of a public argument about who is qualified to run it. Whether she can do so, and whether the public ever gets a fuller explanation of a week in which banking, aviation and intelligence networks all faltered at once, will be the first measures of her tenure."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/16701076/pexels-photo-16701076.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: The White House in Washington, DC. Photo: Soly Moses / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-blocks-netanyahu-plan-to-strike-iran-this-week",
       "sections": [
@@ -4844,7 +4905,7 @@ window.WWN_DEFAULT_CONTENT = {
         "business-finance"
       ],
       "section": "europe",
-      "headline": "EU and UK seal reset deal to end a ‘decade of drift’ after Brexit",
+      "headline": "EU-UK reset deal agreed to end ‘decade of drift’ after Brexit",
       "dek": "Trade checks scrapped, carbon markets linked and 100,000 young people to get the chance to live and work on either side of the Channel, but university fees are still unresolved.",
       "date": "November 20, 2026",
       "source": "Al Jazeera",
@@ -5291,6 +5352,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 2, 00:45",
+      "text": "Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s",
+      "link": "articles/trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s.html"
+    },
+    {
       "time": "Dec 1, 21:28",
       "text": "Trump blocks Netanyahu's plan to strike Iran this week",
       "link": "articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html"
@@ -5334,11 +5400,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Nov 30, 09:09",
       "text": "US destroys Iranian sea drone trying to lay mines in Strait of Hormuz",
       "link": "articles/us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz.html"
-    },
-    {
-      "time": "Nov 30, 04:46",
-      "text": "Israel approves international force to disarm Hamas in Gaza in 'turning point' for Trump's peace plan",
-      "link": "articles/israel-approves-international-force-to-disarm-hamas-in-gaza.html"
     }
   ],
   "liveUpdates": [
