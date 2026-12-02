@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>Trump blocks Netanyahu&#x27;s plan to strike Iran this week</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/lok-sabha-passes-delimitation-bill-363-166.html</loc>
     <news:news>
       <news:publication>
@@ -109,83 +120,6 @@
       </news:publication>
       <news:publication_date>2026-11-30</news:publication_date>
       <news:title>Spain&#x27;s right wins snap election as Sánchez concedes defeat and Vox surges</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Pakistan deploys troops to Saudi Arabia under Mecca defense pact as Houthi attacks continue</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Zelenskyy says Ukraine ready for ceasefire along current front line</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/magnitude-5-0-earthquake-rattles-los-angeles-plane-aborts-landing-at-lax.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Magnitude 5.0 earthquake rattles Los Angeles as plane aborts landing at LAX</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/taiwan-dpp-gains-ground-in-local-elections-as-kmt-holds-taipei-loses-taichung.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Taiwan&#x27;s DPP gains ground in local elections as KMT holds Taipei but loses Taichung</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-backs-iraq-takeover-of-kurdish-oilfields-in-smuggling-crackdown.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Trump backs Iraq&#x27;s takeover of Kurdish oilfields in crackdown on smuggling</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Israeli strike on Doctors Without Borders clinic in Gaza kills two staff</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-29</news:publication_date>
-      <news:title>Netanyahu offers Eisenkot first turn as prime minister, but unity talks end without a deal</news:title>
     </news:news>
   </url>
 </urlset>

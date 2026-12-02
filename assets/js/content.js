@@ -3810,7 +3810,7 @@ window.WWN_DEFAULT_CONTENT = {
         "us"
       ],
       "section": "us",
-      "headline": "Washington governor condemns ICE arrests of travelers at Seattle airport",
+      "headline": "Governor Bob Ferguson condemns ICE arrest of Ricardo Larrondo Mendoza and daughter at Seattle airport",
       "dek": "Two people were arrested on a jet bridge at Seattle-Tacoma airport as they boarded a flight to Los Angeles, and Governor Bob Ferguson called the operation out of control.",
       "date": "November 22, 2026",
       "source": "Reuters",
@@ -4574,8 +4574,8 @@ window.WWN_DEFAULT_CONTENT = {
         "world"
       ],
       "section": "us",
-      "headline": "Republican senator blocks Trump cyber nominee over January 6 denial",
-      "dek": "Thom Tillis move comes after Michael LoSapio, nominated for Cisa role, told hearing ‘I don’t believe it was an attack’ .",
+      "headline": "Thom Tillis blocks Trump's CISA nominee Michael LoSapio over January 6 denial",
+      "dek": "Thom Tillis move comes after Michael LoSapio, nominated for CISA role, told hearing ‘I don’t believe it was an attack’ .",
       "date": "November 20, 2026",
       "source": "The Guardian",
       "source_url": "https://www.theguardian.com/us-news/2026/nov/20/tillis-republican-senator-trump-cyber-nominee",
