@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "supreme-court-hears-arguments-in-ar-15-ban-case"
+    "heroSlug": "trump-says-us-no-longer-seeking-agreement-with-iran"
   },
   "breaking": {
-    "text": "Supreme Court hears arguments in AR-15 ban case in major Second Amendment test",
-    "link": "articles/supreme-court-hears-arguments-in-ar-15-ban-case.html"
+    "text": "Trump says US no longer seeking agreement with Iran",
+    "link": "articles/trump-says-us-no-longer-seeking-agreement-with-iran.html"
   },
   "articles": [
+    {
+      "slug": "trump-says-us-no-longer-seeking-agreement-with-iran",
+      "sections": [
+        "politics",
+        "war-conflict"
+      ],
+      "section": "politics",
+      "headline": "Trump says US no longer seeking agreement with Iran",
+      "dek": "The president said Washington wants a long-term end to the war with Iran, not another deal, as his Treasury claimed its economic blockade has halted Tehran's oil trade and Iran warned it would hit regional energy infrastructure if attacked.",
+      "date": "December 2, 2026",
+      "source": "Reuters",
+      "source_url": "https://tribune.com.pk/story/2643474/trump-says-us-is-not-looking-for-an-agreement-with-iran?amp=1",
+      "body": [
+        "President Donald Trump said on Tuesday that the United States is no longer seeking an agreement with Iran, saying Washington wants a long-term end to the war, not another deal. \"We're not looking really for an agreement. We don't think we need an agreement any longer,\" Trump told reporters at the White House, during a meeting with visiting Azerbaijani President Ilham Aliyev.",
+        "\"They haven't lived up to what they were supposed to be doing, so I'm very cognisant of them. I know them well. We're not looking for an agreement in any way, shape, or form,\" Trump added. He said the administration wanted a long-term end to the conflict rather than a short-term arrangement, and was not seeking a change of leadership in Iran, although it would be fine if that happened.",
+        "The remarks mark a clear shift from just four days earlier. Speaking to US troops by telephone on Saturday from Florida, Trump had said the United States had \"victory at hand\" over Iran but was giving Tehran \"every chance to make a deal and save a lot of lives\", adding that he doubted Iran's leaders would take the opportunity. By Tuesday, that offer was off the table.",
+        "Trump repeated that Iran would never be allowed to possess a nuclear weapon. At the White House's Thanksgiving turkey pardon ceremony, he had claimed Iran's military had been largely destroyed. \"And in Iran, they have no army. They have no navy. They've been pretty well wiped out. They have a little capacity to fire missiles,\" he said.",
+        "Aliyev, whose country shares a border with Iran, said Azerbaijan was committed to a peaceful settlement and hoped for peace between Tehran and Washington. Asked about Iran possessing a nuclear weapon, Aliyev said it was unacceptable to the world and that any proliferation was a great danger. \"It cannot be allowed,\" he said.",
+        "The statement came as the administration argued its pressure campaign is working. On Wednesday, the US Treasury Department said its campaign to isolate Iran economically was yielding results. \"In just 100 days, Operation Economic Outcast has halted the regime's oil trade, tanked its currency to an all-time low, and severed Iran's access to the networks on which it relies to move money,\" Treasury Secretary Scott Bessent said. \"We will not relent until Iran understands that it will never be allowed to obtain a nuclear weapon,\" he added.",
+        "[[IMAGE: https://images.pexels.com/photos/36563588/pexels-photo-36563588/free-photo-of-oil-tanker-at-sea-during-sunset.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: An oil tanker at sea. Iran's oil trade is at the center of the US blockade. Photo: Punit Singh / Pexels]]",
+        "The Treasury said the latest round covered 185 more entities, 66 individuals and 31 vessels, bringing the total sanctioned since February 2025 to 1,700. \"It's very simple. Any lifeline that Iran has is going to be targeted,\" one Treasury official said. Iran's currency has collapsed during the campaign, falling to about three million rials to the dollar, and Tehran has called the measures a \"crime against humanity\". [[LINK: iran-rial-hits-record-low-3-million-per-dollar-us-blockade | The rial hit a record low of three million to the dollar last week as the blockade bit]].",
+        "Secretary of State Marco Rubio gave the same reason on Wednesday for holding off further military action. Speaking at NATO headquarters in Brussels, he said the United States would retain the right to defend its forces in the Gulf but saw no reason to strike Iran now, saying its economy was \"in tremendous amount of trouble and is getting worse every week\".",
+        "With negotiations stalled, Israeli Prime Minister Benjamin Netanyahu has been pressing for further military action against Iran. Trump said he had spoken to Gadi Eisenkot, the former Israeli military chief trying to replace Netanyahu as prime minister, and that the two were on the \"same wavelength\" on Iran. [[LINK: trump-blocks-netanyahu-plan-to-strike-iran-this-week | Trump blocked Netanyahu's plan to strike Iran this week]], and [[LINK: eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu | Eisenkot signed a coalition deal with Bennett and Lapid on Tuesday that moved him closer to ousting Netanyahu]]. Qatar said it was still mediating to revive the stalled talks, but gave no timetable for a move this week.",
+        "Iran has answered the pressure with threats of its own. Its armed forces chief, Major General Ali Abdollahi, warned on Wednesday that if Iran's energy facilities came under attack, Tehran would hit infrastructure across the region. \"There would be no need to close the Strait of Hormuz, because there would be nothing left to pass through it,\" he said, according to Iran's IRNA news agency. Iran's Revolutionary Guards also said two oil tankers exploded and caught fire after striking sea mines in the strait on Tuesday night. [[LINK: us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz | The US destroyed an Iranian sea drone laying mines in the strait on Sunday]].",
+        "The confrontation has been building since the United States imposed new sanctions in February 2025 and attacked Iran militarily on February 28 this year. Tehran struck vessels in the Strait of Hormuz in response, and the US imposed a naval blockade of Iranian ports in April before intensifying sanctions in August under Operation Economic Outcast. The Wall Street Journal also reported on Wednesday that Russian missile experts are helping Iran build key components of intercontinental ballistic missiles, using RD-250 engine technology from Russia's own long-range missiles.",
+        "With Trump saying no deal is needed and Tehran warning of retaliation, neither side has an obvious next step. More Treasury measures are promised; Qatar's mediation has no timetable; and the only agreement on display in Washington on Tuesday was between Trump and Aliyev: that Iran must never have a nuclear weapon.",
+        "Sources: Reuters; IANS; The Straits Times."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/34331368/pexels-photo-34331368/free-photo-of-crowds-visiting-the-iconic-white-house.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: The White House in Washington, D.C., where President Trump made the remarks. Photo: James L / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "supreme-court-hears-arguments-in-ar-15-ban-case",
       "sections": [
@@ -5507,6 +5540,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 2, 16:46",
+      "text": "Trump says US no longer seeking agreement with Iran",
+      "link": "articles/trump-says-us-no-longer-seeking-agreement-with-iran.html"
+    },
+    {
       "time": "Dec 2, 15:25",
       "text": "Supreme Court hears arguments in AR-15 ban case in major Second Amendment test",
       "link": "articles/supreme-court-hears-arguments-in-ar-15-ban-case.html"
@@ -5550,11 +5588,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 1, 12:44",
       "text": "US military kills six in strike on alleged drug boat in Caribbean Sea",
       "link": "articles/us-military-kills-six-in-strike-on-alleged-drug-boat-in-caribbean-sea.html"
-    },
-    {
-      "time": "Dec 1, 08:44",
-      "text": "Pedro Sánchez resigns as Socialist leader after Spain election defeat",
-      "link": "articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html"
     }
   ],
   "liveUpdates": [
