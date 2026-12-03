@@ -9,13 +9,45 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading"
+    "heroSlug": "rajya-sabha-passes-delimitation-bill-177-65-womens-quota"
   },
   "breaking": {
-    "text": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
-    "link": "articles/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading.html"
+    "text": "Rajya Sabha passes Delimitation Bill 177-65, clearing path for 850-seat Lok Sabha and 33% women's quota",
+    "link": "articles/rajya-sabha-passes-delimitation-bill-177-65-womens-quota.html"
   },
   "articles": [
+    {
+      "slug": "rajya-sabha-passes-delimitation-bill-177-65-womens-quota",
+      "sections": [
+        "politics",
+        "world"
+      ],
+      "section": "politics",
+      "headline": "Rajya Sabha passes Delimitation Bill 177-65, clearing path for 850-seat Lok Sabha and 33% women's quota",
+      "dek": "The 177-65 vote, after more than 16 hours of debate, completes Parliament's approval of the three-bill package, but the amendment still needs ratification by at least 14 state legislatures before it becomes law.",
+      "date": "December 3, 2026",
+      "source": "The Hindu",
+      "source_url": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+      "body": [
+        "India's Parliament on Thursday cleared the biggest redrawing of the country's electoral map since Independence, as the Rajya Sabha passed the delimitation and women's reservation package by 177 votes to 65, paving the way for an 850-seat Lok Sabha and a one-third quota for women.",
+        "All 242 members present voted, 177 in favor, 65 against, none abstaining, comfortably clearing the two-thirds majority a constitutional amendment requires. Rajya Sabha Chairman C. P. Radhakrishnan announced the result with the words: \"The Bill has been passed with the majority required.\" The vote followed more than 16 hours of debate, and the House was then adjourned sine die.",
+        "The package has three parts: the Constitution (One Hundred and Thirty-Second Amendment) Bill, 2026; the Delimitation (Second) Bill, 2026; and the Union Territories Laws (Amendment) Second Bill, 2026. The Delimitation (Second) Bill, which sets up the panel to redraw constituencies, passed by voice vote, and opposition amendments seeking to send the constitutional amendment to a select committee were rejected the same way. The Lok Sabha had cleared the package on Tuesday by 363 votes to 166, with one abstention. [[LINK: lok-sabha-passes-delimitation-bill-363-166 | Read our report on the Lok Sabha vote]]",
+        "The amendment raises the ceiling on the Lok Sabha's strength from 550 to 850 seats, up to 815 from the states and 35 from the Union Territories, and lifts the maximum size of state assemblies from 500 to 650. Every state and Union Territory will gain 50 per cent more seats in the first delimitation under the new framework, while each state's share of Lok Sabha seats stays frozen until 2051. The 33 per cent reservation for women will apply from the first delimitation after the new provisions take effect, with the quota aimed at the 2029 general election. The government has said about 273 Lok Sabha seats could be reserved for women. [[LINK: india-delimitation-bill-lok-sabha-seats-freeze-2051 | How the delimitation plan was drawn up]]",
+        "The result marks a sharp turnaround for the government. An earlier version of the amendment fell in the Lok Sabha on April 17, winning 298 votes against 230. The revised package, which raises every state's seats by the same proportion instead of redistributing them on population, won over parties that had feared southern states would lose ground, including the DMK.",
+        "Prime Minister Narendra Modi called it \"a day that will be remembered forever\", writing on X that women were getting \"GREATER REPRESENTATION in our legislative bodies\". Home Minister Amit Shah told the House the dates of December 2 and 3 \"deserve to be inscribed in golden letters\", and assured members no state, including those in the south, would lose seats, with seats reserved for Scheduled Castes and Scheduled Tribes also rising by 50 per cent.",
+        "The opposition voted against the package while insisting it supports women's reservation. Congress leader P. Chidambaram told the House the bill was \"not about women's reservation\" but \"for gerrymandering\", arguing that a bigger Lok Sabha gave the ruling party \"a large playground\" to redraw seats in its favor, and that the House should instead stay at 543 seats for another 25 years, the position the Tamil Nadu Assembly adopted in a resolution in August. Leader of the Opposition Mallikarjun Kharge accused the government of acting without consensus. Rahul Gandhi, speaking after the vote, repeated that \"this is not about women's reservation\" and alleged that \"more than ₹1,000 crores were spent\" to secure support, which the government rejected.",
+        "The vote also exposed the fractures inside the opposition INDIA bloc. Sharad Pawar's Nationalist Congress Party (Sharadchandra Pawar) broke with its Maharashtra allies to back the bills, with working president Supriya Sule defending the decision as \"neither blind support nor blind opposition\". In Bihar, reports of opposition cross-voting strained the Congress's partnership with the Rashtriya Janata Dal. Trinamool Congress MP Derek O'Brien called the government's majority a \"transactional majority\" and challenged the government to put the bills to a referendum among young voters.",
+        "The debate was disrupted when Chidambaram declined to speak after his allotted time was cut from 15 minutes to 10, and again when Parliamentary Affairs Minister Kiren Rijiju called Independent MP Kapil Sibal a \"nakli aadmi\", a fake person, prompting Kharge to demand an apology. Sibal, who called the legislation a \"men's reservation Bill\", warned that the expansion of the Lok Sabha at the Rajya Sabha's expense would be challenged in court.",
+        "[[IMAGE: https://images.pexels.com/photos/19883686/pexels-photo-19883686.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: Rashtrapati Bhavan, the President's residence in New Delhi. The Constitution amendment must be ratified by at least 14 state legislatures before it goes to the President for assent. Photo: Ranjeet Chauhan / Pexels]]",
+        "The amendment is not yet law. It must be ratified by at least half of the 28 state legislatures, 14 assemblies, before it goes to the President for assent. The other two bills will be sent separately for the President's assent. Only then can a Delimitation Commission be set up to redraw constituencies, so the 2029 target depends on how quickly those steps are completed. The 2023 women's reservation law had tied the quota to a delimitation after a new Census; the new amendment links it instead to the first delimitation after the new provisions take effect.",
+        "What happens next will be watched in the state assemblies and in the courts, where Sibal has warned of a challenge. For now, the passage closes a special session that has reshaped the arithmetic of Indian politics.",
+        "Sources: The Hindu (live blog, Dec 3, 2026); The Hindu BusinessLine (Dec 3, 2026); The Tribune (Dec 3, 2026); News18 (Dec 3, 2026); Times of India (Dec 3, 2026)."
+      ],
+      "related": [],
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg/1280px-Glimpses_of_the_new_Parliament_Building%2C_in_New_Delhi_%282%29.jpg",
+      "imageCaption": "File photo: The new Parliament building in New Delhi, where the Rajya Sabha passed the delimitation package on Thursday. Photo: Ministry of Parliamentary Affairs / PIB (Government Open Data License, India)",
+      "reviewed": true
+    },
     {
       "slug": "rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading",
       "sections": [
@@ -5599,6 +5631,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 3, 12:43",
+      "text": "Rajya Sabha passes Delimitation Bill 177-65, clearing path for 850-seat Lok Sabha and 33% women's quota",
+      "link": "articles/rajya-sabha-passes-delimitation-bill-177-65-womens-quota.html"
+    },
+    {
       "time": "Dec 3, 08:52",
       "text": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
       "link": "articles/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading.html"
@@ -5642,11 +5679,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 2, 00:45",
       "text": "Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s",
       "link": "articles/trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s.html"
-    },
-    {
-      "time": "Dec 1, 21:28",
-      "text": "Trump blocks Netanyahu's plan to strike Iran this week",
-      "link": "articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html"
     }
   ],
   "liveUpdates": [
