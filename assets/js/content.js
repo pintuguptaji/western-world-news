@@ -9,13 +9,42 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump"
+    "heroSlug": "rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading"
   },
   "breaking": {
-    "text": "Senate unanimously passes second Epstein files bill, sending it to Trump",
-    "link": "articles/senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump.html"
+    "text": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
+    "link": "articles/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading.html"
   },
   "articles": [
+    {
+      "slug": "rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading",
+      "sections": [
+        "war-conflict"
+      ],
+      "section": "war-conflict",
+      "headline": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
+      "dek": "Speaking at NATO headquarters in Brussels, the US secretary of state said the war was showing alarming signs of spreading beyond Ukraine, as Washington weighs cutting troops in Europe and President Trump's envoys face a skeptical Senate.",
+      "date": "December 3, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/02/europe/rubio-dangers-ukraine-war-spreading-intl",
+      "body": [
+        "US Secretary of State Marco Rubio warned on Wednesday that the war in Ukraine is showing alarming signs of spreading beyond its borders, threatening to drag other countries into a conflict posing dangers that are \"almost unimaginable\". Speaking at NATO headquarters in Brussels alongside NATO chief Mark Rutte, Rubio said the only thing worse than the war as it stands would be \"a war that spreads into other countries\".",
+        "The warning reflects incidents that have already carried the war beyond Ukraine. In recent weeks Russian cruise missiles have crossed into Polish territory, and Ukraine has struck Russian ships in the Gulf of Finland and sunk a Russian warship harbored in Libya. NATO governments also accuse Moscow of stepping up sabotage, arson and assassination attempts on their soil, which Russia denies. Ukraine has appealed for more air defenses after [[LINK: russia-daytime-missile-attack-on-kyiv-kills-five | Russian missile strikes on Kyiv]] and other cities killed at least 17 people, with 60 Patriot interceptors still awaiting Pentagon approval, 40 of them since August, Reuters reported.",
+        "The incursions have revived a divisive question: should NATO members shoot down Russian missiles and drones that threaten their territory? Poland has urged allies to consider doing so, and Rubio appeared to give the idea his tacit backing. \"If you fire a missile at a country, that country has a right to shoot that missile down,\" he told reporters. But Rutte said the proposal did not have the necessary consensus, Germany's foreign minister said NATO should stick to defending its own territory, and Sweden's foreign minister warned the idea would be legally complicated.",
+        "[[IMAGE: https://images.pexels.com/photos/39523782/pexels-photo-39523782/free-photo-of-german-eurofighter-typhoon-in-flight.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: a German Eurofighter Typhoon in flight. Photo: Leon Aschemann / Pexels]]",
+        "Rubio's warning came as the Trump administration weighs cutting the number of American troops stationed in Europe. Decisions from the Pentagon's review of its European force posture were expected in early December but have been delayed, according to CNN. One source familiar with the matter said the administration appeared to be leaning towards the smallest option under consideration, a reduction of about 5,000 troops. Rubio said the review was being handled carefully, in consultation with allies. \"We're being very thoughtful about it, and there's a lot of thinking going into it. It's not rushed,\" he said.",
+        "The tensions were on display a day earlier on Capitol Hill, where Steve Witkoff and Jared Kushner gave their first formal briefing to the Senate Foreign Relations Committee. The two men clashed with senators from both parties behind closed doors, CNN reported. The senators argued for putting more pressure on Russia; Witkoff and Kushner replied that the battlefield losses Russia is suffering are pressure enough, and that both sides are exhausted by the war. The envoys also told senators that President Vladimir Putin sees NATO as a threat and that his concerns need to be addressed, which several senators rejected.",
+        "Kushner called it \"a very good discussion\" and said Washington was coordinating with European partners on unified positions it hoped to share with Moscow \"very soon\". But several Democratic senators were unimpressed. Chris Coons said it was the longest and most detailed briefing he had received from any senior official in the administration, \"and I would not say that I learned a great deal\". Asked what Putin had done to show he wanted peace, he said the Russian leader had \"expressed that they want to find an end to this war in a way that will lead to really a permanent peace\".",
+        "The briefing also exposed the gap between Washington's plan and what Ukraine and its European allies can accept. The administration has floated security guarantees for Ukraine modelled on NATO's Article 5, the alliance's collective defense clause. But European allies are skeptical: Washington has not said whether the guarantee would include stationing US troops or establishing NATO bases in Ukraine. Ukraine's ambassador to NATO said any guarantee would have to be a legally binding treaty. Ben Hodges, a former commander of US Army Europe, called a guarantee that restricted troop deployments \"an offer with no substance\". [[LINK: zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line | Zelenskyy has said Ukraine is ready for a ceasefire along the current front line]], while also saying the US proposed NATO membership in exchange for ceding parts of the eastern Donbas region to Russia, a claim Kushner declined to address.",
+        "The administration is pressing for speed. The Financial Times reported that Trump has told European and Ukrainian officials he wants Kyiv to reach a peace deal with Russia by early January. Trump raised the war directly with Putin when they met [[LINK: trump-xi-putin-shenzhen-summit | on the sidelines of the Shenzhen summit]], and later phoned into a meeting of European leaders and President Volodymyr Zelenskyy in Berlin to say Putin \"wants to end the war and make a deal\", according to Axios. Rubio, however, has been more downbeat, saying the talks have \"not been fruitful to this point\". The last round of US-mediated talks, in Abu Dhabi in November, ended without progress on territory.",
+        "No date has been announced for the next round of talks, and Kushner declined to say when they resume. The troop decision, the guarantee and Trump's January target will be watched closely in European capitals and Kyiv. Rubio's message from Brussels was that the war's borders are already blurring. \"We are seeing signs that in many ways the threat of this metastasizing has grown over the last few weeks and months in a way that is alarming and that needs to be addressed,\" he said.",
+        "Sources: CNN; Reuters; The Korea Herald; Financial Times, via Nessma TV; Axios, via Nessma TV; Associated Press, via EuropeSays."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/39049423/pexels-photo-39049423/free-photo-of-european-flags-against-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: European flags flying in Brussels, where NATO foreign ministers met on Wednesday. Photo: Tim Diercks / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump",
       "sections": [
@@ -5570,6 +5599,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 3, 08:52",
+      "text": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
+      "link": "articles/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading.html"
+    },
+    {
       "time": "Dec 3, 04:44",
       "text": "Senate unanimously passes second Epstein files bill, sending it to Trump",
       "link": "articles/senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump.html"
@@ -5613,11 +5647,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 1, 21:28",
       "text": "Trump blocks Netanyahu's plan to strike Iran this week",
       "link": "articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html"
-    },
-    {
-      "time": "Dec 1, 17:27",
-      "text": "Lok Sabha passes Delimitation Bill 363-166, clearing the way for 850 seats and women's quota",
-      "link": "articles/lok-sabha-passes-delimitation-bill-363-166.html"
     }
   ],
   "liveUpdates": [

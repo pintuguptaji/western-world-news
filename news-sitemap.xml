@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>Rubio warns of &#x27;unimaginable&#x27; dangers of Ukraine war spreading</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump.html</loc>
     <news:news>
       <news:publication>
