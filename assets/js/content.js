@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-says-us-no-longer-seeking-agreement-with-iran"
+    "heroSlug": "senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump"
   },
   "breaking": {
-    "text": "Trump says US no longer seeking agreement with Iran",
-    "link": "articles/trump-says-us-no-longer-seeking-agreement-with-iran.html"
+    "text": "Senate unanimously passes second Epstein files bill, sending it to Trump",
+    "link": "articles/senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump.html"
   },
   "articles": [
+    {
+      "slug": "senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "Senate unanimously passes second Epstein files bill, sending it to Trump",
+      "dek": "The Senate cleared the Epstein Files Transparency Act II by unanimous consent a day after the House passed it 419-4. The bill would let survivors, states and lawmakers sue the Justice Department over files still being withheld - leaving President Trump to decide whether to sign it.",
+      "date": "December 3, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/02/politics/senate-epstein-files-bill-trump",
+      "body": [
+        "The United States Senate has unanimously passed a second bill to force the release of files related to Jeffrey Epstein, sending the measure to President Donald Trump to decide whether to sign it into law. The Senate cleared the Epstein Files Transparency Act II on Wednesday by unanimous consent, after Democratic Senator Jeff Merkley brought it to the floor unopposed. The vote came less than a day after the House of Representatives approved the same bill by 419 votes to 4.",
+        "The bill is designed to give the first Epstein files law teeth. It would allow survivors of Epstein's abuse, state attorneys general and members of Congress to take the Justice Department to court if it refuses to hand over records required by the original law. A survivor could sue Attorney General Todd Blanche in the federal court in Washington, DC, or in their home state, to obtain their own case files, and could seek monetary relief if the department fails to comply.",
+        "The push for a second law follows a year of frustration with how the Trump administration handled the first one. Congress passed the original Epstein Files Transparency Act in November 2025, and Trump signed it after initially opposing it. The law required the Justice Department to release unclassified records from the Epstein investigation. According to CNN, the department has released 3.5 million pages, but many are heavily redacted, and about 2.5 million pages have still not been made public. The original law contained no clear way for anyone to go to court to force the department to comply.",
+        "[[IMAGE: https://images.pexels.com/photos/39241861/pexels-photo-39241861/free-photo-of-us-capitol-building-in-washington-d-c-on-a-clear-day.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: the US Capitol in Washington, DC. Photo: Guohua Song / Pexels]]",
+        "The new bill was written to close that gap. In the House it was led by Republican Representative Thomas Massie of Kentucky and Democratic Representative Ro Khanna of California. In the Senate, Merkley of Oregon brought it to the floor, with Democratic Senator Ben Ray Lujan of New Mexico as co-sponsor. \"We thought that the chief enforcement office of the land would be okay enforcing this law,\" Massie told CNN. \"We didn't anticipate having to sue the Department of Justice to get them to comply with the law. Hindsight's 2020.\"",
+        "Survivors have been pressing Congress for more than a year for access to the files and for accountability for Epstein's associates. Women who say they were abused by Epstein and men in his circle as early as the 1990s have spoken publicly. Khanna said the second law was needed \"to get those documents, and those documents have the names of rich and powerful men who raped or abused these young girls.\" Senate Democratic leader Chuck Schumer said the bill should never have been necessary. \"The deadline to release the files was 348 days ago, almost an entire year, and still the Trump administration hasn't released more than half of them,\" he said. \"This legislation shouldn't be needed, but it is.\"",
+        "The Justice Department has pushed back. In a statement on Tuesday, a department spokesperson said it had complied with the original law and released millions of pages, and called the new measure \"deeply flawed legislation which asks the Department to violate court orders and unredact victims' names.\" The department has acknowledged problems with the first release, including inconsistent redactions and the mistaken disclosure of sensitive victim information. Blanche said in May that the department had \"made mistakes\" but had moved quickly to fix them.",
+        "The White House has not said whether Trump will sign the bill. Asked by CNN on Wednesday, it did not answer directly. Spokeswoman Lauren Bis said Trump had \"done more for Epstein's victims than anyone before him,\" citing the release of thousands of pages, cooperation with a House Oversight subpoena, the signing of the first transparency law and calls for investigations into \"Epstein's Democrat friends.\" Trump has not publicly indicated his position. The president has spent the week making his positions clear on other fronts, [[LINK: trump-says-us-no-longer-seeking-agreement-with-iran | saying on Tuesday that the US is no longer seeking an agreement with Iran]].",
+        "The president now has 10 days, excluding Sundays, to sign the measure or veto it. If he takes no action, it becomes law automatically. A veto would leave Congress little time to respond: its remaining days in session this year are limited, making it significantly harder to send the bill to his desk again. The House passed the bill by a veto-proof margin.",
+        "The Epstein files have hung over much of the first year of Trump's second term, and the fight over them has divided Republicans in Congress - a split on display in the Senate, where [[LINK: republican-senator-blocks-trump-cyber-nominee-over-january | Thom Tillis blocked Trump's CISA nominee over his January 6 denial]]. It arrives at a difficult moment for the administration: Republicans suffered sweeping losses in the November midterm elections, and [[LINK: democrats-win-congress-midterms | Democrats are set to take control of Congress in January]]. The new bill now puts the decision squarely on the president's desk.",
+        "Epstein, a financier who was convicted of sex offences, died in jail in 2019 while awaiting trial on sex-trafficking charges. The Justice Department's files from the investigation have long been sought by survivors, journalists and lawmakers. The first law was meant to settle that question by forcing the release of the unclassified material. A year on, Congress has concluded that the law needs an enforcement mechanism - and the second bill is its answer.",
+        "Sources: CNN; USA Today; Reuters, via The Jerusalem Post; Semafor, via the New York Post."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/20417783/pexels-photo-20417783/free-photo-of-us-capitol-in-washington-dc.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: the US Capitol dome in Washington, DC. Photo: Ivan Dražić / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-says-us-no-longer-seeking-agreement-with-iran",
       "sections": [
@@ -5540,6 +5570,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 3, 04:44",
+      "text": "Senate unanimously passes second Epstein files bill, sending it to Trump",
+      "link": "articles/senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump.html"
+    },
+    {
       "time": "Dec 2, 16:46",
       "text": "Trump says US no longer seeking agreement with Iran",
       "link": "articles/trump-says-us-no-longer-seeking-agreement-with-iran.html"
@@ -5583,11 +5618,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 1, 17:27",
       "text": "Lok Sabha passes Delimitation Bill 363-166, clearing the way for 850 seats and women's quota",
       "link": "articles/lok-sabha-passes-delimitation-bill-363-166.html"
-    },
-    {
-      "time": "Dec 1, 12:44",
-      "text": "US military kills six in strike on alleged drug boat in Caribbean Sea",
-      "link": "articles/us-military-kills-six-in-strike-on-alleged-drug-boat-in-caribbean-sea.html"
     }
   ],
   "liveUpdates": [
