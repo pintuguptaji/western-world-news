@@ -211,7 +211,7 @@ def _newsarticle_jsonld(s):
         "@type": "NewsArticle",
         "headline": s["headline"],
         "datePublished": _iso_date(s["date"]),
-        "dateModified": _iso_date(s["date"]),
+        "dateModified": _iso_date(s.get("dateModified") or s["date"]),
         "author": {"@type": "Organization", "name": "Western World News", "url": BASE},
         "publisher": {"@type": "Organization", "name": "Western World News", "url": BASE},
         "mainEntityOfPage": BASE + "/articles/" + s["slug"] + ".html",
@@ -3473,7 +3473,7 @@ def main():
     today = today_date.isoformat()
     url_lastmod = {u: today for u in page_urls}
     for s in STORIES:
-        url_lastmod["articles/" + s["slug"] + ".html"] = _iso_date(s["date"])
+        url_lastmod["articles/" + s["slug"] + ".html"] = _iso_date(s.get("dateModified") or s["date"])
     entries = "".join(
         f"  <url><loc>{BASE}/{u}</loc><lastmod>{url_lastmod[u]}</lastmod></url>\n" for u in urls
     )
