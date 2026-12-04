@@ -3518,7 +3518,7 @@ window.WWN_DEFAULT_CONTENT = {
         "world"
       ],
       "section": "world",
-      "headline": "'I want to destroy capitalism, not France': On the streets with the French ultra left",
+      "headline": "France protests: 'I want to destroy capitalism, not France', say ultra-left Black Block protesters",
       "dek": "The BBC meets the far-left protesters French President Emmanuel Macron says are trying to bring down the Republic.",
       "date": "November 23, 2026",
       "source": "BBC",
@@ -4357,7 +4357,7 @@ window.WWN_DEFAULT_CONTENT = {
         "world"
       ],
       "section": "world",
-      "headline": "Eleven killed as Mexican forces capture cartel boss 'El Chapo Isidro'",
+      "headline": "El Chapo Isidro captured: Mexican forces seize FBI most-wanted cartel boss, 11 killed in Sinaloa",
       "dek": "Seven alleged cartel gunmen and four soldiers died in the overnight operation in Sinaloa, and Fausto Isidro Meza Flores was flown to Mexico City after his arrest.",
       "date": "November 22, 2026",
       "source": "Al Jazeera",
@@ -5216,7 +5216,7 @@ window.WWN_DEFAULT_CONTENT = {
         "world"
       ],
       "section": "europe",
-      "headline": "Better educated than ever, yet Germany's Gen Z is being shut out of its own future",
+      "headline": "Germany's Gen Z protests: better educated than ever, but jobs and housing out of reach",
       "dek": "Never before have young people faced so many challenges. Young Germans are asking: Will I be better off later in life than my parents are now?",
       "date": "November 20, 2026",
       "source": "DW",
