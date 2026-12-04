@@ -9,13 +9,49 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "rajya-sabha-passes-delimitation-bill-177-65-womens-quota"
+    "heroSlug": "oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz"
   },
   "breaking": {
-    "text": "Rajya Sabha passes Delimitation Bill 177-65, clearing path for 850-seat Lok Sabha and 33% women's quota",
-    "link": "articles/rajya-sabha-passes-delimitation-bill-177-65-womens-quota.html"
+    "text": "Oil tanker explodes after hitting sea mine in Strait of Hormuz, Iran's Revolutionary Guards say",
+    "link": "articles/oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz.html"
   },
   "articles": [
+    {
+      "slug": "oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz",
+      "sections": [
+        "war-conflict",
+        "world"
+      ],
+      "section": "war-conflict",
+      "headline": "Oil tanker explodes after hitting sea mine in Strait of Hormuz, Iran's Revolutionary Guards say",
+      "dek": "Iran's Revolutionary Guards say the vessel was trying to leave through a southern route Tehran considers unauthorised, under US air cover. It is the latest in a string of mine and projectile attacks on shipping in the world's most important oil waterway.",
+      "date": "December 3, 2026",
+      "source": "Reuters",
+      "source_url": "\"Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz\" (read in full, Dec 3); corroborated by Al Arabiya (read in full, Dec 3), Business Standard / Reuters wire on oil markets (read in full, Dec 3), and Dawn's live blog and The Daily Context for the UKMTO / Glasgow detail (Dec 3)",
+      "body": [
+        "An oil tanker exploded and caught fire on Thursday after striking a sea mine while trying to leave the Strait of Hormuz through a route Iran considers unauthorised, Iran's Revolutionary Guards navy said, in the latest attack on shipping in the waterway at the center of the war between the United States and Iran.",
+        "The tanker was trying to leave the strait covertly, under the protection of US military aircraft, the Guards said in a statement carried by the semi-official Fars news agency. The statement did not identify the vessel, its flag or its crew, and gave no further details. Iranian state media also said on Thursday that a US reconnaissance drone had been shot down west of the Strait of Hormuz by the army.",
+        "The claim has not been independently verified, and it was not immediately clear whether Thursday's explosion was a new incident or one of the mine strikes Iranian officials had already reported this week. Iranian statements have given different counts of the tankers involved, and none of the vessels in the mine claims has been named.",
+        "The pattern, however, has been building all week. Two oil tankers caught fire after striking sea mines on Tuesday night, one near Oman's port of Khasab and the other in the eastern part of the waterway, Reuters reported. Days earlier, on November 28, the Iranian Navy said a tanker it described as \"violating\" navigation rules had caught fire after hitting a sea mine in the eastern strait, while two accompanying tankers turned back towards the Gulf.",
+        "Alongside the mine claims, there has been at least one attack that has been independently verified. Britain's United Kingdom Maritime Trade Operations center, which monitors shipping in the region, said an LNG tanker was struck by an unknown projectile while sailing out of the strait on Wednesday, and that its crew was safe. India's shipping minister, Sarbananda Sonowal, identified the ship as the Liberia-flagged LNG carrier Glasgow, with two Indian seafarers aboard, and said the whole crew was safe and accounted for. He also said the Liberia-flagged crude tanker Leader had been targeted by a drone while leaving the strait on Tuesday, with all of its crew, including 10 Indians, safe.",
+        "[[IMAGE: https://images.pexels.com/photos/35757999/pexels-photo-35757999/free-photo-of-lng-carrier-ship-at-sea-on-clear-day.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: An LNG carrier at sea. The Liberia-flagged LNG carrier Glasgow was struck by a projectile in the strait on Wednesday, according to the UK maritime agency UKMTO. Photo: Oleksiy Konstantinidi / Pexels]]",
+        "Oil markets have reacted to each new report from the strait. Brent crude futures for February rose 20 cents to $95.53 a barrel in early trading on Thursday, while US West Texas Intermediate crude for January was up 17 cents at $87.16. It was the third straight day of gains, with both benchmarks rising on every trading day so far in December.",
+        "\"Crude oil prices edged higher as mixed signals on fundamentals created uncertainty over the outlook,\" Daniel Hynes, a senior commodity strategist at ANZ, said in a note on Thursday. \"Growing hostilities in the Middle East over the past few weeks have raised concerns that the increased oil flows from the Persian Gulf may be under threat,\" he added. Crude oil flows through the Strait of Hormuz, the key waterway for most Middle East oil and fuel exports, returned to more than 80 per cent of pre-war levels last month, but shipping attacks in the area in November were close to October's record, raising questions about whether that flow can be maintained.",
+        "The attacks come as the confrontation around the strait hardens on both sides. The chief of staff of the Iranian armed forces, Ali Abdollahi, threatened on Wednesday to attack regional energy infrastructure if Iranian facilities were attacked. On Thursday, a Saudi-led military coalition said it had destroyed a Houthi cruise missile launched at the Saudi capital, Riyadh, with debris falling on an office tower. Iran has also warned it would hit regional energy hubs if its own facilities came under attack.",
+        "The mine strikes are part of a wider campaign around the strait that has unfolded since the US naval blockade of Iran tightened. [[LINK: us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz | US forces destroyed an Iranian sea drone they said was laying mines in the strait]], and [[LINK: iran-claims-it-struck-us-aircraft-carrier-as-hormuz-blockade-battle-escalates | Iran claims it struck a US aircraft carrier]] as the blockade battle escalated. [[LINK: iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready | Iran attacked US bases in Bahrain]] as its tankers prepared to try to break the blockade, and the pressure is showing at home, with the Iranian rial at a record low. [[LINK: trump-says-us-no-longer-seeking-agreement-with-iran | Trump said this week that the US is no longer seeking an agreement with Iran]], saying Washington wants a long-term end to the war rather than another deal.",
+        "For now, neither the vessel nor its crew has been identified, and Iran has released no casualty figures. Shippers, insurers and oil traders will be watching whether the mine threat closes the southern route out of the strait altogether, and whether the flow of crude that recovered last month can hold through a week in which almost every day has brought a new attack on a ship.",
+        "Sources: Reuters; Al Arabiya; Business Standard; Dawn; The Daily Context."
+      ],
+      "related": [
+        "us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz",
+        "iran-claims-it-struck-us-aircraft-carrier-as-hormuz-blockade-battle-escalates",
+        "iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready",
+        "trump-says-us-no-longer-seeking-agreement-with-iran"
+      ],
+      "image": "https://images.pexels.com/photos/33333666/pexels-photo-33333666/free-photo-of-massive-oil-tanker-sailing-on-open-sea.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An oil tanker at sea. The vessel in Thursday's incident has not been identified. Photo: Eyüpcan Timur / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "rajya-sabha-passes-delimitation-bill-177-65-womens-quota",
       "sections": [
@@ -5631,6 +5667,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 03, 16:45",
+      "text": "Oil tanker explodes after hitting sea mine in Strait of Hormuz, Iran's Revolutionary Guards say",
+      "link": "articles/oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz.html"
+    },
+    {
       "time": "Dec 3, 12:43",
       "text": "Rajya Sabha passes Delimitation Bill 177-65, clearing path for 850-seat Lok Sabha and 33% women's quota",
       "link": "articles/rajya-sabha-passes-delimitation-bill-177-65-womens-quota.html"
@@ -5674,11 +5715,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 2, 04:44",
       "text": "At COP31, conflict over climate science slows action on global warming",
       "link": "articles/at-cop31-conflict-over-climate-science-slows-action-on.html"
-    },
-    {
-      "time": "Dec 2, 00:45",
-      "text": "Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s",
-      "link": "articles/trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s.html"
     }
   ],
   "liveUpdates": [
