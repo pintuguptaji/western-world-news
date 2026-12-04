@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Five killed in explosion at Russia&#x27;s Sarov nuclear weapons research center</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Trump signs sweeping permitting reform bill into law, promising $1.5 trillion in energy investment</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html</loc>
     <news:news>
       <news:publication>

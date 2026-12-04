@@ -9,13 +9,75 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling"
+    "heroSlug": "five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center"
   },
   "breaking": {
-    "text": "Jensen Huang admits Nvidia's AI chips are being smuggled to China in Senate grilling",
-    "link": "articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html"
+    "text": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
+    "link": "articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html"
   },
   "articles": [
+    {
+      "slug": "five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
+      "dek": "A propellant charge detonated during scheduled work at the secretive closed city, officials said, killing five staff. Radiation levels are normal and there is no wider threat, according to Russian authorities.",
+      "date": "December 4, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-center",
+      "body": [
+        "Five employees have been killed in an explosion and fire at Russia's main nuclear weapons research center, in the closed city of Sarov, Russian authorities said on Friday, in an incident officials insist posed no wider danger to the public.",
+        "The blast happened on Thursday evening during scheduled work at a production site of the All-Russian Scientific Research Institute of Experimental Physics, known by its Russian initials as VNIIEF, part of the Russian Federal Nuclear Center. According to the center, a gunpowder charge detonated spontaneously at a conventional ammunition manufacturing facility, killing employees working on the assembly line. The fire that followed was quickly isolated and put out, the center said.",
+        "In its first statement, the center said only that \"an incident has occurred at an industrial site housing non-nuclear production facilities. There are casualties among the personnel.\" It later confirmed that five staff had died. Russia's emergencies ministry said the cause of the incident was being established, but stressed that the fire \"did not affect industrial sites containing fissile materials\" and that radiation levels remained within normal limits. A Kremlin spokesperson said the \"situation has now been resolved\", and local authorities said the center was operating as normal.",
+        "Not everything is settled. Details of other casualties were still \"being verified\", according to the state news agency TASS, and the center has given no fuller account of how a charge could detonate on its own during routine work. VNIIEF said the incident was unlikely to recur and posed no threat to people or the environment, without giving further details.",
+        "The incident came amid reports of Ukrainian drone strikes in the Nizhny Novgorod region, and that coincidence was noted in early coverage. Ukraine has not claimed any involvement, and a nuclear center official told the Russian opposition outlet Mediazona that the incident was not caused by a drone attack. Sarov authorities likewise denied any connection between the incident and a reported drone attack in the region. The question matters because Sarov is not an ordinary industrial town: it is the heart of Russia's nuclear weapons program.",
+        "Sarov, formerly known by the secret names Arzamas-16 and KB-11, was established in 1946-47 as the Soviet Union raced to build its own atomic bomb after the United States dropped atomic bombs on Hiroshima and Nagasaki. Scientists there developed the first Soviet atomic bomb, RDS-1, successfully tested in 1949, ending the American nuclear monopoly, and later the RDS-6S hydrogen bomb and the AN602, better known as the Tsar Bomba, the largest nuclear device ever detonated. The physicist Andrei Sakharov worked on the Soviet hydrogen bomb there before becoming a prominent dissident and Nobel Peace Prize winner.",
+        "[[IMAGE: https://images.pexels.com/photos/4460676/pexels-photo-4460676.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: cooling towers at a nuclear power plant. Sarov is a closed city and the site releases no photographs. Photo: Johannes Plenio / Pexels]]",
+        "The center remains one of Russia's two principal nuclear weapons laboratories, alongside the institute at Snezhinsk, designing and maintaining nuclear warheads under the state nuclear corporation Rosatom. It is a \"closed administrative-territorial formation\": access is tightly controlled, visitors need special permission, and for decades the city did not appear on public maps. Since Russia launched its full-scale invasion of Ukraine in 2022, the facility has also intensified its conventional weapons work and now produces more than 100,000 drone warheads a year, its director Valentin Kostyukov said in April. The center was sanctioned by the United States in 2023, and President Vladimir Putin visited it in August 2025.",
+        "The secrecy around Sarov shaped the first public reaction. The authorities' opening description of an \"off-normal situation\" with \"serious consequences\" but \"no threat\" drew frustration from Russians online, who noted that five deaths and a vague statement did not sit together. \"The consequences are severe, but there's no threat? How does that make sense?\" one local resident wrote on the social network VK. The International Atomic Energy Agency said it was asking its Russian counterparts for more information, while noting the official statements that there was no threat to people or the environment.",
+        "What happens next depends on an investigation the emergencies ministry says is under way, and on whether the center releases any fuller explanation of the detonation. For now, the official account is that a conventional explosives accident killed five people at a site that also houses Russia's most sensitive nuclear weapons work, and that nothing radioactive was involved. Given the site's history of secrecy, independent verification of that account is near-impossible, which is why the IAEA's request for more detail, and the [[LINK: rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading | warnings that the war in Ukraine could spread]], will keep this incident under scrutiny well beyond Friday's headlines. The war itself continues on other fronts, from [[LINK: russian-warship-hit-by-suspected-ukrainian-drone-at | suspected Ukrainian drone attacks]] on Russian vessels to [[LINK: russias-hybrid-war-on-europe-evolving-but-failing-iiss | Russia's wider confrontation with Europe]].",
+        "Sources: Reuters, Al Jazeera and CNN. Reporting by Western World News, based on the outlets named above."
+      ],
+      "related": [
+        "rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading",
+        "russian-warship-hit-by-suspected-ukrainian-drone-at",
+        "russias-hybrid-war-on-europe-evolving-but-failing-iiss"
+      ],
+      "image": "https://images.pexels.com/photos/3044473/pexels-photo-3044473.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: cooling towers at a nuclear power plant. The Sarov facility is a closed site and no photographs of the incident have been released. Photo: Markus Distelrath / Pexels",
+      "reviewed": true
+    },
+    {
+      "slug": "trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "Trump signs sweeping permitting reform bill into law, promising $1.5 trillion in energy investment",
+      "dek": "President Donald Trump signed the Bipartisan American Affordability and Jobs Act at the Interior Department, hailing the biggest overhaul of federal project approvals in generations, but environmental and tribal groups warn it guts hard-won protections.",
+      "date": "December 4, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/litigation/trump-signs-energy-infrastructure-permitting-bill-into-law-2026-12-03/",
+      "body": [
+        "President Donald Trump signed a sweeping overhaul of America's federal permitting system into law on Thursday, promising to slash the red tape that has delayed energy and infrastructure projects for years and to unlock as much as $1.5 trillion in new investment. The Bipartisan American Affordability and Jobs Act, signed at a ceremony at the Department of the Interior, sets a two-year target for major environmental reviews, forces federal agencies to coordinate their approvals and puts new deadlines on government decisions, changes the White House says will cut household energy bills and speed up everything from power plants to the data centres behind artificial intelligence.",
+        "The nearly 500-page law rewrites the rules under the National Environmental Policy Act, the Clean Water Act, the Endangered Species Act and other landmark environmental laws. It gives challengers just 150 days to file lawsuits against environmental reviews, down from a six-year default, and adds “permit certainty” provisions that limit the circumstances in which an approval can be revoked or challenged in court. Large data centres will have to pay more of the cost of the grid upgrades needed to serve them, and the law expands planning and development of electricity transmission lines.",
+        "Trump called the bill “one of the most monumental acts of economic legislation in American history” and “among the most sweeping regulatory reforms in generations”. “All of that ends with the stroke of my pen,” he said, referring to years of regulatory delay and litigation. The White House projects the law will cut electricity bills by up to $366 a year, lower other household expenses by up to $257 a year, raise real wages by up to $922 a year, boost economic output by up to $243 billion a year and unlock up to $1.5 trillion in investment and energy projects.",
+        "The bill reached Trump's desk after a rare bipartisan effort that took four years. The Senate passed it on November 19, and the House followed on Tuesday by 249 votes to 176, with 46 Democrats joining most Republicans despite their party leadership urging a vote against it. Trump singled out the bill's name, “Maybe 'bipartisan' is the most important word”, and praised its Democratic co-sponsors, Senators Sheldon Whitehouse of Rhode Island and Martin Heinrich of New Mexico, by name, though neither attended the ceremony. [[LINK: democrats-win-congress-midterms | Democrats take control of both chambers of Congress in January after winning the midterm elections]] The law is likely to be one of the last major bills passed by the Republican-controlled Congress before the new Democratic majorities are sworn in.",
+        "Supporters say the overhaul was long overdue. Labor unions backed the bill as a source of jobs and infrastructure investment, and some Democrats argued it would help clear a backlog of projects and could also speed up wind and solar development. Jarrod Agen, executive director of the White House National Energy Dominance Council, said the administration would comply with the law, which bars agencies from arbitrarily freezing previously issued permits and leases or discriminating against particular energy technologies.",
+        "[[IMAGE: https://images.pexels.com/photos/8412767/pexels-photo-8412767.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: A wind turbine. Supporters say faster approvals will help clean-energy projects as well as fossil-fuel development. Photo: Mikhail Nilov / Pexels]]",
+        "But environmental and tribal groups condemned the law, warning that it weakens protections for public lands, wildlife and sacred Native American sites, and sharply limits the ability of communities and courts to challenge projects. Jared Huffman, the senior Democrat on the House Natural Resources Committee, called it “a devastating loss for our public lands, endangered species, and Tribal communities”. “BAAJA is a lame-duck smash-and-grab that will go down as the biggest rollback of environmental protections in modern history,” he said.",
+        "The fight over data centres is likely to be one of the first tests of the new law. The vast computing facilities behind artificial intelligence have become a political flashpoint, with communities worried about soaring electricity demand and rising bills. The law is designed to ensure new data centres do not push up power bills for households, and to make their operators pay more towards the grid upgrades they require. [[LINK: jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling | The AI chip industry has been in the spotlight this week after Nvidia chief Jensen Huang admitted under Senate questioning that computers carrying his company's chips were being smuggled into China]]",
+        "At the same signing event, Trump also praised his administration's immigration enforcement record, saying that for the 18th month in a row no migrants had been allowed into the country illegally. His remarks came as a Department of Homeland Security watchdog reported that Immigration and Customs Enforcement had cut basic training for newly recruited deportation officers from 72 days to 42 days as it rushed to hire 10,000 officers, a cut the agency said it has since reversed. [[LINK: washington-governor-condemns-ice-arrests-at-seattle-airport | The enforcement drive has drawn sharp criticism from state leaders, including Washington Governor Bob Ferguson, who condemned the arrest of a father and daughter at Seattle airport]]",
+        "Attention now turns to how the law is put into practice. Federal agencies must rewrite their review procedures to meet the new deadlines, and the first big projects to move under the faster timetable, power plants, pipelines, transmission lines and data centres, will show whether the overhaul delivers the building boom Trump promised or the legal battles its critics predict. Environmental groups have signalled they will test the new limits on lawsuits in court, while developers say they finally have the certainty to start projects that have waited years for approval.",
+        "Sources: Reuters; Al Jazeera; Associated Press."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/4488456/pexels-photo-4488456.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: The US Capitol in Washington, DC. Congress passed the permitting reform bill this week after a four-year effort. Photo: Thomas Lin / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling",
       "sections": [
@@ -5711,6 +5773,16 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 04, 12:48",
+      "text": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
+      "link": "articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html"
+    },
+    {
+      "time": "Dec 04, 08:42",
+      "text": "Trump signs sweeping permitting reform bill into law, promising $1.5 trillion in energy investment",
+      "link": "articles/trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment.html"
+    },
+    {
       "time": "Dec 04, 04:46",
       "text": "Jensen Huang admits Nvidia's AI chips are being smuggled to China in Senate grilling",
       "link": "articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html"
@@ -5749,16 +5821,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 2, 12:43",
       "text": "Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security",
       "link": "articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html"
-    },
-    {
-      "time": "Dec 2, 08:44",
-      "text": "Russia launches daytime missile attack on Kyiv, killing five and wounding 58",
-      "link": "articles/russia-daytime-missile-attack-on-kyiv-kills-five.html"
-    },
-    {
-      "time": "Dec 2, 04:44",
-      "text": "Eisenkot signs coalition deal with Bennett and Lapid, moving closer to ousting Netanyahu",
-      "link": "articles/eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu.html"
     }
   ],
   "liveUpdates": [
