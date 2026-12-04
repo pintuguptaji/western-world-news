@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center"
+    "heroSlug": "syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base"
   },
   "breaking": {
-    "text": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
-    "link": "articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html"
+    "text": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
+    "link": "articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html"
   },
   "articles": [
+    {
+      "slug": "syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base",
+      "sections": [
+        "war-conflict"
+      ],
+      "section": "war-conflict",
+      "headline": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
+      "dek": "Four Syrian officers died at a Saudi naval base on Thursday. Officials say Yemen's Houthis were behind the attack, but Riyadh and Damascus call it a training accident, and a joint investigation is now under way.",
+      "date": "December 4, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.straitstimes.com/world/middle-east/several-syrian-officers-killed-in-military-exercise-in-saudi-arabia-syria-says",
+      "body": [
+        "Syria's navy commander was among four Syrian officers killed at a naval base in Saudi Arabia on Thursday, in what officials blame on a Houthi strike, though the Syrian and Saudi defense ministries insist the deaths were a training error.",
+        "Four Syrian officials told Reuters that a Houthi strike on the Saudi naval base killed Mohammed al-Saud, the commander of Syria's naval forces, and three other senior officers. Two Syrian officials and a regional official gave the same account to the Associated Press. But Damascus and Riyadh tell a different story: Syria's Defense Ministry said several officers were killed in an accident during a training exercise, and Saudi defense ministry spokesman Major General Turki al-Malki said they died during a joint exercise with the Royal Saudi Naval Forces and that a joint investigation had been opened.",
+        "Syria's Defense Minister, Murhaf Abu Qasra, named al-Saud in a statement on X, saying the four officers \"fell while performing their duty during a joint training exercise in the Kingdom of Saudi Arabia\". The ministry said a Syrian delegation had been at the naval camp to observe training, part of exchanges following a defense cooperation agreement signed last month. Neither the Syrian ministry nor the Saudi government's media office answered questions on whether a Houthi strike was responsible, and a Houthi spokesperson did not immediately respond to a request for comment.",
+        "The strike was not the only Houthi attack on Saudi Arabia that day. The Saudi-led coalition said it had intercepted and destroyed a cruise missile launched by the Houthis towards Riyadh, but debris from the interception fell on an office tower in the capital. Saudi Civil Defense said four people, two Saudi citizens and two Egyptian residents, suffered minor to moderate injuries, with emergency teams responding at 1:59 a.m. Witnesses in the central Al-Olaya district told AFP they heard a blast and sirens. \"The explosion was extremely loud. It woke me up,\" one said. Neither the coalition nor the civil defense agency confirmed where the debris had fallen.",
+        "The Houthis did not immediately claim responsibility for the naval base incident. Their military spokesman Yahya Saree said on Thursday night that the group had killed or wounded a \"large number\" of Saudi officers and troops in attacks on two military camps in the kingdom's south, without elaborating. It was not clear whether he was referring to the incident in which the Syrians were killed. The ambiguity matters: a strike on a base where foreign officers were training would be a deliberate escalation; an accident, as the ministries say, would be a very different embarrassment.",
+        "[[IMAGE: https://images.pexels.com/photos/32863926/pexels-photo-32863926.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: a naval warship lit up at sunset. No photographs of the Saudi naval base or the incident have been released. Photo: jason hu / Pexels]]",
+        "The deaths show how far the war in Yemen has spilled beyond its borders. Fighting reignited in July between the Saudi-backed forces of Yemen's internationally recognised government and the Iran-backed Houthis, in a spillover from the war on Iran that began in February. Since then the Houthis, who control Sanaa and Yemen's most populous areas, have fired missiles and drones at Saudi airports, oil facilities and offices. Last week they claimed attacks on the Saudi Red Sea ports of Jeddah and Jazan, and a [[LINK: houthi-strike-saudi-aramco-jazan-refinery-kills-worker | Houthi strike on Saudi Aramco's Jazan refinery]] killed a worker there. A day earlier, a Houthi attack struck a Riyadh skyscraper, wounding 11 people.",
+        "The Syrian presence in Saudi Arabia is itself new. Reuters reported that the deaths appeared to be the first time Syrian troops have been affected by the wider regional conflict. Syria has sent a limited number of military personnel to Saudi Arabia to advise and train as the kingdom faces attacks from Yemen's Houthis, Reuters reported last month, and AP reported Syria was preparing to send fighters to the Saudi border. Damascus later denied reports that it was deploying thousands of troops to Saudi Arabia to fight. Syria has sought to shield itself from the fallout of the regional war as it recovers from years of civil war.",
+        "The deployment is part of a rapid deepening of ties between Damascus and Riyadh. The two countries signed a military cooperation agreement last month, and during a visit to Riyadh by Syrian interim President Ahmad al-Sharaa the Saudi government agreed to lend Syria more than $400 million for postwar reconstruction. Al-Sharaa led the rebel charge that unseated Bashar Assad in December 2024. Assad was an ally of Iran, and al-Sharaa's rebels fought Iran-backed groups that intervened in the civil war on Assad's behalf. On Wednesday, Saudi Arabia signed a defense cooperation agreement with Qatar, and Riyadh has mutual-defense alliances with Turkey and [[LINK: pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks | Pakistan, which has deployed troops to the kingdom under the Mecca defense pact]].",
+        "Thursday's fighting did not run in one direction. Almasirah, the Houthi-run outlet, reported several homes damaged in a Saudi attack on Sanaa, and a spokesman for Yemen's government forces accused the Houthis of deliberately targeting a displaced family's tent with a drone in the Tur Al-Bahah district of Lahj province, killing four children and wounding six relatives. Saudi Arabia is reportedly preparing for its war against the Houthis to continue well into 2027, with Riyadh said to want gains first. What happens next turns on the investigation, whether it confirms a strike or an accident, an answer that will shape how all three talk about a war already reaching from the Red Sea ports to the [[LINK: oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz | tanker explosions in the Strait of Hormuz]].",
+        "Sources: Reuters, the Associated Press and The Times of Israel. Reporting by Western World News, based on the outlets named above."
+      ],
+      "related": [
+        "houthi-strike-saudi-aramco-jazan-refinery-kills-worker",
+        "pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks",
+        "oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz"
+      ],
+      "image": "https://images.pexels.com/photos/37687292/pexels-photo-37687292.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: a modern naval warship at sea. No photographs of the Saudi naval base or the incident have been released. Photo: Serhat Aktepe / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center",
       "sections": [
@@ -5773,6 +5806,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 04, 16:50",
+      "text": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
+      "link": "articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html"
+    },
+    {
       "time": "Dec 04, 12:48",
       "text": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
       "link": "articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html"
@@ -5816,11 +5854,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 2, 15:25",
       "text": "Supreme Court hears arguments in AR-15 ban case in major Second Amendment test",
       "link": "articles/supreme-court-hears-arguments-in-ar-15-ban-case.html"
-    },
-    {
-      "time": "Dec 2, 12:43",
-      "text": "Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security",
-      "link": "articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html"
     }
   ],
   "liveUpdates": [
