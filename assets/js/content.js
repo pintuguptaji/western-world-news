@@ -9,13 +9,50 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz"
+    "heroSlug": "jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling"
   },
   "breaking": {
-    "text": "Oil tanker explodes after hitting sea mine in Strait of Hormuz, Iran's Revolutionary Guards say",
-    "link": "articles/oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz.html"
+    "text": "Jensen Huang admits Nvidia's AI chips are being smuggled to China in Senate grilling",
+    "link": "articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html"
   },
   "articles": [
+    {
+      "slug": "jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling",
+      "sections": [
+        "us",
+        "technology"
+      ],
+      "section": "us",
+      "headline": "Jensen Huang admits Nvidia's AI chips are being smuggled to China in Senate grilling",
+      "dek": "In more than three hours of bipartisan questioning, the Nvidia chief acknowledged computers carrying his company's chips are reaching China, apologised for two affairs, and faced questions over Donald Trump's role in bringing him back as chief executive.",
+      "date": "December 4, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/china/takeaways-nvidia-ceo-jensen-huangs-grilling-by-us-senators-2026-12-03/",
+      "body": [
+        "Nvidia chief executive Jensen Huang admitted on Thursday that computers carrying his company's artificial intelligence chips are being smuggled into China, as senators from both parties accused him of endangering national security. \"Regretfully, I do believe that computers are being smuggled with our chips in it,\" Huang told the Senate Banking Committee in a hearing lasting more than three hours.",
+        "The admission marked a sharp change from Huang's earlier position. He had dismissed reports that Nvidia's chips were being diverted to China, and told senators his company's investigations had found no evidence that Megaspeed, the Singapore-based cloud firm, had diverted chips there. He said Nvidia had not sold restricted chips to any customer it believed was diverting them, blaming a supply chain no single company could police alone.",
+        "The hearing was Huang's first public testimony before Congress since the scandal broke in late October, and followed nearly 12 hours of closed-door questioning by House members on Tuesday that left lawmakers from both parties dissatisfied. Huang resigned as chief executive on November 12 and returned 11 days later, after President Donald Trump pressed Nvidia's board to reinstate him.",
+        "Republican chairman Tim Scott warned Huang that profit would never come before patriotism, telling him he could be part of either the \"clean-up crew or the cover-up crew\". Scott said he did not care how important Huang thought he was, and that national security had been jeopardised. Elizabeth Warren, the ranking Democrat, went further, saying Huang had lied to the public and to investors, and calling the affair a huge corruption and national security scandal.",
+        "[[IMAGE: https://images.pexels.com/photos/51165/cpu-processor-electronics-computer-51165.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: A computer processor. Nvidia's most advanced AI chips are restricted from sale to China under US export controls. Photo: Pixabay / Pexels]]",
+        "Warren confronted Huang with his assurances that Nvidia had accounted for its chips, noting they came when it was already front-page news that they were being funnelled into China. \"Those chips were being smuggled into China, and there is no way that you didn't know that. You lied to the public, and you lied to your investors,\" she said. Huang replied that it was not a lie: Nvidia's investigations had not found Megaspeed diverting chips. He told Republican Mike Rounds he believed he first knew of possible diversions in 2025.",
+        "Much of the hearing turned on Huang's relationship with Alice Huang, a former Megaspeed executive whom US officials have accused of ties to Chinese intelligence, an allegation China has denied. Huang testified that their sexual relationship lasted from late 2024 to early 2026. He also told senators he had an affair with a senior Nvidia executive who reported to him, and had not volunteered either affair to the board.",
+        "Huang apologised for the affairs but denied that his relationship with Alice Huang had compromised national security. \"With respect to Alice Huang, I never provided sensitive or confidential information to her,\" he said. He said he did not believe she was a Chinese intelligence asset and had never received a US intelligence briefing warning him about her; US agencies have reportedly not determined whether she passed information to Beijing. He said his lawyers had advised him he did not have to disclose her on his security clearance form.",
+        "Senators pressed Huang on the Trump administration's role in his return. He said Trump had called him twice after he resigned to ask about his family, and that Vice President JD Vance had also called. Huang said he did not believe Trump expected anything in return. Warren highlighted Nvidia's $25 million contribution towards Trump's White House ballroom, shortly before the administration authorised sales of its H200 chips to some Chinese buyers. Trump defended Huang on Thursday, calling him the \"'Babe Ruth' of the very important Chip Industry\" on Truth Social and saying investigations should conclude if no significant wrongdoing was found.",
+        "On Megaspeed itself, Huang said Nvidia's investigations had not found evidence that the company diverted chips to China, but acknowledged that Nvidia was still learning about companies affiliated with Megaspeed and pledged to investigate further. [[LINK: us-to-blacklist-asian-ai-firm-megaspeed-after-nvidia-scandal | The US moved to blacklist Megaspeed after the Nvidia scandal]], while [[LINK: trump-calls-for-nvidia-to-reinstate-brilliant-jensen-huang | Trump had publicly called for Nvidia to reinstate its \"brilliant\" chief executive]] before the board brought him back.",
+        "Huang also outlined changes to strengthen oversight: a new chief compliance officer, a board committee on national security and export controls, and technology to help track its chips. But experts who spoke to Al Jazeera questioned whether the new structures could restrain a founder-chief executive with as much influence as Huang.",
+        "The committee authorised Scott to subpoena Commerce Secretary Howard Lutnick if he fails to appear on December 17. Republican Pete Ricketts also called for Nvidia's board to be subpoenaed, and warned that uncertainty around the company threatened the retirement savings of ordinary Americans, given its weight in the indices. Nvidia shares fell 1.3 percent on Thursday, and the company has lost more than $1 trillion in market value from its peak this year. [[LINK: us-stocks-fall-further-as-fears-over-ai-intensify | US stocks have been falling further as fears over AI intensify]]",
+        "Democrats, who take control of both chambers of Congress in January, signalled they intend to intensify the scrutiny. \"Today is just the start for Jensen Huang; Senate Democrats won't rest until our national security is protected,\" Senate Democratic leader Chuck Schumer said. The divide ran deeper: Huang argued the world should build its AI infrastructure on American technology, while several senators said giving China access to advanced US chips could undermine Washington's technological and military edge.",
+        "Sources: Reuters; Al Jazeera."
+      ],
+      "related": [
+        "us-to-blacklist-asian-ai-firm-megaspeed-after-nvidia-scandal",
+        "trump-calls-for-nvidia-to-reinstate-brilliant-jensen-huang",
+        "us-stocks-fall-further-as-fears-over-ai-intensify"
+      ],
+      "image": "https://images.pexels.com/photos/39524523/pexels-photo-39524523/free-photo-of-us-capitol-building-under-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The US Capitol in Washington, DC, where the Senate Banking Committee questioned Nvidia chief executive Jensen Huang. Photo: Atilla Akdeniz / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz",
       "sections": [
@@ -27,7 +64,7 @@ window.WWN_DEFAULT_CONTENT = {
       "dek": "Iran's Revolutionary Guards say the vessel was trying to leave through a southern route Tehran considers unauthorised, under US air cover. It is the latest in a string of mine and projectile attacks on shipping in the world's most important oil waterway.",
       "date": "December 3, 2026",
       "source": "Reuters",
-      "source_url": "\"Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz\" (read in full, Dec 3); corroborated by Al Arabiya (read in full, Dec 3), Business Standard / Reuters wire on oil markets (read in full, Dec 3), and Dawn's live blog and The Daily Context for the UKMTO / Glasgow detail (Dec 3)",
+      "source_url": "https://www.reuters.com/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/",
       "body": [
         "An oil tanker exploded and caught fire on Thursday after striking a sea mine while trying to leave the Strait of Hormuz through a route Iran considers unauthorised, Iran's Revolutionary Guards navy said, in the latest attack on shipping in the waterway at the center of the war between the United States and Iran.",
         "The tanker was trying to leave the strait covertly, under the protection of US military aircraft, the Guards said in a statement carried by the semi-official Fars news agency. The statement did not identify the vessel, its flag or its crew, and gave no further details. Iranian state media also said on Thursday that a US reconnaissance drone had been shot down west of the Strait of Hormuz by the army.",
@@ -5667,6 +5704,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 04, 04:46",
+      "text": "Jensen Huang admits Nvidia's AI chips are being smuggled to China in Senate grilling",
+      "link": "articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html"
+    },
+    {
       "time": "Dec 03, 16:45",
       "text": "Oil tanker explodes after hitting sea mine in Strait of Hormuz, Iran's Revolutionary Guards say",
       "link": "articles/oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz.html"
@@ -5710,11 +5752,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 2, 04:44",
       "text": "Eisenkot signs coalition deal with Bennett and Lapid, moving closer to ousting Netanyahu",
       "link": "articles/eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu.html"
-    },
-    {
-      "time": "Dec 2, 04:44",
-      "text": "At COP31, conflict over climate science slows action on global warming",
-      "link": "articles/at-cop31-conflict-over-climate-science-slows-action-on.html"
     }
   ],
   "liveUpdates": [

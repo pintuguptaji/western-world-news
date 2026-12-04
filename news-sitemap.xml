@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>Jensen Huang admits Nvidia&#x27;s AI chips are being smuggled to China in Senate grilling</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz.html</loc>
     <news:news>
       <news:publication>
@@ -142,50 +153,6 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>Trump blocks Netanyahu&#x27;s plan to strike Iran this week</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/lok-sabha-passes-delimitation-bill-363-166.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Lok Sabha passes Delimitation Bill 363-166, clearing the way for 850 seats and women&#x27;s quota</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/us-military-kills-six-in-strike-on-alleged-drug-boat-in-caribbean-sea.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>US military kills six in strike on alleged drug boat in Caribbean Sea</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/pedro-sanchez-resigns-as-socialist-leader-after-spain-election-defeat.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Pedro Sánchez resigns as Socialist leader after Spain election defeat</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>Trump and Zelenskyy &#x27;a lot closer&#x27; to Ukraine peace deal after Florida talks, but Donbas still unresolved</news:title>
     </news:news>
   </url>
 </urlset>
