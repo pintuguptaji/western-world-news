@@ -9,13 +9,49 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "john-bolton-sentenced-to-six-months-in-prison-classified-documents-case"
+    "heroSlug": "grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut"
   },
   "breaking": {
-    "text": "John Bolton sentenced to six months in prison in classified documents case",
-    "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
+    "text": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
+    "link": "articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html"
   },
   "articles": [
+    {
+      "slug": "grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut",
+      "sections": [
+        "war-conflict"
+      ],
+      "section": "war-conflict",
+      "headline": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
+      "dek": "At least eight Lebanese soldiers have been wounded and 13 people arrested in four days of Hezbollah-led protests in Beirut, after a grenade and gun attack on an army patrol on the airport road. The group has warned of further escalation as its leader prepares to address supporters on Saturday.",
+      "date": "December 5, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
+      "body": [
+        "A hand grenade and gunfire wounded three Lebanese soldiers on Friday as they patrolled near a Hezbollah protest on the road to Beirut's airport, the army said, in the sharpest escalation yet of four days of street unrest over a Hezbollah explosives case.",
+        "The attack came as troops carried out security measures along the airport road during protests and road closures. The army said it was investigating and warned against the \"exploitation\" of peaceful protest by \"suspicious parties\". Assaulting military personnel, it said, is \"an extremely serious act\" that endangers soldiers and civilians alike.",
+        "It was the second blow to the army in less than a day. Overnight, five more soldiers were wounded and 13 people were arrested near the Grand Serail, the seat of the prime minister, and along the airport road, after the detainees allegedly threw hand grenades, fired military weapons and hurled Molotov cocktails, stones and fireworks at troops. Military vehicles were damaged. Local media reported three more soldiers suffered minor injuries on Friday in the Salim Salam area, hit by fireworks. That puts at least eight soldiers wounded since the protests began.",
+        "The 13 arrested overnight, 11 Lebanese nationals, one Syrian and one Palestinian, were being questioned under judicial supervision, the army said.",
+        "The protests spread on Friday beyond the capital to its southern suburbs, southern Lebanon and the Beqaa Valley, with demonstrators blocking main roads with trucks and burning tires. In Baalbek, protesters blocked the main road at Majdaloun. Security forces fired tear gas near the Grand Serail, and roadblocks were back in place by early evening despite efforts to clear them. Street protests have turned violent elsewhere this week too: in Indonesia, riots in Papua have killed 64 people and displaced more than 11,000. [[LINK: papua-riots-kill-64-in-indonesia-displace-more-than-11000 | deadly riots in Papua, Indonesia]]",
+        "[[IMAGE: https://images.pexels.com/photos/31629167/pexels-photo-31629167.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: the Beirut waterfront skyline at sunset. Photo: Eyüpcan Timur / Pexels]]",
+        "Hezbollah had called on supporters to take to the streets after midday prayers on Friday for a \"Friday of Rage\", the first daytime demonstrations after three nights of unrest. Reporting from Beirut, Al Jazeera's Zeina Khodr said security forces were trying to prevent protesters from reaching the government palace, using tear gas while protesters let off firecrackers. \"Hezbollah is promising to 'stay in the street until its demands are met',\" she said.",
+        "At the heart of the standoff is a truck carrying around 780kg of explosives, seized at a checkpoint in Dahr al-Baidar on October 5. On Tuesday, the cabinet referred the case to the Judicial Council, a special court for national security offences whose rulings cannot be appealed. Military prosecutors had charged 13 people over the case on October 30. Hezbollah has acknowledged the shipment belonged to the group and says the explosives were intended for use against Israeli forces in southern Lebanon. It wants the explosives returned and the detained men released.",
+        "The protests have already turned deadly once. A Lebanese soldier was killed on Tuesday after being struck by a vehicle on the airport road; the army said the driver had been detained. On Wednesday evening, clashes broke out near the Grand Serail, and the army arrested seven people, including two Syrians and one Sudanese national, for throwing stones and setting off fireworks. The army is also investigating footage of soldiers beating a young man inside a shop on Thursday night.",
+        "Hezbollah political council member Wafiq Safa told protesters the group's \"strategic patience had ended\" and warned of further escalation. \"We stand here on this 'Friday of Rage' to raise our voices against an authority that has criminalised the resistance and Hezbollah,\" he said, threatening to \"cut off the hand that reaches out to harm the men of Hezbollah and the resistance\". Hezbollah lawmaker Hussein al-Hajj Hassan, by contrast, urged demonstrators to cooperate with security forces.",
+        "Prime Minister Nawaf Salam chaired a meeting with senior security officials, saying the authorities would not tolerate roadblocks, attacks on public property and government buildings, or the intimidation of residents. President Joseph Aoun said Lebanon had \"chosen\" to rebuild the state and was working to ensure \"the monopoly on the use of weapons rests exclusively in the hands of our legitimate institutions\". Aoun also noted that Israel \"continues to occupy part of our territory\" despite the framework agreement on ending hostilities.",
+        "The confrontation is the latest test of the government's drive to bring all weapons in Lebanon under state control, a policy Hezbollah rejects for its own arsenal. A United States-brokered framework agreement signed in July requires Lebanon to disarm the group. Weakened by two wars with Israel since 2023, Hezbollah has refused a ceasefire until the Israeli military leaves Lebanon. Disarmament is also shaping diplomacy elsewhere: Israel has approved an international force to disarm Hamas in Gaza. [[LINK: israel-approves-international-force-to-disarm-hamas-in-gaza | Israel has approved an international force to disarm Hamas in Gaza]] And on Friday a US F-16 fighter jet crashed near the Strait of Hormuz, its pilot rescued by an unmanned drone boat. [[LINK: us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued | US F-16 fighter jet crashed near the Strait of Hormuz]]",
+        "All eyes are now on Saturday, when Hezbollah's secretary-general, Naim Qassem, is scheduled to speak. Safa has warned the street movement will continue and escalate, and army units remain deployed across the capital. For now, the airport road, the artery the protests have repeatedly shut, is the front line of a confrontation neither side is backing away from.",
+        "Sources: Al Jazeera, Shafaq News and IANS. Reporting by Western World News, based on the outlets named above."
+      ],
+      "related": [
+        "papua-riots-kill-64-in-indonesia-displace-more-than-11000",
+        "israel-approves-international-force-to-disarm-hamas-in-gaza",
+        "us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued"
+      ],
+      "image": "https://images.pexels.com/photos/36340594/pexels-photo-36340594.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: a busy street in downtown Beirut. Photo: YL Lew / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "john-bolton-sentenced-to-six-months-in-prison-classified-documents-case",
       "sections": [
@@ -5913,6 +5949,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 05, 12:49",
+      "text": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
+      "link": "articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html"
+    },
+    {
       "time": "Dec 05, 08:44",
       "text": "John Bolton sentenced to six months in prison in classified documents case",
       "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
@@ -5956,11 +5997,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 3, 12:43",
       "text": "Rajya Sabha passes Delimitation Bill 177-65, clearing path for 850-seat Lok Sabha and 33% women's quota",
       "link": "articles/rajya-sabha-passes-delimitation-bill-177-65-womens-quota.html"
-    },
-    {
-      "time": "Dec 3, 08:52",
-      "text": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
-      "link": "articles/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading.html"
     }
   ],
   "liveUpdates": [
