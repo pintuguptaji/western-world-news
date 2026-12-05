@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "slug": "john-bolton-sentenced-to-six-months-in-prison-classified-documents-case",
+      "headline": "John Bolton sentenced to six months in prison in classified documents case",
+      "dek": "The former national security adviser to Donald Trump pleaded guilty to keeping more than 1,000 pages of classified diary notes from his time in the White House. Prosecutors had asked for five years.",
+      "body": [
+        "A federal judge in Maryland sentenced John Bolton, the former national security adviser to President Donald Trump, to six months in prison on Friday for mishandling classified information, ending a case built on more than 1,000 pages of diary notes from his White House years.",
+        "US District Judge Theodore Chuang handed down the sentence in Greenbelt, Maryland, after Bolton, 78, pleaded guilty in June to unlawfully retaining national defense information. Prosecutors had asked for five years. Bolton will also pay a $2.25 million fine, matching his memoir's proceeds, give up his government pension and health care, and carry out 100 hours of community service. He was ordered to report to prison on February 8, 2027.",
+        "[[IMAGE: https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: a judge's gavel on a sound block. Photo: KATRIN BOLOVTSOVA / Pexels]]",
+        "The case turned on the diaries Bolton kept almost daily as national security adviser, from April 2018 to September 2019. While preparing his memoir, \"The Room Where It Happened,\" he shared more than 1,000 pages of the entries with his wife and daughter, neither of whom held a security clearance, sending them through a personal email account and messaging apps.",
+        "The notes were far from a personal journal. Prosecutors said they held information classified up to the top secret level: intelligence briefings, meetings with senior officials and foreign leaders, adversaries' plans for military operations, and intelligence from clandestine human sources. A hacker the US government believes was linked to Iran got into Bolton's personal email between September 2019 and July 2021, according to his plea agreement.",
+        "Chuang, an appointee of President Barack Obama, called the crime \"particularly serious\": Bolton mishandled the highest level of national security information, the kind that in the wrong hands \"could quite literally\" cause the death of intelligence sources. Chuang said Bolton \"should have known better\" and warned: \"We cannot have two sets of rules: one for high-level government officials well connected in the quarters of Washington, DC, and one for everyone else.\" The guidelines called for 10 years, the statutory maximum, but the plea deal capped what prosecutors could seek at five.",
+        "Bolton, in a black suit and maroon tie, spoke for about two minutes before the sentence was handed down. Reading from a prepared statement, he said his actions were \"obviously wrong\" but that he had no intention of sharing classified information with the nation's adversaries. \"I would never intentionally hurt the country that I love so dearly, but I was wrong,\" he said. \"I am sorry. I cannot undo that misconduct.\" He told the judge he would accept the sentence \"with humility and without rancor.\"",
+        "His lawyers had asked for probation instead, arguing the mishandling was a temporary lapse in judgment without malicious intent, and that prison would leave Bolton exposed to the Iranian assassination threats against him. More than 135 supporters wrote letters, including former Vice President Mike Pence and former congresswoman Liz Cheney, who called him \"a tremendous public servant.\" After the sentence, Bolton's lawyer Abbe Lowell said the six months \"recognized Ambassador Bolton's lifetime of good works and noble public service.\"",
+        "Trump celebrated the sentence on Truth Social. \"John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties,\" the president wrote. \"He did not serve our Country well and, when you don't, this is what should happen!\" The feud began when Bolton left the administration in September 2019 and wrote a memoir calling Trump unfit for office. Trump [[LINK: trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment | signed a sweeping permitting reform bill into law]], a reminder that the White House has been pressing on with its own agenda while its former adviser's case reached its end.",
+        "Critics have accused Trump of using the Justice Department in a retribution campaign against his opponents, pointing to the cases against former FBI Director James Comey and New York Attorney General Letitia James, both of which later collapsed. But legal experts have said the Bolton case looks different: the investigation began under former President Joe Biden, it was backed by career federal prosecutors, and unlike the others it ended with an admission of wrongdoing. It is also a reminder of how strictly Washington polices classified material. The Pentagon [[LINK: pentagon-moves-to-restrict-defense-ties-with-canada-in-classified-memo | moved to restrict defense ties with Canada in a classified memo]].",
+        "The hearing produced one striking exchange. Before announcing the sentence, Chuang asked the prosecutor, Thomas Sullivan, whether he could assure the judge that the Bureau of Prisons would not give Bolton a designation that made his conditions needlessly harsh or dangerous. Sullivan said he would take every step he could to ensure Bolton was treated fairly, but added: \"I cannot speak for the attorney general.\" Chuang said he might reconsider the sentence if Bolton is treated vindictively after he reports to prison.",
+        "Bolton's fall closes a long career at the top of American foreign policy. He served under Ronald Reagan, George H.W. Bush and George W. Bush, as well as Trump, and was ambassador to the United Nations. A staunch supporter of the 2003 invasion of Iraq, he spent decades arguing for a hawkish line on Iran — the same country whose hackers prosecutors say obtained his notes, and whose government Trump [[LINK: trump-says-us-no-longer-seeking-agreement-with-iran | said this week that the United States is no longer seeking an agreement with]]. When Bolton reports to prison in February, the case will be over. The wider argument over who the Justice Department serves — and whether the rules apply equally at the top — is not.",
+        "Sources: Al Jazeera, USA Today, CNA and the New York Post. Reporting by Western World News, based on the outlets named above."
+      ],
+      "date": "December 5, 2026",
+      "section": "politics",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
+      "image": "https://images.pexels.com/photos/29536257/pexels-photo-29536257/free-photo-of-historic-courthouse-in-downtown-houston-texas.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: a historic courthouse building in downtown Houston, Texas. The sentencing took place in a federal court in Greenbelt, Maryland. Photo: Eddie O. / Pexels",
+      "related": [
+        "trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment",
+        "pentagon-moves-to-restrict-defense-ties-with-canada-in-classified-memo",
+        "trump-says-us-no-longer-seeking-agreement-with-iran"
+      ],
+      "reviewed": true,
+      "auto": false
+    },
+    {
       "slug": "us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued",
       "headline": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
       "dek": "The pilot was pulled from the water by an unmanned drone boat after his jet went down on Friday. US officials say they do not yet know whether the aircraft was hit or suffered a mechanical failure.",
@@ -6012,6 +6049,11 @@
   ],
   "justIn": [
     {
+      "time": "05 Dec, 08:44",
+      "text": "John Bolton sentenced to six months in prison in classified documents case",
+      "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
+    },
+    {
       "time": "05 Dec, 05:50",
       "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
       "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
@@ -6055,11 +6097,6 @@
       "time": "3 Dec, 08:52",
       "text": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
       "link": "articles/rubio-warns-of-unimaginable-dangers-of-ukraine-war-spreading.html"
-    },
-    {
-      "time": "3 Dec, 04:44",
-      "text": "Senate unanimously passes second Epstein files bill, sending it to Trump",
-      "link": "articles/senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump.html"
     }
   ],
   "liveUpdates": [
@@ -6121,9 +6158,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued",
+  "heroSlug": "john-bolton-sentenced-to-six-months-in-prison-classified-documents-case",
   "breaking": {
-    "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
-    "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
+    "text": "John Bolton sentenced to six months in prison in classified documents case",
+    "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
   }
 }

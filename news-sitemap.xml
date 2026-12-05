@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>John Bolton sentenced to six months in prison in classified documents case</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html</loc>
     <news:news>
       <news:publication>
