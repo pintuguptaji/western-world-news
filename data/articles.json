@@ -1,6 +1,43 @@
 {
   "articles": [
     {
+      "slug": "us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued",
+      "headline": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
+      "dek": "The pilot was pulled from the water by an unmanned drone boat after his jet went down on Friday. US officials say they do not yet know whether the aircraft was hit or suffered a mechanical failure.",
+      "body": [
+        "A US F-16 fighter jet crashed into the Strait of Hormuz on Friday during a mission over the waterway, and the pilot was pulled from the sea by an unmanned American drone boat, in what military officials described as the second rescue of its kind in the war with Iran.",
+        "The pilot came down in the strait after his aircraft went down, and the drone boat was the first to reach him. A US Air Force combat search and rescue task force then picked him up, two sources familiar with the matter told CNN. The Wall Street Journal first reported the crash, citing people familiar with the matter. President Donald Trump said the pilot was unhurt. \"He's in great shape. They have him 100%. They went out and picked him up,\" Trump told Fox News.",
+        "[[IMAGE: https://images.pexels.com/photos/18341110/pexels-photo-18341110.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: an F-16 fighter jet in flight. No photographs of the crash have been released. Photo: Soly Moses / Pexels]]",
+        "What brought the jet down is not yet known, and the accounts so far do not agree. Two sources told CNN the initial indications are that the aircraft was shot down. A US military official told Military Times the plane was shot down, and CBS News reported it is believed to have been hit by a surface-to-air missile. A person familiar with the matter told Reuters the cause was still unclear and did not rule out that the F-16 had been brought down by enemy fire.",
+        "Trump, speaking to reporters at the Ronald Reagan Presidential Library in Simi Valley, California, where he was due to address the Reagan National Defense Forum, was equally unsure. \"Nobody knows exactly what happened with the plane, F-16,\" he said. \"It could have been hit or it could have been some kind of a problem with the plane itself. But maybe it was hit, you shoot enough every once in a while you hit something. But he's in good shape. Great shape, actually.\"",
+        "The rescue was carried out by a Saronic Corsair, an unmanned surface vessel that has become a familiar presence in the strait. It was the second time in the war that a Corsair has saved American forces: in June, one picked up two aviators after their Army Apache helicopter went down during a patrol off the coast of Oman, in what US Central Command described as the first operation of its kind. The Corsair has also been used in offensive operations in the war, Military Times reported.",
+        "The June rescue was followed by American airstrikes on Iran after Trump blamed Tehran for bringing the helicopter down. Iran answered with attacks on Bahrain, Kuwait and Jordan. That sequence is one reason the cause of Friday's crash matters so much: if the F-16 was shot down, it would be the third American aircraft lost to enemy fire in the war, and the question of a response would be immediate.",
+        "The crash came in a week when the strait has been the centre of the fighting. Earlier on Friday, US Central Command said it had [[LINK: us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz | destroyed an Iranian sea drone trying to lay mines in the strait]], the second such destruction in a week, after an American aircraft struck the vessel on Thursday. The drone had been launched by Iran's Revolutionary Guard from the country's central coast, the military said. On Sunday, US forces said they had hit another sea drone in the same waters.",
+        "Iran has stepped up its attacks on vessels in the past two months, and the United States has been guiding commercial ships through a waterway disrupted by the war. [[LINK: oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz | An oil tanker exploded after hitting a sea mine in the strait]], and the blockade of Iranian ports that American forces are enforcing has squeezed the country's economy.",
+        "The war began on 28 February, and it is now past nine months old. In April, an F-15E fighter jet was shot down over Iran and its two crew members were rescued after ejecting, according to reports — a reminder that American aircraft have been lost before in this war.",
+        "The administration has been playing down the prospect of a wider war even as the fighting continues. Secretary of State Marco Rubio said this week that the United States is \"not involved in major combat operations\" against Iran and that Trump \"sees no need for military action at this point\" because the economic pressure campaign has been working. Speaking on the sidelines of a NATO foreign ministers' meeting in Brussels on Wednesday, Rubio added that Washington would defend itself if attacked and counter threats to its forces in the region. Trump [[LINK: trump-says-us-no-longer-seeking-agreement-with-iran | said this week that the United States is no longer seeking an agreement with Iran]].",
+        "The military is still working to determine what brought the jet down, and no official cause has been given. If investigators conclude it was shot down, the incident would put the administration's restraint to its sharpest test yet, in a strait where American and Iranian forces have been trading blows for months. For now, the one fact nobody disputes is that the pilot is alive and back in American hands, pulled from the water by a boat with no crew at all.",
+        "Sources: The Wall Street Journal, Reuters, Military Times, Arab News, CNN and Al Jazeera. Reporting by Western World News, based on the outlets named above."
+      ],
+      "date": "December 5, 2026",
+      "section": "war-conflict",
+      "sections": [
+        "war-conflict",
+        "us"
+      ],
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+      "image": "https://images.pexels.com/photos/24342490/pexels-photo-24342490.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: a US Air Force F-16 fighter jet on the runway in Charleston, South Carolina. No photographs of the crash have been released. Photo: Jaxon Matthew Willis / Pexels",
+      "related": [
+        "us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz",
+        "oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz",
+        "trump-says-us-no-longer-seeking-agreement-with-iran"
+      ],
+      "reviewed": true,
+      "auto": false
+    },
+    {
       "slug": "papua-riots-kill-64-in-indonesia-displace-more-than-11000",
       "headline": "Papua riots kill 64 in Indonesia and displace more than 11,000",
       "dek": "Two days of riots set off by an attack on a Papuan student dormitory have left 64 dead and more than 11,000 displaced. Police blame false reports that 18 students were killed for spreading the violence across the region.",
@@ -5975,6 +6012,11 @@
   ],
   "justIn": [
     {
+      "time": "05 Dec, 05:50",
+      "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
+      "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
+    },
+    {
       "time": "04 Dec, 20:44",
       "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
       "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
@@ -6018,11 +6060,6 @@
       "time": "3 Dec, 04:44",
       "text": "Senate unanimously passes second Epstein files bill, sending it to Trump",
       "link": "articles/senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump.html"
-    },
-    {
-      "time": "2 Dec, 16:46",
-      "text": "Trump says US no longer seeking agreement with Iran",
-      "link": "articles/trump-says-us-no-longer-seeking-agreement-with-iran.html"
     }
   ],
   "liveUpdates": [
@@ -6084,9 +6121,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "papua-riots-kill-64-in-indonesia-displace-more-than-11000",
+  "heroSlug": "us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued",
   "breaking": {
-    "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
-    "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
+    "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
+    "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
   }
 }

@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>Papua riots kill 64 in Indonesia and displace more than 11,000</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html</loc>
     <news:news>
       <news:publication>
@@ -87,105 +109,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>Senate unanimously passes second Epstein files bill, sending it to Trump</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-says-us-no-longer-seeking-agreement-with-iran.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Trump says US no longer seeking agreement with Iran</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/supreme-court-hears-arguments-in-ar-15-ban-case.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Supreme Court hears arguments in AR-15 ban case in major Second Amendment test</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Kim Jong Un meets Xi Jinping in Beijing as leaders agree to jointly defend sovereignty and security</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/russia-daytime-missile-attack-on-kyiv-kills-five.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Russia launches daytime missile attack on Kyiv, killing five and wounding 58</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Eisenkot signs coalition deal with Bennett and Lapid, moving closer to ousting Netanyahu</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/at-cop31-conflict-over-climate-science-slows-action-on.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>At COP31, conflict over climate science slows action on global warming</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-says-turkey-will-get-f-35-jets-after-agreeing-to-give-up-russian-s-400s.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/white-house-removes-cyber-security-chief-after-series-of.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>White House removes cyber chief Sean Cairncross after tech outages, names Kirsten Davies as successor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-blocks-netanyahu-plan-to-strike-iran-this-week.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>Trump blocks Netanyahu&#x27;s plan to strike Iran this week</news:title>
     </news:news>
   </url>
 </urlset>
