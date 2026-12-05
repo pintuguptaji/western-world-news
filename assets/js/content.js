@@ -9,13 +9,48 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base"
+    "heroSlug": "papua-riots-kill-64-in-indonesia-displace-more-than-11000"
   },
   "breaking": {
-    "text": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
-    "link": "articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html"
+    "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
+    "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
   },
   "articles": [
+    {
+      "slug": "papua-riots-kill-64-in-indonesia-displace-more-than-11000",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Papua riots kill 64 in Indonesia and displace more than 11,000",
+      "dek": "Two days of riots set off by an attack on a Papuan student dormitory have left 64 dead and more than 11,000 displaced. Police blame false reports that 18 students were killed for spreading the violence across the region.",
+      "date": "December 5, 2026",
+      "source": "AFP",
+      "source_url": "https://www.straitstimes.com/asia/se-asia/riots-linked-to-papua-independence-kill-62-in-indonesia-police",
+      "body": [
+        "Two days of riots linked to Papua's independence movement have killed 64 people and displaced more than 11,000 across Indonesia's easternmost region, police said on Friday, in the deadliest unrest there in years.",
+        "National police spokesman Johnny Isir told reporters in Jayapura that 62 of the dead were in Papua itself and two were students killed in Kendari, on Sulawesi island, where the violence began. A further 69 people were injured, 54 civilians, two soldiers and 13 police officers. Most of the deaths, 39, were recorded in Wamena, a town in the highlands of central Papua. \"This is a wound not only for Papua, but also for Indonesia and for all of us,\" Isir said.",
+        "The violence exploded on Tuesday and Wednesday after an attack on a university residence for Papuan students in Kendari. The dormitory was set alight hours after students there rallied to mark 65 years since Papua declared independence in 1961, a declaration Indonesia does not recognize. One student later died of a brain haemorrhage after clashes with police and soldiers, and police later counted a second student among the dead in Kendari. In the city, where Papuans are a minority, the clashes injured several demonstrators and more than a dozen security personnel.",
+        "Anger over the attack, fuelled by false reports that 18 students had been killed, then erupted in riots in Papua and elsewhere in Indonesia. Police in Southeast Sulawesi said two people had been arrested for spreading the hoax, though they gave no details. Coordinating Minister for Political and Security Affairs Dudung Abdurachman said on Thursday that \"provocative misinformation\" had spread the violence across Papua after the Kendari incident.",
+        "[[IMAGE: https://images.pexels.com/photos/13452186/pexels-photo-13452186.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: protesters gather in a Southeast Asian city street. No photographs of the Papua riots have been released for free use. Photo: Phearak Chamrien / Pexels]]",
+        "In Papua, angry crowds fought running battles with police and soldiers, burning shops, homes, cars and motorcycles and turning on their neighbours, with reports of machete attacks. Rioting was reported in Jayapura, Wamena, Nduga, Sorong, Nabire and Timika. Police said more than 270 buildings, 95 motorbikes and 23 cars were damaged in arson attacks.",
+        "More than 11,100 people have been displaced, non-Papuans living in Papua as well as Papuans in other parts of the country, many fleeing their homes for fear of reprisal attacks. Most of the displaced, more than 8,700, were in Wamena. Police said tents, food and blankets were being rushed to shelters, and warned that infants, children, women and elderly people were among the most vulnerable. \"We know that there are infants, children, women and elderly people who are among the vulnerable groups in the shelters,\" Isir said.",
+        "Authorities have sent about 1,900 police and military personnel from outside Papua to help restore order, Reuters reported, and police said security was \"gradually returning to normal\" on Friday. In Sorong, in Southwest Papua, about 900 police and military personnel have been deployed, including 200 mobile brigade officers from national police headquarters. Officials said they were working to restore electricity, fuel, telecommunications, health and education services. In Wamena, telephone and internet connections appeared to be down for much of Friday.",
+        "President Prabowo Subianto extended his condolences to victims' relatives on Wednesday and ordered police and the military to \"restore security, protect the public, and prevent the conflict from spreading\". He reiterated that Papua \"is part of the greater Indonesian family\", according to his spokesman Prasetyo Hadi. Amnesty International called on Thursday for the authorities to \"respond to this alarming violence in a way that protects human rights and avoids further loss of life\", while Indonesia's National Commission on Human Rights urged everyone to exercise restraint and respect the legal process.",
+        "Papua, which shares the island of New Guinea with Papua New Guinea, is a former Dutch colony that declared independence on December 1, 1961. Indonesia took control two years later, followed by a 1969 referendum in which about 1,000 Papuans, chosen as representatives for the territory's roughly 800,000 inhabitants, voted to integrate into Indonesia. Independence activists dispute that vote and call for fresh polls, which Jakarta has rejected, citing the United Nations' acceptance of its sovereignty. Indonesia maintains a heavy military presence in Papua to quell a long-running separatist insurgency that occasionally erupts in unrest.",
+        "Street protests have turned confrontational elsewhere this year as well. In Turkey, [[LINK: turkey-thousands-protest-closure-of-critical-media-outlets | thousands took to the streets over the closure of critical media outlets]], in France [[LINK: frances-sixth-consecutive-saturday-of-protests-draw-lower | weekly cost-of-living protests have entered a sixth consecutive Saturday]], and [[LINK: youth-protests-sweep-europe | youth-led protests have swept across Europe over wages, schools and military spending]]. But the scale of the bloodshed in Papua, 64 dead in two days, sets it apart.",
+        "Police say the immediate priority is getting displaced families food and shelter and keeping the violence from spreading to other cities, while the authorities investigate the Kendari dormitory attack and the false reports that followed it. With communications still down in Wamena and thousands in shelters, the full toll may not be known for days, and the question now is whether the security crackdown and the calls for restraint can hold, or whether the anniversary that lit the fuse will keep burning.",
+        "Sources: AFP, Reuters and Channel News Asia. Reporting by Western World News, based on the outlets named above."
+      ],
+      "related": [
+        "turkey-thousands-protest-closure-of-critical-media-outlets",
+        "frances-sixth-consecutive-saturday-of-protests-draw-lower",
+        "youth-protests-sweep-europe"
+      ],
+      "image": "https://images.pexels.com/photos/11428872/pexels-photo-11428872.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: crowds gather for a nighttime street protest. No photographs of the Papua riots have been released for free use. Photo: Davide Davide / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base",
       "sections": [
@@ -5806,6 +5841,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 04, 20:44",
+      "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
+      "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
+    },
+    {
       "time": "Dec 04, 16:50",
       "text": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
       "link": "articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html"
@@ -5849,11 +5889,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 2, 16:46",
       "text": "Trump says US no longer seeking agreement with Iran",
       "link": "articles/trump-says-us-no-longer-seeking-agreement-with-iran.html"
-    },
-    {
-      "time": "Dec 2, 15:25",
-      "text": "Supreme Court hears arguments in AR-15 ban case in major Second Amendment test",
-      "link": "articles/supreme-court-hears-arguments-in-ar-15-ban-case.html"
     }
   ],
   "liveUpdates": [
