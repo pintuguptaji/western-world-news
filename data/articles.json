@@ -1,6 +1,42 @@
 {
   "articles": [
     {
+      "slug": "separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five",
+      "headline": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
+      "dek": "Separatist militants stormed the Reko Diq copper and gold mine in Pakistan's Balochistan province early on Saturday, killing nine people and taking around 30 workers hostage — before security forces ended the siege, rescuing more than 1,000 employees and killing all seven attackers.",
+      "body": [
+        "Separatist militants stormed the Reko Diq copper and gold mine in Pakistan's Balochistan province early on Saturday, killing nine people and taking around 30 workers hostage in an attack on one of the country's biggest foreign investment projects. Security forces ended the siege in an 18-hour operation, rescuing more than 1,000 employees and killing all seven attackers.",
+        "The attack began in the early hours of Saturday at the mining camp in Chagai district, about 500 kilometres west of Quetta, near the borders with Iran and Afghanistan. The Balochistan Liberation Front (BLF), a separatist militant group, claimed responsibility, saying its fighters had blown up the camp's entrance gate before moving inside. The provincial government had first blamed the rival Balochistan Liberation Army.",
+        "Balochistan Chief Minister Sarfraz Bugti said one member of the security forces and four civilians were killed in the initial attack, and 14 people were wounded — four security personnel and 10 civilians. The final toll was higher: the government said the attackers killed three foreign employees and five Pakistani civilians after recording propaganda videos, and a soldier was killed in the initial exchange of fire. More than 1,000 people at the camp, including foreign nationals, were moved to safety, and all seven attackers were killed in the rescue and clearance operation.",
+        "The BLF said it was holding mine workers and foreign nationals from Australia, South Africa and other countries. Footage released by the group appeared to show hostages, including foreign nationals, being held after the attack. One of the hostages who spoke to the camera said he was Australian, while two others spoke with South African accents, according to the AFP news agency. The group called on the International Committee of the Red Cross to help arrange an exchange, and warned Pakistani forces against using \"extensive military force\" where the hostages are held. Colombian police recently stormed a supermarket to free 76 people held hostage for 17 hours. [[LINK: colombian-police-storm-supermarket-to-free-76-held-hostage | Colombian police stormed a supermarket to free 76 people held hostage for 17 hours]]",
+        "[[IMAGE: https://images.pexels.com/photos/36236254/pexels-photo-36236254.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: an aerial view of an open-pit mining operation. Photo: Xiang Qi / Pexels]]",
+        "Prime Minister Shehbaz Sharif condemned the attack and said the safe recovery of the hostages was the government's \"top priority\". He telephoned Bugti and assured the Balochistan government of the centre's full support. Information Minister Attaullah Tarar said the operation was proceeding successfully. Saudi Arabia condemned the attack through its foreign ministry. Sharif later confirmed the toll — three foreign nationals, five Pakistani citizens and a security officer killed — and vowed to bring the perpetrators, facilitators and sponsors to justice. The kingdom is a close partner: Pakistan has deployed troops to Saudi Arabia under a defence pact centred on Mecca. [[LINK: pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks | Pakistan's troop deployment to Saudi Arabia under the Mecca defence pact]]",
+        "Australia's Department of Foreign Affairs and Trade said it understood that \"at least two Australians are among 30 miners reportedly taken hostage\" at the project. The department said it was urgently working to establish the circumstances of the incident and was in close contact with Pakistani officials and Barrick. Pakistan's foreign ministry later said one Australian and two South Africans were among the three foreign nationals killed.",
+        "Barrick Mining, the Canadian company that operates Reko Diq, confirmed the attack and said the safety of its people was its \"utmost priority\". Barrick holds half the project, with the rest owned by Pakistani state enterprises and the Balochistan government. The site holds an estimated 14.6 million metric tons of copper and 26 million ounces of gold in probable reserves, Barrick says, making it one of the world's largest undeveloped copper-gold deposits.",
+        "The attack is a blow to Islamabad's efforts to draw foreign investment into its mining sector. Weeks ago Pakistan hosted a large minerals investment conference attended by army chief Asim Munir. Barrick had already slowed development: in April it said it was reviewing the project over worsening security risks, warning production scheduled for 2028 could slip, with the review running until mid-2027. The mine is not yet in production.",
+        "Balochistan, Pakistan's largest province by land mass, is also its poorest, and has seen a decades-long separatist insurgency. Separatist groups demand independence, blaming the federal government and the military for denying local people a share of the province's mineral wealth. The government and military deny the accusation and blame India for backing the militants — a charge New Delhi rejects. Bugti described the attackers as \"terrorists belonging to Indian proxy Fitna al Hindustan\", the military's term for the separatists.",
+        "The Reko Diq attack is the latest in a wave of separatist-linked violence in the province. On 29 November, gunmen killed 11 kidnapped coal miners in Kohlu district, and a day earlier police found the bodies of six security guards employed by a drilling company near Dalbandin. In May, a BLA bombing killed 24 people aboard a train carrying military personnel and their families. Tensions are also high across the region: the United States recently destroyed an Iranian sea drone it said was laying mines in the Strait of Hormuz. [[LINK: us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz | the United States destroyed an Iranian sea drone trying to lay mines in the Strait of Hormuz]]",
+        "The siege is over, but the attack raises hard questions: whether Barrick will press ahead with a project already under review, and whether foreign investors will trust their people are safe in Balochistan. The government has vowed to pursue those behind the attack, including its alleged sponsors abroad.",
+        "Sources: Al Jazeera, Arab News, The Straits Times, Aaj English TV and TRT World. Reporting by Western World News, based on the outlets named above."
+      ],
+      "date": "December 5, 2026",
+      "section": "war-conflict",
+      "sections": [
+        "war-conflict"
+      ],
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq",
+      "image": "https://images.pexels.com/photos/5125104/pexels-photo-5125104.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: a mining truck in a rocky quarry. Photo: Ganshyam Ramchandanni / Pexels",
+      "related": [
+        "colombian-police-storm-supermarket-to-free-76-held-hostage",
+        "pakistan-deploys-troops-to-saudi-arabia-mecca-defense-pact-houthi-attacks",
+        "us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz"
+      ],
+      "reviewed": true,
+      "auto": false
+    },
+    {
       "slug": "grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut",
       "headline": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
       "dek": "At least eight Lebanese soldiers have been wounded and 13 people arrested in four days of Hezbollah-led protests in Beirut, after a grenade and gun attack on an army patrol on the airport road. The group has warned of further escalation as its leader prepares to address supporters on Saturday.",
@@ -6086,6 +6122,11 @@
   ],
   "justIn": [
     {
+      "time": "05 Dec, 16:47",
+      "text": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
+      "link": "articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html"
+    },
+    {
       "time": "05 Dec, 12:49",
       "text": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
       "link": "articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html"
@@ -6129,11 +6170,6 @@
       "time": "03 Dec, 16:45",
       "text": "Oil tanker explodes after hitting sea mine in Strait of Hormuz, Iran's Revolutionary Guards say",
       "link": "articles/oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz.html"
-    },
-    {
-      "time": "3 Dec, 12:43",
-      "text": "Rajya Sabha passes Delimitation Bill 177-65, clearing path for 850-seat Lok Sabha and 33% women's quota",
-      "link": "articles/rajya-sabha-passes-delimitation-bill-177-65-womens-quota.html"
     }
   ],
   "liveUpdates": [
@@ -6195,9 +6231,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut",
+  "heroSlug": "separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five",
   "breaking": {
-    "text": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
-    "link": "articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html"
+    "text": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
+    "link": "articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html"
   }
 }
