@@ -9,13 +9,48 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "nidal-hasan-executed-by-firing-squad-at-fort-hood"
+    "heroSlug": "zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20"
   },
   "breaking": {
-    "text": "Nidal Hasan executed by firing squad at Fort Hood in first US military execution since 1961",
-    "link": "articles/nidal-hasan-executed-by-firing-squad-at-fort-hood.html"
+    "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
+    "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
   },
   "articles": [
+    {
+      "slug": "zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20",
+      "sections": [
+        "politics"
+      ],
+      "section": "politics",
+      "headline": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
+      "dek": "Ukraine's president says Washington invited Vladimir Putin to next week's G20 summit in Florida but left Kyiv off the list, and challenged the Russian leader to come and face him there.",
+      "date": "December 7, 2026",
+      "source": "Newsmax",
+      "source_url": "https://www.newsmax.com/newsfront/volodymyr-zelenskyy-newsmax-donald-trump/2026/12/06/id/1278630",
+      "body": [
+        "Ukrainian President Volodymyr Zelenskyy has publicly questioned whether Donald Trump or Vladimir Putin is setting the terms of American diplomacy, after the United States invited Russia's leader to the G20 summit in Florida while leaving Ukraine off the guest list. \"Who is the boss in the room? Putin or Trump?\" Mr Zelenskyy asked in a post on X on Sunday.",
+        "The Ukrainian leader was drawing on an exclusive interview with the US outlet Newsmax, recorded in Kyiv. \"The US is the host and the strongest country at the G20 Summit in Florida. President Trump represents America at the G20. He invited Putin and didn't invite me. Why?\" he wrote. He said Washington had held back the invitation because inviting both sides would keep Russia away. \"But you see, President Trump didn't invite me. He invited Russia's leader, who is not coming. Putin is showing who is making policy.\"",
+        "The Kremlin announced on Friday that Foreign Minister Sergey Lavrov, not Mr Putin, would lead Russia's delegation to the summit, which takes place in Miami on December 14 and 15. Mr Zelenskyy said he would attend if invited and meet Mr Putin there. He challenged the Russian president to make the trip. \"Are you afraid to fly from Russia to Florida on your plane? Find a way to do it safely. Don't be afraid for your life. You have to come,\" he wrote. \"Because this is the biggest war of this century in Europe. You have to stop it.\"",
+        "Mr Zelenskyy said the G20 countries should have used the summit to deliver a joint message to Moscow. \"We are in the US. We are the biggest economies and armies of the world. We ensure peace. We are telling you: Stop your war. We invite Ukraine and Russia to come and find a way out of the war.\" He called the decision to invite Russia but not Ukraine \"a mistake, not President Trump's personal mistake, but a mistake by these global players at the G20\". Ukraine is not a member of the 20-nation grouping.",
+        "[[IMAGE: https://images.pexels.com/photos/13444027/pexels-photo-13444027.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: The flags of the United States and Ukraine flying together in Chicago. Photo: Matt Stone / Pexels]]",
+        "The Ukrainian president used the interview to urge Mr Trump to change course on Russia, arguing that Moscow had turned to attacks on civilians and infrastructure after failing on the battlefield. \"He wanted to have a successful story on the battlefield. He didn't have it,\" he told Newsmax. \"And they decided new tactics, as you said, to attack civilians, people, and infrastructure.\"",
+        "Since September, Russia has intensified its drone and missile strikes on Ukraine's power sector and other infrastructure in near-daily attacks, while Moscow denies deliberately targeting civilians. Mr Zelenskyy released video of what he described as a Russian drone attack near a Christmas tree in a public square in Zaporizhzhia, in which five people, including two children, were reported injured. [[LINK: zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line | Mr Zelenskyy has said Ukraine is ready for a ceasefire along the current front line]].",
+        "\"My suggestion to the president of the United States, the president of the strongest army and the strongest economy in the world, is to change tactics with Putin. To push him to negotiations,\" Mr Zelenskyy said. He said a \"not soft\" approach meant imposing sanctions rather than lifting them, and giving Ukraine weapons rather than restricting air defense deliveries. \"Otherwise, Putin will continue to attack Ukraine massively and aggressively, like he is attacking now.\" \"We are only at the very beginning of the winter. But we already have a shortage of anti-ballistic air defense missiles. But we see no shortage of Russian attacks,\" he wrote. \"I think we've had enough of soft steps toward Putin. We need results.\"",
+        "Mr Zelenskyy raised limits on Ukraine's use of the Starshield satellite system and delays in approving Patriot interceptors funded by European allies. \"Of course, we are weaker. United States understands it,\" he said. \"If you are not helping Ukraine, you are helping Russia.\"",
+        "The remarks land on the eve of a face-to-face meeting: Mr Zelenskyy is due to meet Mr Trump at the White House on Monday, for the first time since the US and Russia began high-level talks on ending the war. Much of the conversation is expected to focus on a minerals deal giving the US a role in developing Ukraine's mineral resources, and on the explicit American security guarantees Mr Zelenskyy is seeking. Mr Zelenskyy has previously [[LINK: zelensky-criticises-strange-trump-putin-friendship-in-bbc | criticised what he called Mr Trump's \"strange\" friendship with the Russian leader]], and Mr Trump recently [[LINK: trump-xi-putin-shenzhen-summit | met Mr Putin in Shenzhen, China, alongside the Chinese president, Xi Jinping]], and has called him a \"friend\", according to AFP.",
+        "Mr Trump's allies and conservative commentators criticised Mr Zelenskyy's remarks, while Mike Waltz, the incoming White House press secretary, defended the administration's approach as that of a mediator. The dispute has sharpened attention on the summit, being held at Mr Trump's golf resort in Doral, Florida, and on whether it will be used to push Russia toward ceasefire talks. Mr Zelenskyy warned: \"If Putin will have this feeling that he can continue, he will continue.\"",
+        "Diplomatic efforts to end the nearly five-year-old war have made little headway, and no date has been set for new direct talks between Ukraine, Russia and the US since the latest trilateral meeting in Abu Dhabi in November. \"Putin is afraid of the United States and of President Trump,\" he wrote. \"Otherwise, Russia will not find a way out of this war.\"",
+        "Sources: Newsmax, AFP, the Council on Foreign Relations and Particle News."
+      ],
+      "related": [
+        "trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks",
+        "zelensky-criticises-strange-trump-putin-friendship-in-bbc",
+        "zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line"
+      ],
+      "image": "https://images.pexels.com/photos/129112/pexels-photo-129112.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The White House in Washington, DC. Photo: Aaron Kittredge / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "nidal-hasan-executed-by-firing-squad-at-fort-hood",
       "sections": [
@@ -6054,6 +6089,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 07, 12:46",
+      "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
+      "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
+    },
+    {
       "time": "Dec 07, 08:46",
       "text": "Nidal Hasan executed by firing squad at Fort Hood in first US military execution since 1961",
       "link": "articles/nidal-hasan-executed-by-firing-squad-at-fort-hood.html"
@@ -6097,11 +6137,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 04, 12:48",
       "text": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
       "link": "articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html"
-    },
-    {
-      "time": "Dec 04, 08:42",
-      "text": "Trump signs sweeping permitting reform bill into law, promising $1.5 trillion in energy investment",
-      "link": "articles/trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment.html"
     }
   ],
   "liveUpdates": [
