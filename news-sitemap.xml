@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>Chuck Schumer to retire in 2028, ending nearly 50 years in politics</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html</loc>
     <news:news>
       <news:publication>
@@ -54,50 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>Papua riots kill 64 in Indonesia and displace more than 11,000</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Syria&#x27;s navy commander killed in Houthi strike on Saudi naval base, officials say</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Five killed in explosion at Russia&#x27;s Sarov nuclear weapons research center</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Trump signs sweeping permitting reform bill into law, promising $1.5 trillion in energy investment</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>Jensen Huang admits Nvidia&#x27;s AI chips are being smuggled to China in Senate grilling</news:title>
     </news:news>
   </url>
 </urlset>

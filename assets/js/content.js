@@ -9,13 +9,49 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five"
+    "heroSlug": "chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics"
   },
   "breaking": {
-    "text": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
-    "link": "articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html"
+    "text": "Chuck Schumer to retire in 2028, ending nearly 50 years in politics",
+    "link": "articles/chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics.html"
   },
   "articles": [
+    {
+      "slug": "chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "Chuck Schumer to retire in 2028, ending nearly 50 years in politics",
+      "dek": "The Senate Democratic leader, 76, told The New York Times it was \"time to pass the torch\", days after winning re-election as his party's leader and weeks after Democrats retook the Senate.",
+      "date": "December 7, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029",
+      "body": [
+        "Senate Democratic leader Chuck Schumer will not seek re-election in 2028, ending a political career in New York and Washington spanning nearly half a century. The 76-year-old announced the decision in an interview with The New York Times published on Sunday, saying it was \"time to pass the torch\".",
+        "Schumer confirmed the news hours later in an emotional speech outside the World Trade Center in lower Manhattan, standing beside his wife and daughters. \"This morning I am announcing that this journey of a lifetime will draw to a close and that I will not be running for reelection in 2028,\" he said, his voice breaking at times.",
+        "The announcement comes less than a week after Schumer was re-elected as the Senate Democrats' leader, defeating a challenge from Maryland Senator Chris Van Hollen by 38 votes to 12 in a secret ballot. He will take over as Senate majority leader in January, when the new Congress convenes with Democrats holding a 56-44 majority after their sweeping wins in the November midterm elections, the party's largest Senate gains in nearly 70 years. The Senate has already acted in the new session, unanimously passing a second bill to force release of the Epstein files, [[LINK: senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump | sending the measure to the president]].",
+        "Schumer first won elected office in 1974, at the age of 23, when he was elected to the New York State Assembly. He moved to the US House of Representatives in 1980, serving nine terms, before winning a Senate seat in 1998. He has been re-elected four times since, has led the Senate Democratic caucus since 2016, and never lost an election of his own. His fifth Senate term ends on January 3, 2029.",
+        "He is also the highest-ranking Jewish elected official in American history, and the first Jewish person to lead the Senate. Schumer said he had changed his mind about remaining in the Senate until his death, and that time spent with retired friends helped persuade him. \"There's life after the Senate. I'm not going to be a lifer,\" he said. \"There are other things in life, and at some point, I'd like to experience them.\"",
+        "Schumer said he had been thinking about retirement for several years, but felt he could not step aside while President Donald Trump was in the White House. He told the Times there had been \"no way\" he could consider retiring after Trump's re-election in 2024, and threw himself into the campaign to win back the Senate instead. Trump is also due to leave office in January 2029, and Schumer said that timing was no accident. \"We've opened the door, and we're pushing MAGA out for good,\" he said in his speech on Sunday.",
+        "[[IMAGE: https://images.pexels.com/photos/16701076/pexels-photo-16701076.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: The White House in Washington, DC. Photo: Soly Moses / Pexels]]",
+        "He was adamant he would not spend his final two years as a lame duck. His top task, he said, was \"to get some things done, to stand up to Trump when he does his usual horrible things, but be poised to have the trifecta\", a Democratic Congress and a Democratic president. His stated priorities include raising the minimum wage, reversing Trump-era healthcare cuts, lowering the cost of living, reforming the president's immigration crackdown, and ending US involvement in the US-Israeli war against Iran, which he called a \"debacle\". The administration's stance has hardened in recent weeks: [[LINK: trump-says-us-no-longer-seeking-agreement-with-iran | Trump has said the US is no longer seeking an agreement with Iran]]. Congress has shown it can still pass big bills, most recently a sweeping permitting reform law that [[LINK: trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment | Trump signed into law promising $1.5 trillion in energy investment]].",
+        "Schumer said he would not endorse a successor, leaving the race for his seat wide open. Attention has already turned to Representative Alexandria Ocasio-Cortez, the 37-year-old progressive from New York, seen as a possible candidate for the seat. She praised Schumer on Sunday, saying that for 50 years \"he has served our state with distinction and honour\". Representative Pat Ryan, another New York Democrat, is also seen as a potential contender.",
+        "The contest to succeed Schumer as the Democrats' Senate leader will also begin, though not until 2029. Hawaii Senator Brian Schatz, elected majority whip last week, has long been seen as the heir apparent, while Van Hollen's challenge showed appetite in parts of the caucus for a sharper break with Schumer's approach.",
+        "Reactions on Sunday crossed the party's divides. Van Hollen told NBC's Meet the Press that the decision was \"the right decision for the caucus\" and \"the right decision for him\". Former Vice President Kamala Harris said Schumer had served New Yorkers with \"distinction\" and would be \"relentless\" as majority leader, while Senator-elect Abdul El-Sayed said Schumer left \"a lot of big shoes to fill\".",
+        "Schumer will spend his final two years leading the new Democratic majority voters handed his party last month, a majority he helped build. The open seat he leaves behind is set to become one of the most watched races in American politics.",
+        "For now, Schumer will spend his final two years leading a new Democratic majority that voters handed his party last month, a majority he helped build, and one he says he intends to use. The open seat he leaves behind in 2028 is already set to become one of the most closely watched races in American politics.",
+        "Sources: The New York Times, Al Jazeera, USA Today, Reuters, CNN and The Wall Street Journal."
+      ],
+      "related": [
+        "senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump",
+        "trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment",
+        "john-bolton-sentenced-to-six-months-in-prison-classified-documents-case"
+      ],
+      "image": "https://images.pexels.com/photos/20417783/pexels-photo-20417783/free-photo-of-us-capitol-in-washington-dc.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: the US Capitol dome in Washington, DC. Photo: Ivan Dražić / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five",
       "sections": [
@@ -5984,6 +6020,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 07, 06:30",
+      "text": "Chuck Schumer to retire in 2028, ending nearly 50 years in politics",
+      "link": "articles/chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics.html"
+    },
+    {
       "time": "Dec 05, 16:47",
       "text": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
       "link": "articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html"
@@ -6027,11 +6068,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 04, 04:46",
       "text": "Jensen Huang admits Nvidia's AI chips are being smuggled to China in Senate grilling",
       "link": "articles/jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling.html"
-    },
-    {
-      "time": "Dec 03, 16:45",
-      "text": "Oil tanker explodes after hitting sea mine in Strait of Hormuz, Iran's Revolutionary Guards say",
-      "link": "articles/oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz.html"
     }
   ],
   "liveUpdates": [
