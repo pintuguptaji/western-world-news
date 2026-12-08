@@ -9,13 +9,35 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz"
+    "heroSlug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit"
   },
   "breaking": {
-    "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
-    "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
+    "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
+    "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
   },
   "articles": [
+    {
+      "slug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
+      "dek": "Speaking before the Kennedy Center Honors, the president said Zelenskyy would be first in line for an invitation if he ends the war with Russia, and warned a government shutdown would cut off money for Ukraine.",
+      "date": "December 8, 2026",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/07/trump-not-inviting-zelenskyy-g20-summit-doral-resort/93137450007/",
+      "related": [
+        "zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20",
+        "zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line",
+        "trump-says-us-no-longer-seeking-agreement-with-iran"
+      ],
+      "image": "https://images.pexels.com/photos/34331368/pexels-photo-34331368/free-photo-of-crowds-visiting-the-iconic-white-house.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The White House in Washington, D.C., where President Trump made the remarks. Photo: James L / Pexels",
+      "reviewed": true,
+      "words": 850
+    },
     {
       "slug": "us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz",
       "sections": [
@@ -3863,6 +3885,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 08, 08:44",
+      "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
+      "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
+    },
+    {
       "time": "Dec 07, 16:47",
       "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
       "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
@@ -3906,11 +3933,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 04, 20:44",
       "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
       "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
-    },
-    {
-      "time": "Dec 04, 16:50",
-      "text": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
-      "link": "articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html"
     }
   ],
   "liveUpdates": [

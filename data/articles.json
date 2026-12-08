@@ -1,6 +1,41 @@
 {
   "articles": [
     {
+      "auto": false,
+      "body": [
+        "US President Donald Trump has said he never considered inviting Ukrainian President Volodymyr Zelenskyy to next week's G20 summit in Miami, telling reporters the Ukrainian leader would be first in line for an invitation only if he ends the war with Russia.",
+        "\"Never even thought of it,\" Trump said on Monday as he walked the red carpet on his way into the Kennedy Center Honors in Washington. \"You know what, though, if he ends that war, he'll be the first one that gets invited.\" The G20 leaders' summit is due to take place on December 14 and 15 at Trump National Doral, the president's resort outside Miami. Trump invited Russian President Vladimir Putin to the summit, an invitation Secretary of State Marco Rubio confirmed in September, but Putin is not expected to attend. Russia has said Foreign Minister Sergey Lavrov will lead its delegation instead.",
+        "Zelenskyy raised the snub himself over the weekend, telling Newsmax in an interview on December 6 that the United States had not invited him, and writing on Telegram that Washington's decision let Putin dictate the terms. \"I think America decided not to invite me because if you invite me and Russia, Russia won't come,\" he said. \"Putin is showing who sets the agenda. And again, this is a mistake. Not President Trump's personal mistake, but a mistake by these global players at the G20.\" [[LINK: zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20 | Zelenskyy had asked who was in charge, Trump or Putin, after the invitation went to Moscow and not Kyiv.]] The exchange is a sharp turn from November 1, when Trump told reporters he would invite Zelenskyy to the summit, saying: \"I would. I would. No problem.\"",
+        "Trump also used the red-carpet appearance to warn that a government shutdown would halt American funding for Ukraine and other allies. Congress must approve a spending bill by December 11 to keep the government open. Earlier on Monday, Trump had threatened to withdraw US troops from bases around the world and cut off future foreign aid to countries including Ukraine if no deal is reached. \"Well, if the government shuts down, there won't be money to give to Ukraine or anybody else,\" he said. \"In fact, that affects Japan. That affects South Korea. That affects every place where we are.\"",
+        "[[IMAGE: https://images.pexels.com/photos/4488456/pexels-photo-4488456.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The US Capitol in Washington, DC. Congress must approve a spending bill by December 11 to avert a government shutdown. Photo: Thomas Lin / Pexels]]",
+        "On Iran, Trump said Washington no longer needed to deal with Tehran, arguing that a shutdown would have less effect on US operations involving Iran because the funding was largely in place. \"Iran is very much at the end of the road,\" he said. \"They have no money. Their navy's gone. Their army's gone. Their military is gone. Nobody's being paid.\" He added: \"We don't need to deal with Iran anymore. They have no oil.\" [[LINK: trump-says-us-no-longer-seeking-agreement-with-iran | Trump said last week that the United States was no longer seeking an agreement with Iran]], amid the continuing US–Iran confrontation around the Strait of Hormuz. [[LINK: us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz | The US military confirmed on Sunday that an American F-16 was brought down by friendly fire near the strait.]]",
+        "Asked whether he disagreed with Secretary of State Marco Rubio and CIA Director John Ratcliffe, whom a reporter described as saying Putin did not want a peace deal, Trump replied: \"No, I think he'd like to.\" He said he still expected an agreement, but pointed to the personal animosity between the two leaders as the main obstacle. \"The problem is they hate each other. President Putin and President Zelensky truly hate each other,\" he said. \"They hate at the highest level, and that's the biggest obstacle.\" Asked whether Zelenskyy's hatred for Putin was because Russia invaded his country, Trump answered: \"It's just the way it is. The chemistry isn't right. It's been that way right from the beginning.\"",
+        "The remarks come nearly five years after Russia's full-scale invasion of Ukraine in February 2022, and after almost two years of US-led peace talks that have produced no breakthrough. Zelenskyy said last week that Ukraine was [[LINK: zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line | again ready for a ceasefire along the current front line]], but Moscow has refused one and has instead stepped up strikes on Ukrainian cities. A bipartisan group of US senators has urged Trump to rescind Putin's G20 invitation, and European representatives refused to take a group photo with Lavrov at the G20 foreign ministers' meeting in Atlanta at the end of October.",
+        "Trump also praised his choice of Mike Waltz, the US ambassador to the United Nations, as the next White House press secretary. \"He's a very talented guy, smart,\" Trump said. \"He was a real warrior. He was a very, very top-of-the-line soldier.\" He added: \"He's very good at the press. He's very good at dealing with tough people like you.\"",
+        "The G20 summit itself opens in Florida on December 14, and the funding deadline that could shut down the US government falls three days earlier, on December 11.",
+        "Sources: USA Today, The Kyiv Independent, The Jerusalem Post."
+      ],
+      "date": "December 8, 2026",
+      "dek": "Speaking before the Kennedy Center Honors, the president said Zelenskyy would be first in line for an invitation if he ends the war with Russia — and warned a government shutdown would cut off money for Ukraine.",
+      "headline": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
+      "image": "https://images.pexels.com/photos/34331368/pexels-photo-34331368/free-photo-of-crowds-visiting-the-iconic-white-house.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The White House in Washington, D.C., where President Trump made the remarks. Photo: James L / Pexels",
+      "related": [
+        "zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20",
+        "zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line",
+        "trump-says-us-no-longer-seeking-agreement-with-iran"
+      ],
+      "reviewed": true,
+      "section": "politics",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "slug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/07/trump-not-inviting-zelenskyy-g20-summit-doral-resort/93137450007/"
+    },
+    {
       "slug": "us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz",
       "headline": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
       "dek": "US Central Command said the fighter jet went down on December 4 after being wrongly targeted by another American aircraft. The pilot was rescued unharmed, and the Pentagon says it will stop using the term 'friendly fire'.",
@@ -6264,6 +6299,11 @@
   ],
   "justIn": [
     {
+      "time": "08 Dec, 08:44",
+      "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
+      "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
+    },
+    {
       "time": "07 Dec, 16:47",
       "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
       "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
@@ -6307,11 +6347,6 @@
       "time": "04 Dec, 20:44",
       "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
       "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
-    },
-    {
-      "time": "04 Dec, 16:50",
-      "text": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
-      "link": "articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html"
     }
   ],
   "liveUpdates": [
@@ -6373,9 +6408,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz",
+  "heroSlug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit",
   "breaking": {
-    "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
-    "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
+    "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
+    "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
   }
 }

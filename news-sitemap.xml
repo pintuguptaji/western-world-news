@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>Trump says he &#x27;never even thought&#x27; of inviting Zelenskyy to G20 summit</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html</loc>
     <news:news>
       <news:publication>
@@ -43,61 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-07</news:publication_date>
       <news:title>Chuck Schumer to retire in 2028, ending nearly 50 years in politics</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Separatist militants seize 30 hostages at Pakistan&#x27;s Reko Diq copper mine, killing nine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>John Bolton sentenced to six months in prison in classified documents case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>Papua riots kill 64 in Indonesia and displace more than 11,000</news:title>
     </news:news>
   </url>
 </urlset>
