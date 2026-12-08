@@ -918,7 +918,7 @@ def page(title, description, active, body, canonical, og_type="website", prefix=
 </div>
 </div>
 </div>
-<script src="{prefix}assets/js/content.js"></script>
+<script src="{prefix}assets/js/content-lite.js"></script>
 <script src="{prefix}assets/js/main.js"></script>
 </body>
 </html>
@@ -1837,11 +1837,11 @@ def build_info(slug, title, description, heading, paragraphs, extra=""):
 
 # ---------------- Content store (content.js) ----------------
 
-def default_content():
+def default_content(slim=False):
     articles = []
     for s in STORIES:
         pid, cap = IMAGES.get(s["slug"], ("", ""))
-        articles.append({
+        art = {
             "slug": s["slug"],
             "sections": s["sections"],
             "section": s["section"],
@@ -1859,7 +1859,14 @@ def default_content():
             # no flag and count as reviewed, so the queue only shows
             # stories published after the review system was added.
             "reviewed": s.get("reviewed", True),
-        })
+        }
+        if slim:
+            # Public pages never need body text from JS (article bodies are
+            # server-rendered HTML); keep only the word count so read times
+            # and the source-box wording stay correct.
+            art["words"] = sum(len(p.split()) for p in (s.get("body") or []))
+            del art["body"]
+        articles.append(art)
     return {
         "version": 1,
         "settings": {
@@ -1986,7 +1993,7 @@ MAIN_JS = """// Western World News: front-end behavior (v4 redesign).
     return map[slug] || slug;
   }
   function readTime(a) {
-    var words = (a.body || []).join(" ").split(/\\s+/).filter(function (w) { return w; }).length;
+    var words = (typeof a.words === "number" && a.words) ? a.words : (a.body || []).join(" ").split(/\\s+/).filter(function (w) { return w; }).length;
     return Math.max(1, Math.round(words / 200)) + " min read";
   }
   function sectionPage(slug) {
@@ -2331,11 +2338,11 @@ MAIN_JS = """// Western World News: front-end behavior (v4 redesign).
         var heroBox = $(".article-hero", art);
         if (heroBox) heroBox.innerHTML = tileFor(a, 1600);
         var bodyBox = $(".article-body", art);
-        if (bodyBox) bodyBox.innerHTML = dedupDekBody(a).map(renderBodyPara).join("");
+        if (bodyBox && (a.body || []).length) bodyBox.innerHTML = dedupDekBody(a).map(renderBodyPara).join("");
         var src = $(".source-box", art);
         if (src) {
           var srcPhrase = a.source.indexOf("The ") === 0 ? "a report by " + esc(a.source) : "a " + esc(a.source) + " report";
-          var words = (a.body || []).reduce(function (n, p) { return n + p.split(/\s+/).filter(Boolean).length; }, 0);
+          var words = (typeof a.words === "number" && a.words) ? a.words : (a.body || []).reduce(function (n, p) { return n + p.split(/\s+/).filter(Boolean).length; }, 0);
           if (words >= 400) {
             src.innerHTML = "<strong>Source</strong>Reporting by Western World News, based on " +
               srcPhrase + '. Read the original report at ' + esc(a.source) +
@@ -3335,6 +3342,8 @@ def main():
     # Content store + front-end JS + admin JS
     content_js = CONTENT_JS.replace("__DEFAULT_JSON__", json.dumps(default_content(), ensure_ascii=False, indent=2))
     files.append(write("assets/js/content.js", content_js))
+    content_lite_js = CONTENT_JS.replace("__DEFAULT_JSON__", json.dumps(default_content(slim=True), ensure_ascii=False, indent=2))
+    files.append(write("assets/js/content-lite.js", content_lite_js))
     files.append(write("assets/js/main.js", MAIN_JS))
     files.append(write("assets/js/admin.js", ADMIN_JS))
 

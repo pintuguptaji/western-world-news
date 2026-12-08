@@ -44,7 +44,7 @@
     return map[slug] || slug;
   }
   function readTime(a) {
-    var words = (a.body || []).join(" ").split(/\s+/).filter(function (w) { return w; }).length;
+    var words = (typeof a.words === "number" && a.words) ? a.words : (a.body || []).join(" ").split(/\s+/).filter(function (w) { return w; }).length;
     return Math.max(1, Math.round(words / 200)) + " min read";
   }
   function sectionPage(slug) {
@@ -389,11 +389,11 @@
         var heroBox = $(".article-hero", art);
         if (heroBox) heroBox.innerHTML = tileFor(a, 1600);
         var bodyBox = $(".article-body", art);
-        if (bodyBox) bodyBox.innerHTML = dedupDekBody(a).map(renderBodyPara).join("");
+        if (bodyBox && (a.body || []).length) bodyBox.innerHTML = dedupDekBody(a).map(renderBodyPara).join("");
         var src = $(".source-box", art);
         if (src) {
           var srcPhrase = a.source.indexOf("The ") === 0 ? "a report by " + esc(a.source) : "a " + esc(a.source) + " report";
-          var words = (a.body || []).reduce(function (n, p) { return n + p.split(/\s+/).filter(Boolean).length; }, 0);
+          var words = (typeof a.words === "number" && a.words) ? a.words : (a.body || []).reduce(function (n, p) { return n + p.split(/\s+/).filter(Boolean).length; }, 0);
           if (words >= 400) {
             src.innerHTML = "<strong>Source</strong>Reporting by Western World News, based on " +
               srcPhrase + '. Read the original report at ' + esc(a.source) +

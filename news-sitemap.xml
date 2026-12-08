@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>US confirms friendly fire brought down F-16 near Strait of Hormuz</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html</loc>
     <news:news>
       <news:publication>

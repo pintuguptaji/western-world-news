@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20"
+    "heroSlug": "us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz"
   },
   "breaking": {
-    "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
-    "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
+    "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
+    "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
   },
   "articles": [
+    {
+      "slug": "us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz",
+      "sections": [
+        "war-conflict",
+        "us"
+      ],
+      "section": "war-conflict",
+      "headline": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
+      "dek": "US Central Command said the fighter jet went down on December 4 after being wrongly targeted by another American aircraft. The pilot was rescued unharmed, and the Pentagon says it will stop using the term 'friendly fire'.",
+      "date": "December 7, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/aerospace-defense/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-2026-12-06/",
+      "body": [
+        "The United States military has confirmed that an American F-16 fighter jet that crashed near the Strait of Hormuz last week was brought down by friendly fire, after another US aircraft wrongly targeted it. US Central Command said on Sunday that its preliminary assessment found the pilot was forced to eject on December 4 because of \"incorrect targeting by another US aircraft\", in the first public explanation of the loss. [[LINK: us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued | The jet went down on Friday]] as American forces in the Gulf were fending off Iranian drone and missile threats, and the pilot was rescued from the water unharmed.",
+        "CENTCOM said the incident \"occurred in a highly dynamic operating environment and followed multiple IRGC-initiated aerial drone and missile threats launched toward commercial shipping and American forces in and near the Strait of Hormuz\", referring to Iran's Islamic Revolutionary Guard Corps. A full investigation into the circumstances is still under way, the command said, and it has not disclosed the precise sequence of events or whether the jet was struck by a missile.",
+        "The pilot, who ejected over the strait, was picked up by an unmanned surface vessel after spending about an hour in the water, and was then recovered by a US Air Force combat search-and-rescue task force, according to CNN, citing a source familiar with the operation. The Wall Street Journal identified the rescue vessel as the Saronic Corsair, a 24-foot American drone boat. The pilot is in good condition, the military said on Friday, and President Donald Trump told reporters on Saturday that he was \"in great shape\".",
+        "[[IMAGE: https://images.pexels.com/photos/35173620/pexels-photo-35173620.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A large warship sailing on a calm ocean. Photo: Enzo Renz / Pexels]]",
+        "Iran gave conflicting accounts of the incident on Saturday, before the American statement. Its armed forces said the jet had been mistakenly shot down by another US F-16, while the semi-official Mehr news agency said it had been downed by the Iranian army's 15 Khordad air defense system. US intelligence officials had picked up no flashes on the ground that might have been linked to Iranian fire on the aircraft, CNN reported, and intercepted communications showed Iranian officials expressing surprise and asking each other who had brought the plane down. Iran publicly denied responsibility for the incident, and its Revolutionary Guards later disputed the American account, Gulf News reported.",
+        "The admission prompted an immediate change in Pentagon language. Chief Pentagon spokesman Sean Parnell said on Sunday that, in consultation with the president, the Department of War would retire the term \"friendly fire\". \"There is nothing 'friendly' about so-called friendly fire,\" Parnell wrote on X. \"The fog of conflict can be chaotic, so we owe our warfighters the most accurate terminology. Going forward, the Department will use 'Incorrect Targeting' to describe the engagement of US or allied forces by friendly units.\"",
+        "The danger of misidentification in the strait's crowded skies is well known to American commanders. \"Near fratricide incidents have been common in the Strait of Hormuz,\" a US official told CNN, explaining that the counter-drone and missile defense work American forces have been carrying out to escort ships and defend against Iranian attacks \"involves getting close to the drones/missiles in flight so it's hard to tell what's what.\"",
+        "The F-16 is not the first American aircraft lost in the war with Iran. In April, a US F-15E was shot down over Iran, and one of its crew was rescued within hours while US special forces recovered the other days later, Reuters reported. Weeks after the conflict began, three F-15s were mistakenly shot down by Kuwaiti air defenses, CNN reported. The Strait of Hormuz, the narrow channel between Iran and Oman through which a large share of the world's seaborne oil passes, has become the main theater of the war, with American forces enforcing a US blockade on Iranian ports.",
+        "The risks in the waterway were underlined again on Sunday, when CENTCOM said a US military aircraft had fired precision munitions to [[LINK: us-military-says-it-disabled-merchant-ship-trying-to-breach | disable a commercial tanker in the Gulf of Oman]] after its crew ignored warnings against breaking the blockade. The full investigation into the F-16's loss is continuing, and CENTCOM has given no date for its findings. Until then, the Pentagon's new wording is the clearest signal of how it wants the incident understood: not as an enemy success, and not as a mishap with a soft name, but as an American aircraft wrongly targeted by its own side.",
+        "Sources: Reuters, CNN, The Wall Street Journal, Al Jazeera and Gulf News."
+      ],
+      "related": [
+        "us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued",
+        "us-military-says-it-disabled-merchant-ship-trying-to-breach",
+        "iran-claims-it-struck-us-aircraft-carrier-as-hormuz-blockade-battle-escalates"
+      ],
+      "image": "https://images.pexels.com/photos/76971/fighter-jet-fighter-aircraft-f-16-falcon-aircraft-76971.jpeg?auto=compress&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A US Air Force F-16 fighter jet in flight. No photographs of the December 4 incident have been released. Photo: Pixabay / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20",
       "sections": [
@@ -6089,6 +6122,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 07, 16:47",
+      "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
+      "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
+    },
+    {
       "time": "Dec 07, 12:46",
       "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
       "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
@@ -6132,11 +6170,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 04, 16:50",
       "text": "Syria's navy commander killed in Houthi strike on Saudi naval base, officials say",
       "link": "articles/syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base.html"
-    },
-    {
-      "time": "Dec 04, 12:48",
-      "text": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
-      "link": "articles/five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center.html"
     }
   ],
   "liveUpdates": [
