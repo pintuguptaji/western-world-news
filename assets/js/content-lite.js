@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit"
+    "heroSlug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown"
   },
   "breaking": {
-    "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
-    "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
+    "text": "House votes Wednesday on funding bill to avert government shutdown",
+    "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
   },
   "articles": [
+    {
+      "slug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "House votes Wednesday on funding bill to avert government shutdown",
+      "dek": "Speaker Mike Johnson says the stopgap bill would fund most of the government through March 19, but the Senate is still haggling over a bigger package, and the money runs out at midnight on Friday.",
+      "date": "December 9, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/us-house-tees-up-wednesday-vote-extend-government-funding-avert-shutdown-2026-12-08/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/38466098/pexels-photo-38466098.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The dome of the US Capitol in Washington, D.C. The House votes Wednesday on a bill to keep the government funded. Photo: Ben Kelsey / Pexels",
+      "reviewed": true,
+      "words": 932
+    },
     {
       "slug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit",
       "sections": [
@@ -3885,6 +3903,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 08, 20:45",
+      "text": "House votes Wednesday on funding bill to avert government shutdown",
+      "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
+    },
+    {
       "time": "Dec 08, 08:44",
       "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
       "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
@@ -3928,11 +3951,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 05, 05:50",
       "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
       "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
-    },
-    {
-      "time": "Dec 04, 20:44",
-      "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
-      "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
     }
   ],
   "liveUpdates": [

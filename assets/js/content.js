@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit"
+    "heroSlug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown"
   },
   "breaking": {
-    "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
-    "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
+    "text": "House votes Wednesday on funding bill to avert government shutdown",
+    "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
   },
   "articles": [
+    {
+      "slug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "House votes Wednesday on funding bill to avert government shutdown",
+      "dek": "Speaker Mike Johnson says the stopgap bill would fund most of the government through March 19, but the Senate is still haggling over a bigger package, and the money runs out at midnight on Friday.",
+      "date": "December 9, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/us-house-tees-up-wednesday-vote-extend-government-funding-avert-shutdown-2026-12-08/",
+      "body": [
+        "The Republican-controlled House of Representatives will vote on Wednesday on legislation to extend government funding beyond a midnight Friday deadline, Speaker Mike Johnson said on Tuesday, in a last-minute attempt to keep the federal government open and avoid a shutdown days before Christmas.",
+        "The bill would keep most of the government funded through March 19, 2027, at roughly current spending levels, while funding military construction, veterans affairs and congressional operations for the full year through September 30, 2027. It also includes extra money for Navy shipbuilding and military cyber and artificial intelligence programmes, and extends expiring agriculture programmes through September 30.",
+        "Johnson described the three-month stopgap as a \"clean\" bill, free of unrelated provisions, and predicted it would win bipartisan support in the House. \"We think that's the simplest nonpartisan way to ensure that you take the bullet out of the gun, so to speak, that there's not a threat of a shutdown for the American people,\" he told reporters. He added that the government was scheduled to shut down at midnight on Friday if Congress did not act.",
+        "If Congress misses the deadline, a partial shutdown would begin on Saturday. Johnson warned that servicemembers, TSA workers and Border Patrol agents would have to work without pay, and many federal services would stop until lawmakers reach a deal.",
+        "[[IMAGE: https://images.pexels.com/photos/34051039/pexels-photo-34051039.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The dome of the US Capitol with the American flag flying. Congress must approve a spending bill by midnight on Friday to avert a government shutdown. Photo: Mark Stebnicki / Pexels]]",
+        "The bill has won backing from the top Democrat on the House Appropriations Committee, Representative Rosa DeLauro of Connecticut, who said it \"averts a government shutdown on December 11th\". Democrats also defeated a Republican effort to attach more than $235 billion in extra defense spending to the measure, DeLauro said. The bill does not delay planned cuts to SNAP food aid that lawmakers proposed in a newly released farm bill.",
+        "President Donald Trump has raised the stakes, threatening to halt aid to Ukraine and withdraw American troops from allied nations if Congress shuts the government down. [[LINK: trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit | Trump warned on Monday that a shutdown would leave no money for Ukraine, Japan or South Korea.]] Johnson described Trump's threat as an attempt \"to express the urgency of the White House ... to get the job done.\"",
+        "The House will act while the Senate tries to assemble a much larger package tying the stopgap to a farm bill, the annual defense authorisation bill and extra military funding. Those talks have hit a hurdle over Democratic demands for language limiting funding for the president's war with Iran. [[LINK: trump-says-us-no-longer-seeking-agreement-with-iran | Trump said last week that the United States was no longer seeking an agreement with Iran]], and [[LINK: us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz | an American F-16 was brought down by friendly fire near the Strait of Hormuz on Sunday]]. The Senate postponed its procedural vote on Monday, and no agreement on the larger package has been reached.",
+        "Senate Majority Leader John Thune said on Tuesday that the negotiations were moving slowly. \"It's slow as she goes, but something's going to have to happen here pretty quickly,\" Thune told reporters. \"The conversations continue. I talked to [[LINK: chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics | Senate Minority Leader Chuck Schumer]] last night. Spoken to the White House a good bit. So we'll see what, if anything, gels.\"",
+        "Both parties have reason to wait. Democrats take control of the House and Senate on January 3 [[LINK: democrats-win-largest-house-majority-since-1992-after | after winning their largest House majority since 1992 in last month's midterm elections]], and several Democrats say they will be in a stronger position to fight over funding for the Iran war and immigration enforcement then. DeLauro said Democrats would work to \"fully cut off funding for\" the Iran war \"when we take control of the Congress.\"",
+        "Representative Glenn Ivey of Maryland said the party should wait to press its case. \"I think we kicked the can down the road for a couple of months. Weeks from now, we're going to be the party in power in the House and Senate with really large majorities. Let's revisit it then,\" Ivey said. He said Democrats wanted to claw back extra funding for the Pentagon and immigration enforcement, but that gas and grocery prices mattered more to voters than a shutdown fight. Representative Lois Frankel of Florida agreed a shutdown was the wrong strategy, saying it \"puts all the pressure again on government employees and the people who are depending on services.\"",
+        "Not everyone is convinced the Senate's bigger package will come together. Senator John Kennedy of Louisiana said party leaders were being secretive about the negotiations, adding: \"I don't think anybody knows\" what will be in such a bill. He said he would not vote for a measure that, on balance, he did not think would benefit the American people. House conservatives have long rebelled against year-end spending packages that bundle unrelated issues together. Johnson said he would rather pass the House bill than wait: \"I'd like to trust the other chamber. I've learned that's not always the best operating procedure over here. I've got to do my job and lead at the House.\"",
+        "The House has not announced an exact time for Wednesday's vote. If the bill passes, it goes to the Senate, where it would need to clear before funding expires at midnight on Friday. Even if it becomes law, it only buys about three months, leaving Congress to return to the same fight in the new year, this time with Democrats in charge of both chambers.",
+        "Sources: Reuters, Associated Press."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/38466098/pexels-photo-38466098.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The dome of the US Capitol in Washington, D.C. The House votes Wednesday on a bill to keep the government funded. Photo: Ben Kelsey / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit",
       "sections": [
@@ -6156,6 +6189,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 08, 20:45",
+      "text": "House votes Wednesday on funding bill to avert government shutdown",
+      "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
+    },
+    {
       "time": "Dec 08, 08:44",
       "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
       "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
@@ -6199,11 +6237,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 05, 05:50",
       "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
       "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
-    },
-    {
-      "time": "Dec 04, 20:44",
-      "text": "Papua riots kill 64 in Indonesia and displace more than 11,000",
-      "link": "articles/papua-riots-kill-64-in-indonesia-displace-more-than-11000.html"
     }
   ],
   "liveUpdates": [
