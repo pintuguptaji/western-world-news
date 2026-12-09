@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire"
+    "heroSlug": "afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates"
   },
   "breaking": {
-    "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
-    "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
+    "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
+    "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
   },
   "articles": [
+    {
+      "slug": "afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates",
+      "sections": [
+        "war-conflict",
+        "world"
+      ],
+      "section": "war-conflict",
+      "headline": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
+      "dek": "Kabul says its forces struck a facility linked to Pakistan's intelligence service in Balochistan late on Tuesday, killing or wounding 24 Pakistani personnel, after Pakistani jets bombed Afghan territory following the deadly attack on the Reko Diq copper mine.",
+      "date": "December 9, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.straitstimes.com/asia/south-asia/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes",
+      "body": [
+        "Afghanistan said on Wednesday it had carried out retaliatory airstrikes against Pakistan, saying its forces hit a facility linked to Pakistan's intelligence service and military installations in Balochistan province late on Tuesday, in the latest escalation of a cross-border conflict that has killed hundreds of people this year.",
+        "The Afghan defense ministry said the strikes were carried out at about 10:30 p.m. on Tuesday and targeted a facility linked to the Inter-Services Intelligence agency, Pakistan's main military intelligence service, in the Nushki area of Balochistan, along with nearby military installations. \"According to preliminary information, 24 Pakistani intelligence officers and military personnel were reported killed or wounded in the operation,\" the ministry said, adding that Pakistani military facilities were significantly damaged. Kabul did not say what weapons were used in the strikes.",
+        "The ministry warned that if Pakistani forces \"once again attempt to violate Afghanistan's sovereignty, they will face an even stronger response\".",
+        "Pakistani officials rejected Kabul's account of the strikes. The district administration in Balochistan dismissed the casualty claim as \"baseless and unsubstantiated\" and said a drone had been \"successfully neutralised\" through electronic countermeasures before crashing in a residential compound, causing no deaths, injuries or property damage. Pakistan's military did not immediately respond to a request for comment. Reuters said it could not independently confirm the details of the strikes, and the conflicting accounts of what happened could not be independently verified.",
+        "The strikes followed Pakistani airstrikes on Afghanistan on the night of December 7. Islamabad said those strikes killed more than three dozen militants at a compound in the southwestern province of Nimroz, which it linked to the deadly attack on the Reko Diq copper and gold mine in Balochistan on December 5. Eight people were killed in that attack, five Pakistanis, two South Africans and an Australian, at the mine project operated by Canada's Barrick Mining. [[LINK: separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five | The separatist Baloch Liberation Front claimed responsibility for the attack on the Reko Diq mine, one of the world's largest undeveloped copper and gold deposits.]]",
+        "Pakistani Information Minister Attaullah Tarar said those killed in the December 7 strikes included Sudais Baloch, whom he accused of acting as a liaison between India's external intelligence agency and Afghanistan's Taliban rulers. India denied the allegations and condemned the Pakistani airstrikes. An Afghan police official gave a different account of the December 7 strikes, saying they had hit a security post, killing three officers and wounding four others.",
+        "[[IMAGE: https://images.pexels.com/photos/37149267/pexels-photo-37149267/free-photo-of-aerial-view-of-kabul-mountain-range.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The rugged mountain ranges of Afghanistan. The fighting has centred on the long, mountainous border between Afghanistan and Pakistan. Photo: Nadir Yosufi / Pexels]]",
+        "The two countries have traded blame and fire across their shared border for more than a year. Pakistan accuses Kabul of giving safe haven to militants who carry out attacks inside Pakistan, including the Pakistani Taliban, known as Tehrik-e-Taliban Pakistan, and Baloch separatist groups. Afghanistan denies the claims and accuses Pakistan of sheltering Islamic State militants, a charge Islamabad rejects.",
+        "Both countries are nuclear-armed, and their rivalry has deep roots. Pakistan helped establish the Afghan Taliban in the early 1990s and initially welcomed its return to power in 2021, but relations have deteriorated sharply as the accusations over militant sanctuaries have mounted. The neighbours have engaged in repeated cross-border clashes since October 2025, with fighting escalating earlier this year and killing hundreds of people. A ceasefire brokered through Chinese mediation in March reduced the fighting but failed to resolve the underlying disputes. [[LINK: thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire | Another ceasefire collapsed this week, when Thailand launched airstrikes on Cambodia days after a Trump-brokered truce.]]",
+        "The human cost of the border fighting has been heavy. In September, the United Nations Assistance Mission in Afghanistan said it had documented more than 1,100 civilian deaths and injuries in Afghanistan from cross-border violence this year.",
+        "Neither side has signalled a willingness to step back. Kabul's warning of a stronger response, and Pakistan's dismissal of the casualty claims, leave the two countries one miscalculation away from a wider conflict, with a ceasefire that has already failed once and no mediator yet in sight. With both governments trading blame in public and neither accepting the other's account of the strikes, the risk is that the next round comes faster than the last.",
+        "Sources: Reuters, Associated Press."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/12584013/pexels-photo-12584013.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A military fighter jet in flight. Afghanistan said its forces carried out airstrikes in Pakistan's Balochistan province late on Tuesday. Photo: Cuma Ersöz / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire",
       "sections": [
@@ -6223,6 +6254,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 09, 16:46",
+      "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
+      "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
+    },
+    {
       "time": "Dec 09, 12:45",
       "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
       "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
@@ -6266,11 +6302,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 05, 12:49",
       "text": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
       "link": "articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html"
-    },
-    {
-      "time": "Dec 05, 08:44",
-      "text": "John Bolton sentenced to six months in prison in classified documents case",
-      "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
     }
   ],
   "liveUpdates": [

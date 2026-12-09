@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire"
+    "heroSlug": "afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates"
   },
   "breaking": {
-    "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
-    "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
+    "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
+    "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
   },
   "articles": [
+    {
+      "slug": "afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates",
+      "sections": [
+        "war-conflict",
+        "world"
+      ],
+      "section": "war-conflict",
+      "headline": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
+      "dek": "Kabul says its forces struck a facility linked to Pakistan's intelligence service in Balochistan late on Tuesday, killing or wounding 24 Pakistani personnel, after Pakistani jets bombed Afghan territory following the deadly attack on the Reko Diq copper mine.",
+      "date": "December 9, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.straitstimes.com/asia/south-asia/afghanistan-says-it-struck-targets-in-pakistans-balochistan-in-retaliation-for-airstrikes",
+      "related": [],
+      "image": "https://images.pexels.com/photos/12584013/pexels-photo-12584013.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A military fighter jet in flight. Afghanistan said its forces carried out airstrikes in Pakistan's Balochistan province late on Tuesday. Photo: Cuma Ersöz / Pexels",
+      "reviewed": true,
+      "words": 711
+    },
     {
       "slug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire",
       "sections": [
@@ -3921,6 +3939,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 09, 16:46",
+      "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
+      "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
+    },
+    {
       "time": "Dec 09, 12:45",
       "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
       "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
@@ -3964,11 +3987,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 05, 12:49",
       "text": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
       "link": "articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html"
-    },
-    {
-      "time": "Dec 05, 08:44",
-      "text": "John Bolton sentenced to six months in prison in classified documents case",
-      "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
     }
   ],
   "liveUpdates": [
