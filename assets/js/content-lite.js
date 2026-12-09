@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown"
+    "heroSlug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire"
   },
   "breaking": {
-    "text": "House votes Wednesday on funding bill to avert government shutdown",
-    "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
+    "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
+    "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
   },
   "articles": [
+    {
+      "slug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire",
+      "sections": [
+        "war-conflict",
+        "world"
+      ],
+      "section": "war-conflict",
+      "headline": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
+      "dek": "F-16 jets struck Cambodian military targets after a Thai soldier was killed in renewed border clashes, and the fighting stretched into a third day on Wednesday as tens of thousands of civilians fled their homes.",
+      "date": "December 9, 2026",
+      "source": "Reuters",
+      "source_url": "https://gulfnews.com/world/asia/thai-soldier-killed-several-wounded-in-cambodia-border-clashes-army-1.500372294",
+      "related": [],
+      "image": "https://images.pexels.com/photos/19822632/pexels-photo-19822632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An F-16 fighter jet in flight. Thailand sent F-16 jets to strike Cambodian military targets after renewed fighting on the border. Photo: aziz 3z / Pexels",
+      "reviewed": true,
+      "words": 941
+    },
     {
       "slug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown",
       "sections": [
@@ -3903,6 +3921,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 09, 12:45",
+      "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
+      "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
+    },
+    {
       "time": "Dec 08, 20:45",
       "text": "House votes Wednesday on funding bill to avert government shutdown",
       "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
@@ -3946,11 +3969,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 05, 08:44",
       "text": "John Bolton sentenced to six months in prison in classified documents case",
       "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
-    },
-    {
-      "time": "Dec 05, 05:50",
-      "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
-      "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
     }
   ],
   "liveUpdates": [

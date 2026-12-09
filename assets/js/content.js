@@ -9,13 +9,47 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown"
+    "heroSlug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire"
   },
   "breaking": {
-    "text": "House votes Wednesday on funding bill to avert government shutdown",
-    "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
+    "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
+    "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
   },
   "articles": [
+    {
+      "slug": "thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire",
+      "sections": [
+        "war-conflict",
+        "world"
+      ],
+      "section": "war-conflict",
+      "headline": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
+      "dek": "F-16 jets struck Cambodian military targets after a Thai soldier was killed in renewed border clashes, and the fighting stretched into a third day on Wednesday as tens of thousands of civilians fled their homes.",
+      "date": "December 9, 2026",
+      "source": "Reuters",
+      "source_url": "https://gulfnews.com/world/asia/thai-soldier-killed-several-wounded-in-cambodia-border-clashes-army-1.500372294",
+      "body": [
+        "Thailand has launched airstrikes against Cambodia after a Thai soldier was killed in renewed fighting along their disputed border, shattering a ceasefire brokered by US President Donald Trump only weeks ago. The fighting, which began on December 7, stretched into a third day on Wednesday, with artillery fire, air raids and retaliatory strikes reported along several stretches of the 817-kilometre frontier.",
+        "The Thai military said it scrambled F-16 fighter jets on December 8 after Cambodian forces opened fire on Thai positions in the eastern province of Ubon Ratchathani, killing one soldier and wounding several others. The army said four soldiers were wounded, although later reports put the number at eight. The jets dropped at least eight bombs on Cambodian positions, including a border casino the Thai army said was being used as a military outpost and targets near the Preah Vihear temple. [[LINK: us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz | The F-16 is the same type of jet the US military confirmed this week was brought down by friendly fire near the Strait of Hormuz.]]",
+        "[[IMAGE: https://images.pexels.com/photos/16631748/pexels-photo-16631748.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: F-16 fighter jets in flight. Photo: BERKE BAYAR / Pexels]]",
+        "Cambodia's defense ministry said Thai forces launched dawn attacks on its troops in Preah Vihear and Oddar Meanchey provinces, and said its troops had not fired back. Cambodia's information minister said the Thai attacks killed at least four Cambodian civilians and injured nine more. Phnom Penh accused Bangkok of firing first, with tanks and small arms, and denied that its forces had broken the ceasefire.",
+        "The two sides gave sharply different accounts of how the fighting began. Thailand said Cambodian troops fired first on Thai positions in Si Sa Ket province on December 7, wounding two soldiers. Cambodia said Thai troops opened fire first that afternoon in Prolean Thmar village in Choam Ksan district, and that its forces held their fire for more than a day afterwards in an effort to keep the ceasefire alive.",
+        "The fighting did not stop overnight. Cambodia's defense ministry said Thai forces shelled villages in the 5th Military Region between the evening of December 8 and the morning of December 9, and carried out coordinated attacks around the Phnom Khmoch area in the early hours, hitting sites near the Ta Thav, Ta Moan, Ta Krabei and Preah Vihear temples. The ministry also alleged that Thai forces used toxic gas and smoke in the attacks, a claim that could not be independently verified.",
+        "By Wednesday morning, Cambodia's Senate President Hun Sen confirmed that Cambodian forces had begun to hit back, saying they had shown restraint for more than 24 hours to honour the ceasefire and give civilians time to leave. Thai jets struck again at 10:30 a.m. in Samrong City in Oddar Meanchey province, damaging buildings and infrastructure, according to Cambodia's defense ministry.",
+        "Tens of thousands of people have fled the border area. Cambodia's defense ministry said 71,397 people had fled their homes to displacement camps by Wednesday afternoon, and the education ministry said 129,106 students and 4,650 teachers across five provinces had been displaced. Reuters reported that more than 350,000 people had been evacuated from Thai border districts. Families are sheltering in sports halls, schools and temporary camps on both sides of the frontier, with no clear idea of when they will be able to go home.",
+        "The ceasefire that has collapsed was signed in Kuala Lumpur on October 26, in a ceremony presided over by Mr Trump and hosted by Malaysian Prime Minister Anwar Ibrahim. It ended a five-day border war in July that killed at least 48 people and displaced more than 300,000, and Mr Trump presented it as a personal diplomatic success. [[LINK: trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit | The president has also faced criticism this week for leaving Ukraine's Volodymyr Zelenskyy off the guest list for next year's G20 summit.]]",
+        "The October deal was already fraying before this week's fighting. Thailand suspended its implementation on November 11 after a landmine blast maimed a Thai soldier, accusing Cambodia of laying fresh mines along the border. Cambodia denied the charge. The two sides have traded accusations ever since, and each now blames the other for starting the latest round.",
+        "The dispute itself is decades old. Thailand and Cambodia contest stretches of their 817-kilometre border, including the land around the ancient Preah Vihear temple, a Khmer Hindu temple perched on a cliff on the frontier. The International Court of Justice awarded the temple itself to Cambodia in 1962 but left the surrounding land in dispute, and the site has triggered fighting ever since, most recently in July.",
+        "[[IMAGE: https://images.pexels.com/photos/15890594/pexels-photo-15890594.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The Angkor Wat temple complex in Siem Reap, Cambodia. Ancient Khmer temples along the Thai-Cambodian border, including Preah Vihear, sit at the center of the territorial dispute. Photo: Serg Alesenko / Pexels]]",
+        "Thailand's prime minister, Anutin Charnvirakul, has ruled out immediate negotiations, saying Cambodia would have to meet Bangkok's demands before the fighting stops. Mr Anwar, who helped broker the October deal, urged both sides to exercise maximum restraint and keep talking. An ASEAN observer team visited displaced communities in Cambodia's Banteay Meanchey province on Wednesday to assess whether the ceasefire was being honoured.",
+        "With neither side backing down and no talks on the horizon, the risk is that a border clash both governments say they did not want becomes a longer war. The July fighting lasted five days and killed dozens; this round has already driven hundreds of thousands of people from their homes in its first three days. For the families now sheltering in school halls and camps on both sides of the border, the ceasefire that was supposed to let them go home is already gone.",
+        "Sources: Reuters, Cambodianess."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/19822632/pexels-photo-19822632.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An F-16 fighter jet in flight. Thailand sent F-16 jets to strike Cambodian military targets after renewed fighting on the border. Photo: aziz 3z / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "house-votes-wednesday-on-funding-bill-to-avert-government-shutdown",
       "sections": [
@@ -6189,6 +6223,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 09, 12:45",
+      "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
+      "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
+    },
+    {
       "time": "Dec 08, 20:45",
       "text": "House votes Wednesday on funding bill to avert government shutdown",
       "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
@@ -6232,11 +6271,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 05, 08:44",
       "text": "John Bolton sentenced to six months in prison in classified documents case",
       "link": "articles/john-bolton-sentenced-to-six-months-in-prison-classified-documents-case.html"
-    },
-    {
-      "time": "Dec 05, 05:50",
-      "text": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
-      "link": "articles/us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued.html"
     }
   ],
   "liveUpdates": [
