@@ -9,13 +9,41 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices"
+    "heroSlug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot"
   },
   "breaking": {
-    "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
-    "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
+    "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
+    "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
   },
   "articles": [
+    {
+      "slug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot",
+      "sections": [
+        "business-finance"
+      ],
+      "section": "business-finance",
+      "headline": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
+      "dek": "Prices fell 0.1% in November as gasoline dropped 8.6%, but core inflation rose to 2.9%, its highest since May, and pay is still losing ground to prices.",
+      "date": "December 10, 2026",
+      "source": "Wall Street Journal",
+      "source_url": "https://www.wsj.com/economy/cpi-inflation-report-november-2026-6e5b4cf9",
+      "body": [
+        "American consumers finally got some relief in November, and it came at the gas pump. Consumer prices fell 0.1% from October, the first monthly decline since June, as gasoline prices dropped 8.6%, the Labor Department said on Thursday. Over the past 12 months, prices were up 3.7%, in line with what economists had expected.",
+        "Gasoline did most of the work. The energy index fell 4.6% for the month, and the Labor Department said the drop in gasoline was the largest contributor to the overall decline, more than offsetting increases in other major categories. A gallon of regular gasoline averaged $3.83 in November, down from $4.32 in October and the first monthly average below $4 since July. Fuel oil fell 12%, while electricity rose 0.7%. But the relief is only partial: gasoline still costs about 22% more than it did a year ago.",
+        "Strip out food and energy, and the picture looks less encouraging. Core prices, which the Federal Reserve watches most closely, rose 0.2% in November and 2.9% over the past 12 months, the highest annual core reading since May. Before rounding, core inflation rose 0.24%, a pace economists said is still too high for inflation to return to the Fed's 2% target any time soon. The monthly increase was the smallest since July, after three straight months at 0.3%, but it was not enough to change the underlying story. Used cars and trucks fell 1.6%, which helped hold core prices down.",
+        "Housing kept pushing prices up. Shelter costs rose 0.4% in November and 3.7% over the past year, lifted by a sharp jump in hotel room prices, which rose about 5%. Owners' equivalent rent, the Labor Department's estimate of what homeowners would pay to rent their own homes, rose 0.3%, and rent for a primary residence rose 0.2%. Food prices rose 0.5% for a second straight month, and grocery prices climbed 0.6%, the most since April. Motor vehicle insurance rose 0.8% and household furnishings 0.7%.",
+        "[[IMAGE: https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A shopping cart in a supermarket. Grocery prices rose 0.6% in November, the most since April. Photo: Christian Naccarato / Pexels]]",
+        "For workers, the numbers still do not add up. Most private workers' average pay rose 3% over the past year, the Labor Department said, while prices rose 3.7%, so pay lost ground. After adjusting for inflation, average hourly earnings fell 0.7% from November 2025 to November 2026. In other words, even in a month when overall prices dipped, the typical paycheck bought less than it did a year ago.",
+        "The report landed a day after [[LINK: federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts | the Federal Reserve raised interest rates]] in its battle to push inflation down, and it showed why the central bank is not finished. Traders still expect further increases early next year, and the Fed's next decision in January is a close call, according to James Bullard, the former president of the St. Louis Fed. The December inflation report is due on January 13, two weeks before that meeting.",
+        "[[LINK: us-stocks-fall-further-as-fears-over-ai-intensify | US stocks fell]] on Thursday after the report, as investors weighed stubborn core inflation against the Federal Reserve's hawkish stance. The market's worry is that rates will stay higher for longer. For households, the squeeze goes beyond the price index: higher costs from President Trump's [[LINK: india-us-trade-talks-begin-in-delhi-as-trump-threatens-25-percent-tariff | tariffs]] and the AI build-out are also weighing on wallets.",
+        "What happens next depends on whether core inflation finally starts to cool. The December report, due January 13, will be the last inflation reading before the Fed's January meeting, and it will shape whether the central bank raises rates again. For now, the November numbers tell a two-part story: cheaper gasoline is giving Americans a break, but the prices that define the cost of living, rent, groceries and services, are still rising faster than pay.",
+        "Sources: US Bureau of Labor Statistics; Wall Street Journal; Investopedia; USA Today; CNN; Reuters."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/9715228/pexels-photo-9715228.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A gas station sign displays fuel prices. Gasoline prices fell 8.6% in November, pulling overall prices down. Photo: Erik Mclean / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices",
       "sections": [
@@ -6379,6 +6407,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 17:06",
+      "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
+      "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
+    },
+    {
       "time": "Dec 10, 16:45",
       "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
       "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
@@ -6422,11 +6455,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 16:47",
       "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
       "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
-    },
-    {
-      "time": "Dec 07, 12:46",
-      "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
-      "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
     }
   ],
   "liveUpdates": [

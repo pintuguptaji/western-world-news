@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices"
+    "heroSlug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot"
   },
   "breaking": {
-    "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
-    "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
+    "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
+    "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
   },
   "articles": [
+    {
+      "slug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot",
+      "sections": [
+        "business-finance"
+      ],
+      "section": "business-finance",
+      "headline": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
+      "dek": "Prices fell 0.1% in November as gasoline dropped 8.6%, but core inflation rose to 2.9%, its highest since May, and pay is still losing ground to prices.",
+      "date": "December 10, 2026",
+      "source": "Wall Street Journal",
+      "source_url": "https://www.wsj.com/economy/cpi-inflation-report-november-2026-6e5b4cf9",
+      "related": [],
+      "image": "https://images.pexels.com/photos/9715228/pexels-photo-9715228.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A gas station sign displays fuel prices. Gasoline prices fell 8.6% in November, pulling overall prices down. Photo: Erik Mclean / Pexels",
+      "reviewed": true,
+      "words": 648
+    },
     {
       "slug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices",
       "sections": [
@@ -4011,6 +4028,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 17:06",
+      "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
+      "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
+    },
+    {
       "time": "Dec 10, 16:45",
       "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
       "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
@@ -4054,11 +4076,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 16:47",
       "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
       "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
-    },
-    {
-      "time": "Dec 07, 12:46",
-      "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
-      "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
     }
   ],
   "liveUpdates": [
