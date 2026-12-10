@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates"
+    "heroSlug": "federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts"
   },
   "breaking": {
-    "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
-    "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
+    "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
+    "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
   },
   "articles": [
+    {
+      "slug": "federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts",
+      "sections": [
+        "business-finance",
+        "us"
+      ],
+      "section": "business-finance",
+      "headline": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
+      "dek": "The central bank lifted its benchmark rate to 4% to 4.25% in a unanimous vote on Wednesday and signalled at least two more increases next year, brushing aside the president's direct plea for lower rates.",
+      "date": "December 9, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/view-fed-unanimously-raises-rates-by-quarter-point-2026-12-09/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/6534073/pexels-photo-6534073.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The Federal Reserve building in Washington, D.C. The central bank raised its benchmark interest rate on Wednesday. Photo: K / Pexels",
+      "reviewed": true,
+      "words": 913
+    },
     {
       "slug": "afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates",
       "sections": [
@@ -3939,6 +3957,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 09, 20:47",
+      "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
+      "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
+    },
+    {
       "time": "Dec 09, 16:46",
       "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
       "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
@@ -3982,11 +4005,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 05, 16:47",
       "text": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
       "link": "articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html"
-    },
-    {
-      "time": "Dec 05, 12:49",
-      "text": "Grenade attack wounds soldiers as Hezbollah protests escalate in Beirut",
-      "link": "articles/grenade-attack-wounds-soldiers-as-hezbollah-protests-escalate-in-beirut.html"
     }
   ],
   "liveUpdates": [
