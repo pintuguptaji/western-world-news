@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts"
+    "heroSlug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era"
   },
   "breaking": {
-    "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
-    "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
+    "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
+    "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
   },
   "articles": [
+    {
+      "slug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era",
+      "sections": [
+        "world",
+        "politics"
+      ],
+      "section": "world",
+      "headline": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
+      "dek": "Gadi Eisenkot's minority government faces a confidence vote in parliament on Thursday, with the outcome expected to come down to a handful of lawmakers and Benjamin Netanyahu's long tenure as prime minister hanging in the balance.",
+      "date": "December 10, 2026",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics",
+      "related": [],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg/1280px-Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg",
+      "imageCaption": "The Knesset building in Jerusalem. Photo: Yahya / Wikimedia Commons (CC0)",
+      "reviewed": true,
+      "words": 925
+    },
     {
       "slug": "federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts",
       "sections": [
@@ -3957,6 +3975,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 08:50",
+      "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
+      "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
+    },
+    {
       "time": "Dec 09, 20:47",
       "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
       "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
@@ -4000,11 +4023,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 06:30",
       "text": "Chuck Schumer to retire in 2028, ending nearly 50 years in politics",
       "link": "articles/chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics.html"
-    },
-    {
-      "time": "Dec 05, 16:47",
-      "text": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
-      "link": "articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html"
     }
   ],
   "liveUpdates": [

@@ -9,13 +9,45 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts"
+    "heroSlug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era"
   },
   "breaking": {
-    "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
-    "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
+    "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
+    "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
   },
   "articles": [
+    {
+      "slug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era",
+      "sections": [
+        "world",
+        "politics"
+      ],
+      "section": "world",
+      "headline": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
+      "dek": "Gadi Eisenkot's minority government faces a confidence vote in parliament on Thursday, with the outcome expected to come down to a handful of lawmakers and Benjamin Netanyahu's long tenure as prime minister hanging in the balance.",
+      "date": "December 10, 2026",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/knesset-to-vote-on-eisenkots-coalition-today-paving-way-for-new-era-of-israeli-politics",
+      "body": [
+        "Israel's parliament votes on Thursday on a new government led by former military chief Gadi Eisenkot, in a confidence vote that could end Benjamin Netanyahu's long tenure as prime minister. The Knesset session begins at 5:30 p.m. local time (15:30 GMT), when Eisenkot will present his government's policy guidelines and cabinet line-up before lawmakers debate and vote. If the government wins, it will be sworn in immediately afterwards.",
+        "Eisenkot, the leader of the Yashar party, would become Israel's 15th prime minister and lead the country's 38th government. His cabinet would have 25 ministers, 10 of them women, a record. Liran Avisar Ben Horin is set to become Israel's first female finance minister.",
+        "The line-up Eisenkot has assembled brings together former rivals from across the political spectrum. Avigdor Lieberman, the right-wing leader of Yisrael Beiteinu, would return as defense minister. Yair Lapid, the leader of Yesh Atid, would serve as foreign minister. Yair Golan, the leader of the left-wing Democrats, would take charge of internal security.",
+        "The arithmetic facing Eisenkot is tight. His Change bloc holds only 47 of the Knesset's 120 seats, against 46 commanded by Netanyahu, and a simple majority is all that is needed to win the confidence vote. The Times of Israel put his expected support at at least 58 lawmakers against 49 or 50 opponents, while Al Jazeera reported he could count on as many as 54 seats, more than Netanyahu's bloc and enough to form a minority government. The Arab-led parties seeking Netanyahu's removal are also expected to help, with Ra'am backing the government and the Joint List abstaining.",
+        "Eisenkot's prospects were considerably strengthened on Wednesday, when he secured a coalition deal with the ultra-Orthodox United Torah Judaism (UTJ) party, breaking its longtime partnership with Netanyahu. At least five of UTJ's seven lawmakers are expected to vote for the government. Eliakim Stark is expected to vote against it on the instruction of the rabbinic leader of the Belz Hasidic sect, and Meir Porush has not confirmed how he will vote. Under the deal, Goldknopf would serve as housing minister and Porush as minister for Jerusalem, the Negev, the Galilee and Jewish tradition.",
+        "The UTJ deal came at a price that has unsettled some of Eisenkot's own supporters. As a former military chief, Eisenkot had pledged to end the near-total exemption from military service enjoyed by ultra-Orthodox men, fewer than 10 percent of whom enlist. The agreement instead pledges to enshrine in law the principle of service for all while also formalising the status of Torah students. Yashar lawmaker Elyasaf Peretz has threatened to vote against the government over the concessions on enlistment and its reliance on outside support from Arab-led parties, and Yisrael Beiteinu lawmaker Sharon Sharabi is expected to abstain.",
+        "The tensions have already claimed one casualty: Yashar lawmaker Hili Tropper resigned from the Knesset on Tuesday, saying there was a gap between his commitment to Eisenkot and the commitments he had made to the public. His resignation takes effect at 1:17 p.m. on Thursday, when his seat passes to Colonel (res.) Nir Hagbi, who is expected to support the coalition. The vote of B'Yachad chairman Naftali Bennett is also uncertain, after he ruled out backing a government reliant on either the Joint List or the ultra-Orthodox parties, prompting his faction's six lawmakers to break away and join Yashar.",
+        "Netanyahu, the caretaker prime minister since the inconclusive October 27 election, has been fighting to stop Eisenkot taking office. He has called the incoming administration a government of destruction and urged his supporters to protest, although he backed out of attending the protests himself on Wednesday, citing security reasons. His ally, Defense Minister Israel Katz, accused Eisenkot of rushing to form a government to prevent another round of US-Israeli attacks on Iran, a charge Eisenkot's camp denied. [[LINK: netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail | Netanyahu offered Eisenkot the first turn as prime minister in unity talks that collapsed]], and Eisenkot has accused him of prolonging the negotiations to force another election and stay on as caretaker.",
+        "[[IMAGE: https://images.pexels.com/photos/6851494/pexels-photo-6851494.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: The Dome of the Rock in Jerusalem's Old City. Photo: Leon Natan / Pexels]]",
+        "The policy guidelines, released on Wednesday, promise a state commission of inquiry into the Hamas-led October 7, 2023 attack, a step Netanyahu has resisted. They also commit the government to carrying out US President Donald Trump's 20-point plan for Gaza, cracking down on settler violence in the occupied West Bank and preventing a nuclear-armed Iran. Eisenkot's party has also said he is open to a new Israeli-American attack on Iran.",
+        "According to Channel 12, both President Trump and the Democratic Party, which will control both chambers of Congress from January, are satisfied with the emerging government. A senior White House source told the network that if Eisenkot swears in a government, Trump will call to congratulate him and invite him for a visit as soon as possible.",
+        "The vote comes four days before Eisenkot's Monday deadline to form a government, after he announced on Sunday that he had managed to put a minority coalition together. [[LINK: eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu | Eisenkot signed coalition deals with Bennett and Lapid to complete his agreements with every party in the anti-Netanyahu bloc]]. Eisenkot will lay out the government's basic policy, Netanyahu will speak for 20 minutes as head of the largest opposing faction, and each party will then address the chamber before the vote. The result will be known by late on Thursday evening, and with it whether Israel's longest-serving leader is finally leaving office.",
+        "Sources: The Times of Israel; Al Jazeera; Geo News."
+      ],
+      "related": [],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg/1280px-Knesset_Israeli_Parliament_Building_%2841404889170%29.jpg",
+      "imageCaption": "The Knesset building in Jerusalem. Photo: Yahya / Wikimedia Commons (CC0)",
+      "reviewed": true
+    },
     {
       "slug": "federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts",
       "sections": [
@@ -6287,6 +6319,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 08:50",
+      "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
+      "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
+    },
+    {
       "time": "Dec 09, 20:47",
       "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
       "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
@@ -6330,11 +6367,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 06:30",
       "text": "Chuck Schumer to retire in 2028, ending nearly 50 years in politics",
       "link": "articles/chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics.html"
-    },
-    {
-      "time": "Dec 05, 16:47",
-      "text": "Separatist militants seize 30 hostages at Pakistan's Reko Diq copper mine, killing nine",
-      "link": "articles/separatist-militants-seize-30-hostages-reko-diq-mine-pakistan-killing-five.html"
     }
   ],
   "liveUpdates": [
