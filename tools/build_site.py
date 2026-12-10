@@ -3531,6 +3531,33 @@ def main():
         '        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
         + news_entries + "</urlset>\n"))
 
+    # rss.xml: RSS 2.0 feed for aggregators (e.g. Flipboard), latest 50 articles.
+    def _rss_pubdate(date_str):
+        d = _parse_date(date_str)
+        if not d:
+            d = datetime.date.today()
+        dt = datetime.datetime(d.year, d.month, d.day, 12, 0, 0)
+        return dt.strftime("%a, %d %b %Y %H:%M:%S GMT")
+
+    rss_items = "".join(
+        "  <item>\n"
+        f"    <title>{hescape(s['headline'])}</title>\n"
+        f"    <link>{BASE}/articles/{s['slug']}.html</link>\n"
+        f"    <description>{hescape(s.get('dek') or s['headline'])}</description>\n"
+        f"    <pubDate>{_rss_pubdate(s['date'])}</pubDate>\n"
+        f"    <guid>{BASE}/articles/{s['slug']}.html</guid>\n"
+        "  </item>\n" for s in STORIES[:50]
+    )
+    files.append(write("rss.xml",
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0">\n'
+        "  <channel>\n"
+        "    <title>Western World News</title>\n"
+        f"    <link>{BASE}/</link>\n"
+        "    <description>Independent news from the West and the world: politics, war and conflict, business and finance, and breaking news.</description>\n"
+        "    <language>en</language>\n"
+        + rss_items + "  </channel>\n</rss>\n"))
+
     files.append(write("README.md", README_MD))
 
     # Keep the generator in the repo so the site can be rebuilt anywhere.
