@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era"
+    "heroSlug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill"
   },
   "breaking": {
-    "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
-    "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
+    "text": "Government shutdown looms as Senate fails to advance funding bill",
+    "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
   },
   "articles": [
+    {
+      "slug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Government shutdown looms as Senate fails to advance funding bill",
+      "dek": "The Senate rejected Majority Leader John Thune's year-end funding package in a 45-50 vote, leaving Congress two days to agree on a plan before federal money runs out at midnight on Friday.",
+      "date": "December 10, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/39524523/pexels-photo-39524523/free-photo-of-us-capitol-building-under-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The US Capitol in Washington, DC, where Congress has until midnight on Friday to agree on government funding. Photo: Atilla Akdeniz / Pexels",
+      "reviewed": true,
+      "words": 874
+    },
     {
       "slug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era",
       "sections": [
@@ -3975,6 +3993,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 12:46",
+      "text": "Government shutdown looms as Senate fails to advance funding bill",
+      "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
+    },
+    {
       "time": "Dec 10, 08:50",
       "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
       "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
@@ -4018,11 +4041,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 08:46",
       "text": "Nidal Hasan executed by firing squad at Fort Hood in first US military execution since 1961",
       "link": "articles/nidal-hasan-executed-by-firing-squad-at-fort-hood.html"
-    },
-    {
-      "time": "Dec 07, 06:30",
-      "text": "Chuck Schumer to retire in 2028, ending nearly 50 years in politics",
-      "link": "articles/chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics.html"
     }
   ],
   "liveUpdates": [

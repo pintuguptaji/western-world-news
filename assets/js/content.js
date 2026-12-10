@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era"
+    "heroSlug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill"
   },
   "breaking": {
-    "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
-    "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
+    "text": "Government shutdown looms as Senate fails to advance funding bill",
+    "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
   },
   "articles": [
+    {
+      "slug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Government shutdown looms as Senate fails to advance funding bill",
+      "dek": "The Senate rejected Majority Leader John Thune's year-end funding package in a 45-50 vote, leaving Congress two days to agree on a plan before federal money runs out at midnight on Friday.",
+      "date": "December 10, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/us/us-senate-fails-advance-its-own-government-funding-bill-avert-shutdown-2026-12-10/",
+      "body": [
+        "The United States moved closer to a government shutdown on Wednesday after the Senate failed to advance its own year-end funding package, leaving Congress with two days to find another way to keep federal agencies open. The procedural vote failed 45 to 50, well short of the 60 votes needed to begin debate, and it came hours after the House passed a narrower stopgap bill by a wide bipartisan margin.",
+        "The Senate package, assembled by Majority Leader John Thune, would have funded most federal agencies through March 19 and carried a long list of year-end priorities: the annual defense policy bill, a five-year farm bill, emergency money for the Pentagon, and $12.5 billion to upgrade air traffic control systems after a nationwide ground stop last month. Some Democrats said they would not support it until the full text was released, while others said they would rather simply adopt the House bill. Six Republicans joined Democrats in voting against advancing it.",
+        "Thune, who switched his own vote from yes to no so the measure can be brought up again, made no secret of his frustration on the Senate floor. \"We are going to leave a whole bunch of stuff that needs to be done for the good of this country on the cutting-room floor. For what reason? I don't know,\" he said. \"This shouldn't be that complicated,\" he added. \"Every single piece of this are things that people on both sides say they want to do.\"",
+        "The House bill, passed 344 to 74 earlier on Wednesday, would keep most of the government funded at largely current levels through March 19, with full-year funding for veterans' affairs, military construction and the legislative branch. House Speaker Mike Johnson called it \"the responsible thing to do, the responsible option that's before us to ensure that neither chamber is left scrambling under the threat of a government shutdown.\"",
+        "[[IMAGE: https://images.pexels.com/photos/20417783/pexels-photo-20417783/free-photo-of-us-capitol-in-washington-dc.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: The dome of the US Capitol in Washington, DC. Photo: Ivan Dražić / Pexels]]",
+        "The sharpest disagreement is over President Donald Trump's war in Iran. Democrats are demanding limits on funding for offensive operations against Iran in exchange for approving extra money to rebuild American weapons stockpiles, and the issue has become their main leverage in the funding fight. Senator Ruben Gallego of Arizona said his sticking point was \"the need for us to stop funding this dumb war,\" and he said he would not vote for the House bill because it does not restrict war spending. The Iran war has already produced costly setbacks for the US military, including [[LINK: us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz | an F-16 fighter jet brought down by friendly fire near the Strait of Hormuz]].",
+        "The same dispute spilled into the House vote. Republican Thomas Massie and Democrat Ro Khanna urged colleagues to reject any funding measure that did not bar spending on combat operations against Iran. \"The question is not whether the government should be shut down. The question is whether the war should be shut down,\" Khanna told reporters. The pair plan to force a separate vote on Thursday on a resolution calling for US forces to withdraw from the Iran war.",
+        "Republicans are divided among themselves as well. The House and Senate have released different versions of the $1.15 trillion annual defense policy bill, with the House version leaving out the Iran war restrictions Democrats want, and conservative House Republicans have warned they will not accept a sweeping Senate package. \"If the Senate sends over a MEGA-OMNIBUS, it's DEAD ON ARRIVAL!!\" Representative Ralph Norman wrote on X. A bipartisan Senate agreement to delay cuts to food assistance for low-income Americans by two years is another flashpoint, opposed by some House conservatives.",
+        "Senate Democratic leader Chuck Schumer, who will serve as majority leader when Democrats take control of both chambers on January 3, put the blame on Republicans. Asked how the talks were going, he told reporters to \"ask the Republicans,\" adding that Thune and Johnson \"got to get their act together.\" Senator Peter Welch of Vermont said there was good progress between Senate Republicans and Democrats, but that \"conversations between Republican leaders Johnson and Thune are going nowhere, so that's a big problem.\"",
+        "If no deal is reached, the government would enter a partial shutdown at 12:01 a.m. on Saturday, the fourth since Trump returned to office in January 2025. The country endured a record 43-day shutdown last year, and a shutdown now would disrupt public services and holiday travel with Christmas two weeks away. Senator Tim Kaine, a Virginia Democrat, said negotiators were nearing a potential deal on the Iran war limits. \"The other side was not interested in this months ago. They're very interested in it now,\" he told reporters.",
+        "Congress now has two days. The Senate could take up the House bill, Thune could revive his broader package, or the government could shut down at midnight on Friday. Thune said his staff would keep working so that there would be something \"sitting over there they could seize upon to make sure we don't shut the government down at midnight on Friday.\" The White House is being consulted, according to senators, and Senator John Cornyn of Texas said the administration supports Thune's broader package.",
+        "Sources: Reuters; USA Today; AFP."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/39524523/pexels-photo-39524523/free-photo-of-us-capitol-building-under-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The US Capitol in Washington, DC, where Congress has until midnight on Friday to agree on government funding. Photo: Atilla Akdeniz / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era",
       "sections": [
@@ -6319,6 +6350,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 12:46",
+      "text": "Government shutdown looms as Senate fails to advance funding bill",
+      "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
+    },
+    {
       "time": "Dec 10, 08:50",
       "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
       "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
@@ -6362,11 +6398,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 08:46",
       "text": "Nidal Hasan executed by firing squad at Fort Hood in first US military execution since 1961",
       "link": "articles/nidal-hasan-executed-by-firing-squad-at-fort-hood.html"
-    },
-    {
-      "time": "Dec 07, 06:30",
-      "text": "Chuck Schumer to retire in 2028, ending nearly 50 years in politics",
-      "link": "articles/chuck-schumer-to-retire-in-2028-after-nearly-50-years-in-politics.html"
     }
   ],
   "liveUpdates": [

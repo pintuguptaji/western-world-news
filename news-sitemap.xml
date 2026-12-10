@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-10</news:publication_date>
+      <news:title>Government shutdown looms as Senate fails to advance funding bill</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html</loc>
     <news:news>
       <news:publication>
