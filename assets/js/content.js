@@ -9,13 +9,42 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill"
+    "heroSlug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices"
   },
   "breaking": {
-    "text": "Government shutdown looms as Senate fails to advance funding bill",
-    "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
+    "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
+    "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
   },
   "articles": [
+    {
+      "slug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "US House passes stock trading ban for Congress, president and Supreme Court justices",
+      "dek": "The Stop Insider Trading Act passed 296-126 and would bar lawmakers, the president and Supreme Court justices from buying individual stocks, but it lets them keep what they already own, and its fate in the Senate is far from certain.",
+      "date": "December 10, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/us-house-passes-ban-government-officials-buying-stocks-2026-12-10/",
+      "body": [
+        "The US House of Representatives on Wednesday passed legislation to ban members of Congress, the president, the vice president and Supreme Court justices from buying individual stocks, taking the furthest step yet in a years-long effort to curb trading by senior government officials. The Stop Insider Trading Act passed by 296 votes to 126, with 83 Democrats joining nearly all Republicans in support.",
+        "The bill, sponsored by Representative Bryan Steil of Wisconsin, the chairman of the House Administration Committee, would prohibit the covered officials, along with their spouses and dependent children, from purchasing publicly traded stocks while in office. \"The goal is simple: to ensure that public officials cannot profit off of insider information,\" Steil said.",
+        "What the bill does not do is force anyone to sell. Officials would be allowed to keep the stocks they already own, and would only have to give advance public notice, between seven and 14 days, before selling, with penalties for failing to comply. Fines for violations would also increase. That gap is at the heart of the criticism from Democrats who voted against the measure, many of whom have backed legislation requiring full divestment of individual stocks.",
+        "House Democratic Leader Hakeem Jeffries, who is set to become speaker on January 3 when Democrats take control of the chamber, has pledged to move quickly on a tougher bill that he says would fully ban stock trading. Representative Joe Morelle, the ranking Democrat on the House Administration Committee, said neither of the Republican-led bills voted on Wednesday went far enough. \"Neither one of them fundamentally do what I think needs to be done, which is to force divestiture by senior government officials of individual shares of stock,\" Morelle said. \"In January, we will do a true divestiture by all senior government officials. Period. End of story.\"",
+        "[[IMAGE: https://images.pexels.com/photos/6770610/pexels-photo-6770610.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Stock market charts on a laptop screen. Photo: Alesia Kozik / Pexels]]",
+        "Cracking down on stock trading by members of Congress has been a longstanding and bipartisan effort that has continually fallen short during recent congressional sessions, and supporters of the bills said voters sent a message in the midterm elections that lawmakers should act now. \"Any progress we can make in this regard we have to seize,\" said Representative Brian Fitzpatrick, a Pennsylvania Republican. According to a study by the watchdog group Common Cause, members of Congress executed 13,324 trades totalling $635.6 million in 2025. Members are already required to disclose their stock purchases, but enforcement of the reporting deadlines has been lax.",
+        "The House also voted on Wednesday on a broader alternative from Representative Anna Paulina Luna of Florida, which would have covered federal judges and a wider range of government officials, banned participation in prediction markets, and extended the ban to cryptocurrencies, futures and derivatives. It won broad support, 242 votes to 177, but that fell short of the two-thirds majority required under the expedited rules used for both votes.",
+        "The question of whether the ban should reach the president has taken on added edge because of President Donald Trump's own trading. Reuters reported that Trump bought as much as $265,000 of Nvidia stock in September, shortly before reports of chief executive Jensen Huang's ties to an alleged Chinese spy. The Nvidia trades were among hundreds the president made in September, according to a disclosure signed by Trump on November 1 and made public by the US Office of Government Ethics. Trump has publicly defended Huang and [[LINK: trump-calls-for-nvidia-to-reinstate-brilliant-jensen-huang | called for Nvidia to reinstate the chief executive]], while Huang [[LINK: jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling | told a Senate hearing that Nvidia's AI chips were being smuggled to China]].",
+        "It is unclear whether the Senate will attempt to pass the bill before adjourning at the end of the year, or whether President Trump would sign such a measure. The vote came in the final days of a lame-duck Congress, in the same session in which [[LINK: house-votes-wednesday-on-funding-bill-to-avert-government-shutdown | the House passed a funding bill to avert a government shutdown]] and on the same day [[LINK: federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts | the Federal Reserve raised interest rates]] despite Trump's calls for cuts. Democratic Senator Brian Schatz of Hawaii told Reuters that stock trading legislation would be a high priority of the Senate once Democrats take control on January 3, while Steil, who is leaving Congress at the end of the year, called the vote a final victory for a measure he has pushed for years.",
+        "Sources: Reuters; The Associated Press."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Stock market data on a trading screen. Photo: Pixabay / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill",
       "sections": [
@@ -6350,6 +6379,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 16:45",
+      "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
+      "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
+    },
+    {
       "time": "Dec 10, 12:46",
       "text": "Government shutdown looms as Senate fails to advance funding bill",
       "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
@@ -6393,11 +6427,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 12:46",
       "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
       "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
-    },
-    {
-      "time": "Dec 07, 08:46",
-      "text": "Nidal Hasan executed by firing squad at Fort Hood in first US military execution since 1961",
-      "link": "articles/nidal-hasan-executed-by-firing-squad-at-fort-hood.html"
     }
   ],
   "liveUpdates": [

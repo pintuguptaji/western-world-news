@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill"
+    "heroSlug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices"
   },
   "breaking": {
-    "text": "Government shutdown looms as Senate fails to advance funding bill",
-    "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
+    "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
+    "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
   },
   "articles": [
+    {
+      "slug": "us-house-passes-stock-trading-ban-congress-president-supreme-court-justices",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "US House passes stock trading ban for Congress, president and Supreme Court justices",
+      "dek": "The Stop Insider Trading Act passed 296-126 and would bar lawmakers, the president and Supreme Court justices from buying individual stocks, but it lets them keep what they already own, and its fate in the Senate is far from certain.",
+      "date": "December 10, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/us-house-passes-ban-government-officials-buying-stocks-2026-12-10/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Stock market data on a trading screen. Photo: Pixabay / Pexels",
+      "reviewed": true,
+      "words": 742
+    },
     {
       "slug": "government-shutdown-looms-as-senate-fails-to-advance-funding-bill",
       "sections": [
@@ -3993,6 +4011,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 16:45",
+      "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
+      "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
+    },
+    {
       "time": "Dec 10, 12:46",
       "text": "Government shutdown looms as Senate fails to advance funding bill",
       "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
@@ -4036,11 +4059,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 07, 12:46",
       "text": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
       "link": "articles/zelenskyy-asks-who-is-boss-trump-or-putin-after-us-invites-russia-to-g20.html"
-    },
-    {
-      "time": "Dec 07, 08:46",
-      "text": "Nidal Hasan executed by firing squad at Fort Hood in first US military execution since 1961",
-      "link": "articles/nidal-hasan-executed-by-firing-squad-at-fort-hood.html"
     }
   ],
   "liveUpdates": [
