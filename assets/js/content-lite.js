@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too"
+    "heroSlug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027"
   },
   "breaking": {
-    "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
-    "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
+    "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
+    "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
   },
   "articles": [
+    {
+      "slug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027",
+      "sections": [
+        "business-finance"
+      ],
+      "section": "business-finance",
+      "headline": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
+      "dek": "The US Labor Department has finalised a rule raising the minimum pay employers must offer foreign workers on H-1B visas, with entry-level salary floors rising by about a third from February 9, 2027.",
+      "date": "December 11, 2026",
+      "source": "US Department of Labor",
+      "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-1",
+      "related": [],
+      "image": "https://images.pexels.com/photos/6803551/pexels-photo-6803551.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Office workers at their desks in a modern workplace. The new rule raises the minimum pay US employers must offer foreign workers on H-1B visas. Photo: cottonbro studio / Pexels",
+      "reviewed": true,
+      "words": 949
+    },
     {
       "slug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too",
       "sections": [
@@ -4062,6 +4079,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 11, 12:46",
+      "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
+      "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
+    },
+    {
       "time": "Dec 11, 08:49",
       "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
       "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
@@ -4105,11 +4127,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 09, 12:45",
       "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
       "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
-    },
-    {
-      "time": "Dec 08, 20:45",
-      "text": "House votes Wednesday on funding bill to avert government shutdown",
-      "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
     }
   ],
   "liveUpdates": [

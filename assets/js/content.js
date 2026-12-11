@@ -9,13 +9,45 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too"
+    "heroSlug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027"
   },
   "breaking": {
-    "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
-    "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
+    "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
+    "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
   },
   "articles": [
+    {
+      "slug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027",
+      "sections": [
+        "business-finance"
+      ],
+      "section": "business-finance",
+      "headline": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
+      "dek": "The US Labor Department has finalised a rule raising the minimum pay employers must offer foreign workers on H-1B visas, with entry-level salary floors rising by about a third from February 9, 2027.",
+      "date": "December 11, 2026",
+      "source": "US Department of Labor",
+      "source_url": "https://www.dol.gov/newsroom/releases/eta/eta20261210-1",
+      "body": [
+        "The United States is about to make it much more expensive for employers to hire foreign workers on H-1B visas. The Labor Department finalised a rule on Thursday raising the minimum pay companies must offer sponsored workers, and the rule was published in the Federal Register on Friday. It takes effect on February 9, 2027, and for entry-level jobs the salary floor rises by about a third.",
+        "The change centres on the \"prevailing wage\", the minimum salary the Labor Department sets for each job in each part of the country, based on Bureau of Labor Statistics survey data. Employers sponsoring a foreign worker must pay at least that amount, or what they pay similar American staff, whichever is higher. Until now the four wage levels sat at roughly the 17th, 34th, 50th and 67th percentiles of local pay for a given occupation. Under the final rule they move to the 34th, 52nd, 70th and 88th percentiles.",
+        "In plain terms, the entry-level floor, Level I, for workers starting out, rises from the 17th to the 34th percentile of local wages. Level II moves from the 34th to the 52nd, Level III from the 50th to the 70th, and the most experienced tier, Level IV, from the 67th to the 88th. The department's own figures put the average increases at 33.4% for Level I, 24.5% for Level II, 20.8% for Level III and 21.7% for Level IV.",
+        "The dollar figures show how large the jump is. Averaged across H-1B wage filings from fiscal years 2020 to 2024, the entry-level floor rises to $97,746 a year, up from $73,279. Level II rises from $98,987 to $123,212, Level III from $121,979 to $147,333, and Level IV from $144,202 to $175,464. There is no single national minimum, because each floor depends on the job and the place: the Penn Wharton Budget Model estimated, for example, that the entry-level floor for computer systems analysts in the Philadelphia area would rise from $69,971 to $85,106 a year.",
+        "The rule reaches well beyond the H-1B program itself. It also covers H-1B1 visas for nationals of Chile and Singapore, E-3 visas for Australians, and the permanent labor certification process, known as PERM, that employers use to sponsor workers for EB-2 and EB-3 green cards. The department counts about 63,686 employers with certified H-1B labor applications and about 26,169 employers in the PERM system.",
+        "[[IMAGE: https://images.pexels.com/photos/7988117/pexels-photo-7988117.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A tech worker at his desk in a modern office. The new wage floors apply to H-1B workers and to green-card sponsorships through the PERM process. Photo: Mikhail Nilov / Pexels]]",
+        "The new floors apply only to filings made on or after February 9, 2027. Wage requests and labor applications filed before that date stay under today's levels, and cases already approved are not reopened. That gives employers a two-month planning window, and next spring's H-1B lottery selections for fiscal year 2028 will be the first to fall under the higher floors.",
+        "The department says the old system, largely unchanged since 2005, let employers pay sponsored workers far less than comparable Americans. Its review found that US workers in the same jobs and places earned nearly $19,000 more per worker on average than the wage levels assigned to visa filings, and that 63% of certified applications in fiscal year 2024 were at the two lowest wage levels. It also pointed to unemployment of 7.5% among recent computer science graduates and 6.1% among engineering graduates.",
+        "It follows a presidential proclamation in September 2025, which said the H-1B program \"has been deliberately exploited to replace, rather than supplement, U.S. workers with lower-paid, lower-skilled labor\" and instructed the labor secretary to act. The department proposed the change in March 2026, reviewed 1,322 public comments, and adopted it as proposed, with no phase-in. Labor Secretary Keith Sonderling said the rule protects American workers, giving them the best access to job opportunities.",
+        "The department's own analysis concedes the rule will cost employers. It estimates they will pay foreign workers up to $6.65 billion more a year, about $14,000 a year per certified worker on average, and says demand for sponsored workers could fall by about 1.8%. Not every employer will feel it: the department estimates 22.5% of certified positions already pay above the new levels.",
+        "Critics warned that a higher entry-level floor could cut sponsorship of recent graduates, and universities and hospitals said they have little room to absorb higher wages. The rule also carries a legal history: federal courts set aside a similar measure in 2020 because the department had skipped public comment. This time it proposed the change in March and took comments first, a difference the administration will lean on if the rule is challenged.",
+        "The wage rule lands in a week when the US economy has dominated the news, the Federal Reserve raised interest rates on Wednesday, defying calls from President Donald Trump for cuts, and [[LINK: federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts | markets then suffered their worst day in more than a month]] as [[LINK: why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too | the Dow fell 1,586 points on Thursday]]. It is a separate policy, but it points in the same direction as the administration's wider push: tighter conditions for foreign workers, and higher costs for the employers who hire them.",
+        "What happens next is a two-month countdown. Employers with H-1B or green-card filings planned for the first half of 2027 are now checking which cases fall before February 9 and which fall after, and repricing the ones on the wrong side of the line. For workers hoping to be sponsored, the question is simpler: from February, the job has to pay considerably more, or the offer may not come at all.",
+        "Sources: US Department of Labor; Boundless; Stock Analysis."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/6803551/pexels-photo-6803551.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Office workers at their desks in a modern workplace. The new rule raises the minimum pay US employers must offer foreign workers on H-1B visas. Photo: cottonbro studio / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too",
       "sections": [
@@ -6467,6 +6499,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 11, 12:46",
+      "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
+      "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
+    },
+    {
       "time": "Dec 11, 08:49",
       "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
       "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
@@ -6510,11 +6547,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 09, 12:45",
       "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
       "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
-    },
-    {
-      "time": "Dec 08, 20:45",
-      "text": "House votes Wednesday on funding bill to avert government shutdown",
-      "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
     }
   ],
   "liveUpdates": [
