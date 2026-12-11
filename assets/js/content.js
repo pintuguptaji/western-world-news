@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline"
+    "heroSlug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too"
   },
   "breaking": {
-    "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
-    "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
+    "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
+    "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
   },
   "articles": [
+    {
+      "slug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too",
+      "sections": [
+        "business-finance"
+      ],
+      "section": "business-finance",
+      "headline": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
+      "dek": "The Dow fell 1,586 points on Thursday in its worst session since early November, as a hawkish Federal Reserve, stubborn inflation and doubts over funding for the AI boom hit stocks, gold, silver and Bitcoin in a single day.",
+      "date": "December 11, 2026",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/",
+      "body": [
+        "Wall Street suffered its worst day in more than a month on Thursday, as the Dow Jones Industrial Average plunged 1,586.58 points, 3.13%, to close at 49,148.59, falling back below 50,000. The S&P 500 dropped 2.91% to 7,046.57 and the Nasdaq Composite lost 3.03% to 23,334.34, in a sell-off that spared almost nothing: stocks, gold, silver and Bitcoin all fell on the same day.",
+        "The selling was broad. All 11 sectors of the S&P 500 finished lower, and 474 of its 500 stocks fell. The Nasdaq 100 dropped 3.25% and the small-company Russell 2000 index fell 2.99%. Wall Street's fear gauge, the VIX, jumped by more than a quarter to 26.23. It was the Dow's second-steepest point drop of the year, behind only the sell-off on November 5, and the S&P 500's worst start to December since 1980.",
+        "The trouble began a day earlier, when [[LINK: federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts | the Federal Reserve raised interest rates by a quarter point]] to 4.00%-4.25% and signalled two more increases next year. The move was unanimous, and the Fed's new projections put its benchmark rate at 4.6% by the end of 2027, up from 4.1% in September. Chair Kevin Warsh told reporters the central bank was seeing \"pretty tight conditions for some small subset of the sector\" in the data-center build-out, a remark traders spent Thursday repricing.",
+        "Thursday's inflation report gave the Fed no reason to back off. [[LINK: us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot | Consumer prices fell 0.1% in November as gasoline prices dropped 8.6%]], but prices were still up 3.7% from a year earlier, and core inflation, which strips out food and energy, rose to 2.9%, its highest since May. \"Continued inflation strength puts a January hike by the Fed firmly on the table,\" Lindsay Rosner, head of multi-sector fixed income investing at Goldman Sachs Asset Management, said.",
+        "The second shock came from the artificial intelligence boom itself. Nscale, a British company backed by Nvidia that builds AI data centres, said it was pausing construction of its Monarch Compute Campus in West Virginia, the site behind a $45 billion deal to supply computing power to Anthropic, because the financing to build it has not yet closed. The company said work would resume once funding is secured, which it expects in the first quarter of 2027, but Anthropic can walk away from the deal if deadlines are missed. Nscale also ended a planned $1.65 billion acquisition of software company Anyscale the same week.",
+        "Caterpillar, which sells power-generation equipment for AI data centres, was the Dow's biggest loser, falling 7.8%. Nvidia dropped 5.5% and Microsoft fell 3.6%. Broadcom was a rare winner, rising 2% after reporting surging AI chip sales and raising its outlook. Elon Musk added to the nerves, warning on X that companies that are not investment grade and lack backing from major businesses have \"little hope\" of raising debt.",
+        "[[IMAGE: https://images.pexels.com/photos/8442328/pexels-photo-8442328.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Gold bars and coins. Gold fell 3.3% on Thursday, its biggest one-day drop since October 30, and silver fell 6.6%. Photo: Zlaťáky.cz / Pexels]]",
+        "Even the usual refuges offered no shelter. Spot gold fell 3.3% to $3,709.57 an ounce, its biggest one-day drop since October 30. Silver fell 6.6% to $44.50 an ounce and platinum lost 6%. Bitcoin slid below $50,000 to about $47,400. Government bonds were one of the few things that rose, with the yield on the 10-year Treasury easing to 4.92% as investors sought safety, and the dollar strengthened.",
+        "President Donald Trump blamed the Federal Reserve in a post on Truth Social on Thursday afternoon. \"The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE!\" he wrote, arguing that lower rates would save $660 billion for each percentage point. He had earlier said he was \"disappointed\" in the Fed's decision to raise rates. The $2.3 trillion figure is the president's own estimate of the value wiped from shares, not an independently verified calculation.",
+        "For all the damage, the market is not in freefall. The Dow is still up about 2% this year, though it sits nearly 10% below its August record. Adam Turnquist, chief cross-asset strategist at LPL Financial, sees echoes of late 2018, when fear of further Fed tightening drove the S&P 500 close to a bear market, but he notes the damage this time is concentrated in AI-related stocks, while five sectors actually rose on the way to the market's November 20 low. \"Whether weakness spreads beyond the AI trade will be an important signal for the broader market outlook,\" he wrote.",
+        "What happens next turns on three dates: the Fed's next meeting on January 26-27, the December inflation report due January 13, and Nscale's financing deadline in February. If inflation cools, the case for more hikes weakens; if it stays hot, traders expect the Fed to move again in January. And if the money for the AI build-out keeps arriving more slowly than the announcements, Thursday's sell-off may prove to be a warning rather than a one-day event.",
+        "Sources: Motley Fool; Wall Street Journal; USA Today; Morningstar; Reuters."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/6801874/pexels-photo-6801874.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A person checks stock prices on a smartphone. The Dow fell 1,586 points on Thursday, its worst day since early November. Photo: Hanna Pad / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline",
       "sections": [
@@ -6437,6 +6467,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 11, 08:49",
+      "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
+      "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
+    },
+    {
       "time": "Dec 10, 20:47",
       "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
       "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
@@ -6480,11 +6515,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 08, 20:45",
       "text": "House votes Wednesday on funding bill to avert government shutdown",
       "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
-    },
-    {
-      "time": "Dec 08, 08:44",
-      "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
-      "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
     }
   ],
   "liveUpdates": [

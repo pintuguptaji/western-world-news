@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline"
+    "heroSlug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too"
   },
   "breaking": {
-    "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
-    "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
+    "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
+    "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
   },
   "articles": [
+    {
+      "slug": "why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too",
+      "sections": [
+        "business-finance"
+      ],
+      "section": "business-finance",
+      "headline": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
+      "dek": "The Dow fell 1,586 points on Thursday in its worst session since early November, as a hawkish Federal Reserve, stubborn inflation and doubts over funding for the AI boom hit stocks, gold, silver and Bitcoin in a single day.",
+      "date": "December 11, 2026",
+      "source": "Motley Fool",
+      "source_url": "https://www.fool.com/investing/2026/12/10/dow-plunges-nearly-1-600-points-and-one-strategist-says-the-market-looks-a-lot-like-2018-here-s-what-investors-should-do-now/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/6801874/pexels-photo-6801874.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A person checks stock prices on a smartphone. The Dow fell 1,586 points on Thursday, its worst day since early November. Photo: Hanna Pad / Pexels",
+      "reviewed": true,
+      "words": 844
+    },
     {
       "slug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline",
       "sections": [
@@ -4045,6 +4062,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 11, 08:49",
+      "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
+      "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
+    },
+    {
       "time": "Dec 10, 20:47",
       "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
       "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
@@ -4088,11 +4110,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 08, 20:45",
       "text": "House votes Wednesday on funding bill to avert government shutdown",
       "link": "articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html"
-    },
-    {
-      "time": "Dec 08, 08:44",
-      "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
-      "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
     }
   ],
   "liveUpdates": [
