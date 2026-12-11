@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot"
+    "heroSlug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline"
   },
   "breaking": {
-    "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
-    "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
+    "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
+    "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
   },
   "articles": [
+    {
+      "slug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
+      "dek": "Artificial intelligence-driven attacks have struck unemployment benefit systems in at least 17 states since Friday, forcing at least seven to take their claims portals offline as investigators open a criminal inquiry into what officials describe as a coordinated attempt to steal from the system.",
+      "date": "December 11, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+      "related": [],
+      "image": "https://images.pexels.com/photos/5483248/pexels-photo-5483248.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A laptop displaying cybersecurity text. AI-driven attacks have hit unemployment systems in at least 17 US states. Photo: cottonbro studio / Pexels",
+      "reviewed": true,
+      "words": 942
+    },
     {
       "slug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot",
       "sections": [
@@ -4028,6 +4045,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 20:47",
+      "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
+      "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
+    },
+    {
       "time": "Dec 10, 17:06",
       "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
       "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
@@ -4071,11 +4093,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 08, 08:44",
       "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
       "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
-    },
-    {
-      "time": "Dec 07, 16:47",
-      "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
-      "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
     }
   ],
   "liveUpdates": [

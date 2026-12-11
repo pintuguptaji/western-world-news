@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot"
+    "heroSlug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline"
   },
   "breaking": {
-    "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
-    "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
+    "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
+    "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
   },
   "articles": [
+    {
+      "slug": "ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
+      "dek": "Artificial intelligence-driven attacks have struck unemployment benefit systems in at least 17 states since Friday, forcing at least seven to take their claims portals offline as investigators open a criminal inquiry into what officials describe as a coordinated attempt to steal from the system.",
+      "date": "December 11, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/09/us/ai-attacks-us-unemployment-intl-hnk",
+      "body": [
+        "AI-driven attacks have hit unemployment benefit systems in at least 17 US states in the past six days, forcing at least seven states to take their claims portals offline, as the US Labor Department opens a criminal investigation.",
+        "The attacks began on Friday, December 4, and were raised with the Labor Department at a meeting with state officials on Wednesday, a government official from an affected state told the Associated Press. Investigators first noticed something was wrong from a spike in unemployment claims filed in the names of people who have died, and an unusual number of changes to claimants' email addresses and bank details.",
+        "A private-sector cybersecurity source briefed on some of the cases told CNN that AI tools were involved in some, if not all, of the attacks. Investigators believe the activity happened too quickly to have been done by hand, the source said. By Wednesday evening, the Associated Press found unemployment websites offline in at least nine states, Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin, although not every outage was clearly connected to the attacks.",
+        "On Thursday morning, the online tools were still down in Kansas, Maryland, Missouri, New Jersey, Pennsylvania, South Dakota, Texas, Utah and Wisconsin. Some carried outage or maintenance notices; South Dakota's site was briefly unreachable altogether. Utah warned claimants that \"payments may be delayed this week due to a system issue.\" The Labor Department confirmed that \"an open criminal investigation\" is under way, spokesperson Alex Nicoll said.",
+        "States took their systems down deliberately to limit the damage. Maryland's unemployment insurance system, known as BEACON, is \"temporarily offline in response to a cybersecurity incident, to protect user data and safeguard the system,\" spokesperson Dinah Winnick told CNN. The Texas Workforce Commission said it was working with the state's Cyber Command on its response to \"a cyber incident\" and told people to call for service while online systems were down. In Wisconsin, officials \"temporarily took the state's unemployment insurance portal offline to protect claimants' information,\" Governor Tony Evers' spokesperson Britt Cudaback said, adding that claims continued to be processed.",
+        "South Carolina brought down its unemployment insurance tax system, separate from the benefits system, on Wednesday to address \"a new vulnerability that was being exploited in another state,\" its Department of Employment and Workforce told CNN. It followed another cybersecurity-related outage earlier in the week. The department said an unauthorized user had downloaded documents containing the full name and wages earned in a single quarter, plus the last four digits of the person's Social Security number, for about 2,400 workers. It said the breach had not stopped people receiving benefits.",
+        "[[IMAGE: https://images.pexels.com/photos/5380666/pexels-photo-5380666.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A person working at a computer with multiple monitors. State officials took unemployment portals offline to protect claimants' information while they deal with the attacks. Photo: Tima Miroshnichenko / Pexels]]",
+        "The pattern points to theft rather than sabotage. \"What that means is that some entity ... is probably trying to get money out of the system for themselves rather than it being distributed to people worthy of the unemployment insurance,\" CNN senior security analyst Juliette Kayyem said on Thursday. The disruption comes two weeks before Christmas, with the Labor Department's latest report showing about 1.7 million Americans unemployed, seasonally adjusted, as of late last month. Phone lines and in-person offices remain open, but benefit payments have largely moved online.",
+        "The attacks follow a warning issued on November 30 by the US Cybersecurity and Infrastructure Security Agency, which warned that threat actors are using large-language-model-driven \"agentic offensive frameworks\" to run intrusions faster and at greater scale. The agency named five such tools, ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI, and said it had responded to numerous incidents across federal agencies, state and local governments and critical infrastructure. The Associated Press reported that cyberattacks had emerged in recent weeks on the Canadian government, Britain's pensions department and an unclassified CIA system. On December 2, the National Security Agency warned that \"delaying modernization exposes sensitive information, increases costs, and disrupts critical mission systems.\" [[LINK: hackers-break-into-us-air-force-flagship-cloud-platform | US government systems have been breached before, hackers broke into the Air Force's flagship cloud platform this year.]] [[LINK: republican-senator-blocks-trump-cyber-nominee-over-january | CISA is caught in a political fight in Washington, with a Republican senator blocking President Donald Trump's nominee to lead it.]]",
+        "The Labor Department's Inspector General, Anthony D'Esposito, said the department was \"aware of cybersecurity incidents affecting state workforce agencies and is taking swift action in coordination with our federal and state partners.\" He added that the department remained committed to safeguarding \"the integrity of these critical programs.\" The FBI declined to comment on the investigation. Haywood Talcove, chief executive of LexisNexis Risk Solutions Government, said agencies should block AI agents for now: \"Now we have a situation for the first time that's generally public where infrastructure is being attacked, and it is going to cost taxpayers and those in need a lot of money.\"",
+        "No one has yet said who is behind the attacks, or how many benefit recipients have been affected. States are working to bring their portals back online, with claimants directed to phone lines and offices in the meantime. Anyone receiving benefits should check that the contact and bank details on their claim have not been changed. The episode has sharpened warnings in Washington: Federal Reserve Chair Kevin Warsh said this week that artificial intelligence could be exploited by \"bad actors\" to disrupt the financial system. [[LINK: federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts | Warsh made the warning as the Fed raised interest rates on Wednesday, defying President Trump's calls for a cut.]]",
+        "Sources: Associated Press, CNN, US Cybersecurity and Infrastructure Security Agency."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/5483248/pexels-photo-5483248.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A laptop displaying cybersecurity text. AI-driven attacks have hit unemployment systems in at least 17 US states. Photo: cottonbro studio / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot",
       "sections": [
@@ -6407,6 +6437,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 10, 20:47",
+      "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
+      "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
+    },
+    {
       "time": "Dec 10, 17:06",
       "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
       "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
@@ -6450,11 +6485,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 08, 08:44",
       "text": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
       "link": "articles/trump-says-he-never-even-thought-of-inviting-zelenskyy-to-g20-summit.html"
-    },
-    {
-      "time": "Dec 07, 16:47",
-      "text": "US confirms friendly fire brought down F-16 near Strait of Hormuz",
-      "link": "articles/us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz.html"
     }
   ],
   "liveUpdates": [
