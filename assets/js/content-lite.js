@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted"
+    "heroSlug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends"
   },
   "breaking": {
-    "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
-    "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
+    "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
+    "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
   },
   "articles": [
+    {
+      "slug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
+      "dek": "The Knesset voted 58-50 on Thursday night to approve Gadi Eisenkot's minority government, ending Benjamin Netanyahu's nearly two decades as prime minister. The former army chief was sworn in as Israel's 15th prime minister and held his first cabinet meeting on Friday.",
+      "date": "December 12, 2026",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/27358607/pexels-photo-27358607.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A panoramic view of Jerusalem's historic skyline. Gadi Eisenkot was sworn in as Israel's prime minister on Thursday night after the Knesset approved his government 58-50. Photo: Виктор Соломоник / Pexels",
+      "reviewed": true,
+      "words": 948
+    },
     {
       "slug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted",
       "sections": [
@@ -4096,6 +4113,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 12, 08:44",
+      "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
+      "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
+    },
+    {
       "time": "Dec 11, 20:42",
       "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
       "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
@@ -4139,11 +4161,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 09, 20:47",
       "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
       "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
-    },
-    {
-      "time": "Dec 09, 16:46",
-      "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
-      "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
     }
   ],
   "liveUpdates": [

@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-12</news:publication_date>
+      <news:title>Gadi Eisenkot becomes Israel&#x27;s prime minister as Netanyahu era ends</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html</loc>
     <news:news>
       <news:publication>
@@ -87,50 +98,6 @@
       </news:publication>
       <news:publication_date>2026-12-10</news:publication_date>
       <news:title>Israel&#x27;s Knesset votes today on Eisenkot government that would end Netanyahu era</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Federal Reserve raises interest rates, defying Trump&#x27;s calls for cuts</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/house-votes-wednesday-on-funding-bill-to-avert-government-shutdown.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-09</news:publication_date>
-      <news:title>House votes Wednesday on funding bill to avert government shutdown</news:title>
     </news:news>
   </url>
 </urlset>

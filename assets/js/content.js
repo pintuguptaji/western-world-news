@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted"
+    "heroSlug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends"
   },
   "breaking": {
-    "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
-    "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
+    "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
+    "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
   },
   "articles": [
+    {
+      "slug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
+      "dek": "The Knesset voted 58-50 on Thursday night to approve Gadi Eisenkot's minority government, ending Benjamin Netanyahu's nearly two decades as prime minister. The former army chief was sworn in as Israel's 15th prime minister and held his first cabinet meeting on Friday.",
+      "date": "December 12, 2026",
+      "source": "The Times of Israel",
+      "source_url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+      "body": [
+        "Gadi Eisenkot was sworn in as Israel's prime minister on Thursday night after the Knesset voted 58-50 [[LINK: israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era | to approve his new government]], ending Benjamin Netanyahu's grip on power after nearly two decades as premier. The vote, with 11 abstentions and one absence, installed Israel's 38th government, and its 15th prime minister, a former army chief who has promised to heal a divided country and restore its standing abroad.",
+        "The five-hour session was raucous from the start. Lawmakers from Netanyahu's bloc heckled Eisenkot through his address and, as the result became clear, stood and sang the national anthem, Hatikvah, before walking out ahead of the swearing-in. Netanyahu, 77, now leads the opposition, and he used his speech to pledge to bring the new government down. \"It will hopefully happen much quicker than you think,\" he told lawmakers.",
+        "Three members of Eisenkot's own bloc voted against him, Yisrael Beytenu's Sharon Sharabi, Yashar's Elyasaf Peretz and former prime minister Naftali Bennett, over concessions on ultra-Orthodox military enlistment and reliance on outside support from Arab parties. Likud's Nir Barkat was absent, and the 11 members of the Arab-led Joint List abstained. When Sharabi's vote was announced, opponents chanted \"No Jewish majority.\"",
+        "Eisenkot, 66, takes office at the head of a minority government that does not hold a majority in the 120-seat Knesset. It brings together his centrist Yashar party, with 21 seats, Yesh Atid, the Democrats, Yisrael Beytenu, six lawmakers who broke away from Bennett's B'Yachad party, and the ultra-Orthodox United Torah Judaism party, and it depends on outside support from Ra'am, the Arab-led faction with eight seats. The deal with United Torah Judaism, sealed on Wednesday after [[LINK: eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu | weeks of intensive negotiations]], broke the party's longstanding alliance with Netanyahu, in exchange for major concessions on ultra-Orthodox enlistment, education and religion and state. Netanyahu had tried to head off the outcome, [[LINK: netanyahu-offers-eisenkot-first-turn-as-prime-minister-unity-talks-fail | offering Eisenkot the first turn as prime minister]] in unity talks that collapsed.",
+        "Addressing the Knesset before the vote, Eisenkot called for national unity and promised to take personal responsibility for his government, a pointed contrast with Netanyahu, who has refused to accept blame for the failures behind the Hamas-led October 7, 2023, attack. \"Israel's security, existence and prosperity have been and remain my life's mission,\" he said, invoking his son Gal, who was killed fighting in Gaza two months into the war. \"No Israeli should feel unwanted in their own country,\" he told lawmakers. \"We will provide unifying and worthy leadership. We will not seek to defeat one side or another.\"",
+        "Within hours, Eisenkot and his ministers took their oaths and held their first cabinet meeting. On Friday morning, Eisenkot attended a memorial for Gal, who was 25 when he was killed. Afterwards he met Netanyahu for a handover lasting nearly two hours, their first meeting with Eisenkot as prime minister. Its first vote named an eight-member security cabinet, including Avigdor Liberman as defense minister and Yair Lapid as foreign minister.",
+        "The government's guiding principles commit it to a state commission of inquiry into the October 7 attack, legislation on ultra-Orthodox enlistment, term limits for prime ministers, amending the controversial Nation-State Law and a crackdown on extremist settler violence in the West Bank. In one of its first moves, it reinstated administrative detention against extremist Jewish settlers, a measure the previous government had stopped using against Israelis.",
+        "[[IMAGE: https://images.pexels.com/photos/6851494/pexels-photo-6851494.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The Dome of the Rock in Jerusalem's Old City. Eisenkot has pledged to crack down on extremist settler violence in the West Bank while opposing formal annexation. Photo: Leon Natan / Pexels]]",
+        "On Gaza, Eisenkot has committed Israel to the United States-brokered 20-point ceasefire plan and pledged to end Hamas's rule within 18 months, through the Trump plan or what he called \"creative\" military operations. He has rejected an independent Palestinian state, but opposes formal annexation of the West Bank and unauthorised outposts, and has condemned settler violence as \"Jewish terrorism.\" His government has pledged to dismantle the settlement administration set up by far-right lawmaker Bezalel Smotrich and return its powers to the military.",
+        "The change has been welcomed abroad. President Donald Trump had already called Eisenkot before the government was formed, invited him to the White House and called their conversation \"very good,\" saying the two men are \"on the same wavelength\" on Iran. After the swearing-in they spoke again, and Trump told Axios he expects to see the new Israeli leader \"very soon.\" The European Union's foreign affairs chief said the win \"offers a chance for change.\"",
+        "Eisenkot is Israel's first prime minister of Mizrahi descent, a milestone in a country where the divide between Jews of Middle Eastern and North African origin and those of European origin has long shaped politics. The son of Moroccan immigrants, he grew up in Tiberias and Eilat and spent most of his adult life in the army, rising through the Golani Brigade to chief of staff from 2015 to 2019, appointed by Netanyahu himself. He entered politics in 2022 under Benny Gantz, joined Netanyahu's emergency war cabinet after October 7 and quit in June 2024 over the government's lack of a strategy. He founded the centrist Yashar party in September 2025; within a year it was Netanyahu's main challenger, and the October 27 election cost the prime minister his majority.",
+        "Whether it lasts is an open question: it holds together on little more than shared opposition to Netanyahu. But for now, the era that defined Israeli politics for a generation is over. In Tel Aviv's Habima Square on Thursday night, several dozen people celebrated beneath a Hanukkah menorah display, singing songs of peace.",
+        "Sources: The Times of Israel; CNN; Al Jazeera."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/27358607/pexels-photo-27358607.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A panoramic view of Jerusalem's historic skyline. Gadi Eisenkot was sworn in as Israel's prime minister on Thursday night after the Knesset approved his government 58-50. Photo: Виктор Соломоник / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted",
       "sections": [
@@ -6530,6 +6561,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 12, 08:44",
+      "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
+      "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
+    },
+    {
       "time": "Dec 11, 20:42",
       "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
       "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
@@ -6573,11 +6609,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 09, 20:47",
       "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
       "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
-    },
-    {
-      "time": "Dec 09, 16:46",
-      "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
-      "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
     }
   ],
   "liveUpdates": [
