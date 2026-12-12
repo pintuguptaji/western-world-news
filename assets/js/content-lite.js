@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends"
+    "heroSlug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade"
   },
   "breaking": {
-    "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
-    "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
+    "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
+    "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
   },
   "articles": [
+    {
+      "slug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
+      "dek": "A series of powerful explosions tore through the Prva Iskra explosives factory in the town of Baric early on Saturday, killing several people including a firefighter, injuring more than 1,000, and forcing the evacuation of the whole town.",
+      "date": "December 12, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+      "related": [],
+      "image": "https://images.pexels.com/photos/14529288/pexels-photo-14529288.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A firefighter works to extinguish a large fire from a crane. The blast at the Prva Iskra explosives factory in Baric injured more than 1,000 people. Photo: Onur Uslu / Pexels",
+      "reviewed": true,
+      "words": 959
+    },
     {
       "slug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends",
       "sections": [
@@ -4113,6 +4130,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 12, 12:43",
+      "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
+      "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
+    },
+    {
       "time": "Dec 12, 08:44",
       "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
       "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
@@ -4156,11 +4178,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 10, 08:50",
       "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
       "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
-    },
-    {
-      "time": "Dec 09, 20:47",
-      "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
-      "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
     }
   ],
   "liveUpdates": [

@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends"
+    "heroSlug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade"
   },
   "breaking": {
-    "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
-    "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
+    "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
+    "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
   },
   "articles": [
+    {
+      "slug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
+      "dek": "A series of powerful explosions tore through the Prva Iskra explosives factory in the town of Baric early on Saturday, killing several people including a firefighter, injuring more than 1,000, and forcing the evacuation of the whole town.",
+      "date": "December 12, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
+      "body": [
+        "A series of powerful explosions tore through an explosives factory near the Serbian capital Belgrade in the early hours of Saturday, killing several people, injuring more than 1,000, and forcing the evacuation of an entire town. The blast at the Prva Iskra-Namenska Proizvodnja plant in Baric, about 29 kilometres southwest of Belgrade, was heard for miles around and shattered windows and doors across the community.",
+        "The first explosion struck shortly after 3am local time in a building where explosives are dried, and was followed by a chain of further detonations. Serbia's seismological institute recorded more than 10 detonations in 15 minutes, and a tremor from the blasts measured 2.8 on the Richter scale. The fire it sparked engulfed another factory building and a car park full of trucks.",
+        "Officials have not yet announced an exact death toll, but they have confirmed there were fatalities. Luka Causic, head of the Interior Ministry's department for emergency situations, told reporters: \"I can confirm that there are fatalities. A member of the firefighting unit died a hero.\" Serbia's health ministry said more than 1,000 people injured in the explosions had been treated in Belgrade's hospitals, with 122 admitted for further treatment, including 41 children, one of whom is in intensive care. Earlier in the morning, Causic had put the number of injured at around 700.",
+        "Belgrade's hospitals were put on an emergency footing as the injured arrived in waves. Vladimir Arsenijevic, a doctor at the capital's Emergency Center, told state broadcaster RTS that around 300 patients arrived in the first wave alone. \"In 30 years of work experience, this is the first time I am encountering this number of patients,\" he said. \"Good triage is the most important thing now.\" Other hospitals across Belgrade also took in dozens of the injured, and extra medical staff were called in to cope.",
+        "Authorities ordered the evacuation of the whole of Baric, a town of some 6,000 people, and declared a state of emergency in the wider municipality of Obrenovac, which includes Baric. Residents were taken to schools in Obrenovac, while people nearby were told to stay indoors and keep windows closed because of the smoke. Emergency officials said the air in Obrenovac was safe, but that the water was not drinkable, and public health teams were continuously monitoring air quality.",
+        "[[IMAGE: https://images.pexels.com/photos/6357619/pexels-photo-6357619.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A firefighter on a roof during an emergency response. Fire crews in Baric are working to stop the flames reaching another part of the plant that holds a large stockpile of explosives. Photo: Styves Exantus / Pexels]]",
+        "Firefighters are still battling to stop the flames spreading to another part of the plant that holds a large stockpile of explosives. \"If [the fire] reaches that area with the explosive charges, even more severe consequences could occur, but we are doing everything we can to try to prevent that,\" Causic said. A search for survivors is under way. Firefighters have battled major blazes across Europe in recent weeks, including [[LINK: russian-cargo-ship-still-on-fire-off-finland-after-drone-strike | a Russian cargo ship still burning off the coast of Finland after a drone strike]].",
+        "The cause of the first explosion is still unclear. Stanoje Biocanin, the director of the Prva Iskra-Namenska company, said the first blast happened in the T3 facility in Block A, where explosives are dried using an automated process that he said \"should be absolutely safe\". He said pieces of equipment thrown out by the initial explosion may have triggered detonations in other buildings, setting off a chain reaction. Serbia's acting defense minister, Bratislav Gasic, told reporters that investigators would examine the circumstances and that the possibility of sabotage had not been ruled out.",
+        "Prva Iskra, founded in 1938, is one of only a handful of factories in the world with its own technology for producing high explosives, and it makes explosives and defense materials for military and civilian use. The Serbian state holds a stake of more than 45 per cent in the publicly controlled company. The plant was heavily damaged in air strikes during the 1999 NATO bombing campaign against the then-Yugoslavia. Explosions at defense-industry sites are rare but not unheard of in Europe: [[LINK: five-killed-in-explosion-at-russias-sarov-nuclear-weapons-research-center | five people were killed in an explosion at Russia's Sarov nuclear weapons research center]] in a separate incident.",
+        "Residents described a night of terror. Grozda Jevdjenovic, 74, told the AFP news agency: \"There was such a flash, the light was so bright that I can't even describe it. Every single door was blown out, all the windows were shattered, all the roof tiles fell off the house, the garage door, everything was gone. There's nowhere to go inside.\" Another local resident told the Euronews broadcaster: \"It was terrifying. Everything was cracking. We heard explosions unlike anything I had ever experienced. The windows were shaking and at one point I thought we might not survive.\"",
+        "European Commission President Ursula von der Leyen and French President Emmanuel Macron both offered assistance on Saturday, while Bulgaria offered to treat the injured. The offers came as Serbian authorities warned the casualty figures could still change, with firefighters continuing to work through the day to bring the site under control.",
+        "The investigation into what triggered the blast is now the central question, along with whether the plant's safety systems failed in a building that was supposed to be fully automated. Officials are expected to confirm the final death toll once the search of the damaged site is complete, and the government faces difficult questions about safety at a factory that sits close to people's homes. For now, Baric remains evacuated, its streets lined with shattered glass and damaged houses, while its residents wait in school halls to learn when, or whether, they can go home.",
+        "Sources: Al Jazeera; Dawn; The Times; CNN."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/14529288/pexels-photo-14529288.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A firefighter works to extinguish a large fire from a crane. The blast at the Prva Iskra explosives factory in Baric injured more than 1,000 people. Photo: Onur Uslu / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends",
       "sections": [
@@ -6561,6 +6592,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 12, 12:43",
+      "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
+      "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
+    },
+    {
       "time": "Dec 12, 08:44",
       "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
       "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
@@ -6604,11 +6640,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 10, 08:50",
       "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
       "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
-    },
-    {
-      "time": "Dec 09, 20:47",
-      "text": "Federal Reserve raises interest rates, defying Trump's calls for cuts",
-      "link": "articles/federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts.html"
     }
   ],
   "liveUpdates": [
