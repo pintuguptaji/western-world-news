@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027"
+    "heroSlug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted"
   },
   "breaking": {
-    "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
-    "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
+    "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
+    "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
   },
   "articles": [
+    {
+      "slug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted",
+      "sections": [
+        "war-conflict"
+      ],
+      "section": "war-conflict",
+      "headline": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
+      "dek": "An unredacted Army investigation reviewed by The Washington Post puts the wounded at 43, far above earlier counts, and the number was blacked out of the version given to Congress. Senators grilled the general who ordered the inquiry at his confirmation hearing on Thursday.",
+      "date": "December 11, 2026",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/middle-east/article-917875",
+      "body": [
+        "An unredacted Army investigation reviewed by The Washington Post says at least 43 American troops were wounded when an Iranian drone struck a US base in Kuwait in March, far more than the Army had previously acknowledged. The March 1 strike on the tactical operations center at Port Shuaiba killed six US soldiers, the deadliest attack on American forces in the war with Iran. The wounded count had been blacked out of the copy given to lawmakers.",
+        "The disclosure rewrites a toll that had stood for months. As recently as November, the wounded were reported at 25; other accounts put the figure in the 30s, and Air & Space Forces Magazine reported 35. The unredacted copy of the Army's nearly 400-page investigation puts it at 43. The Pentagon has not released the report, but told the Post it would come out in the coming days and that its \"findings will speak for themselves.\"",
+        "The figure came under fire within hours at a Senate Armed Services Committee hearing on Thursday, where Lt. Gen. Patrick Frank, now deputy commander of US Central Command, appeared for confirmation as head of US Northern Command and the North American Aerospace Defense Command. Frank, the Army's top commander in the Middle East at the time, oversaw the investigation. Senator Angus King, an independent from Maine, pressed him on why the count was kept from the public. \"How many soldiers were wounded at Port Shuaiba?\" King asked. Frank said he believed the figure had been provided in a classified setting.",
+        "\"Was this covered up because it was embarrassing or because there's some security reason?\" King asked. \"What possible security reason could there be for not telling the American people how many people were wounded in this attack?\" Frank said the redaction had been carried out by a classification team and that he had \"no idea\" why the number was blacked out. An Army official told the Post that Frank could not disclose a redacted number in public.",
+        "Senators then turned to the conclusions. The report found that \"every effort\" had been made to defend the troops, judged the risk of an Iranian attack low and the defenses adequate, and recommended no disciplinary action or corrective measures. Senator Jack Reed, the committee's top Democrat, said he had read the investigation and the soldiers' testimony. Their accounts, he said, \"largely contradict the official findings.\" He told Frank he had questions about his \"aptitude\" to lead Northern Command.",
+        "Senator Jeanne Shaheen said one intelligence officer told investigators he had been berated for raising the threat level, and that his warning sent his team into a bunker, saving their lives. Another soldier said he had seen enemy reconnaissance drones the night before and believed the port was a target. The drone went undetected: \"None of the sensors detected it,\" one source told the Post. The Associated Press, citing a US official, said investigators identified the weapon as a jet-powered Iranian Shahed drone.",
+        "[[IMAGE: https://images.pexels.com/photos/163478/war-desert-guns-gunshow-163478.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Soldiers train in a desert environment. Troops at Port Shuaiba told investigators they had seen Iranian drones fly over the night before the strike. Photo: Pixabay / Pexels]]",
+        "Frank defended the decisions made before the attack. He said Central Command had moved 7,500 troops from Camp Arifjan, Camp Buehring and Ali Al Salem to safer ground, and had personally walked the bases believed to be at risk. \"We had no specific threat at the port from an intelligence perspective,\" he said. \"If I thought the same threat was at the Port of Shuaiba, I would have been personally at the Port of Shuaiba.\" A truck-mounted counter-drone system, known as EAGLS, had been moved five kilometers south of the port, he said.",
+        "Senators also questioned why a colonel, rather than a general officer, led the investigation into what the report's executive summary calls the most sustained air assault on US positions since the Second World War. Frank called the colonel a \"disinterested officer\", saying generals were in combat operations. He later confirmed he was the colonel's senior rater, the officer who evaluates his career. Committee chairman Roger Wicker, a Mississippi Republican, told Frank he had \"dodged it now three times\" on the question.",
+        "One of the wounded, Maj. Stephen Ramsbottom, has filed a whistleblower complaint with Congress, saying the Army would not investigate its own handling of Port Shuaiba. Senator Mazie Hirono of Hawaii called for the Pentagon's inspector general to open an independent investigation, saying the Army's review \"left a lot to be desired.\"",
+        "The Pentagon identified the six soldiers killed as Capt. Cody A. Khork, Sgt. First Class Noah L. Tietjens, Sgt. First Class Nicole M. Amor, Sgt. Declan J. Coady, Chief Warrant Officer 3 Robert M. Marzan and Maj. Jeffrey R. O'Brien. President Donald Trump saluted as their remains arrived at Dover Air Force Base on March 7. The strike came a day after the United States and Israel launched [[LINK: iran-claims-it-struck-us-aircraft-carrier-as-hormuz-blockade-battle-escalates | the war on Iran]], and remains the deadliest single attack on US forces in the conflict. It was not the only American loss of the war: the US later confirmed that [[LINK: us-confirms-friendly-fire-brought-down-f-16-near-strait-of-hormuz | friendly fire brought down one of its own F-16s near the Strait of Hormuz]].",
+        "The casualty dispute is not the first. The Post reported in September that the Pentagon's public casualty database had left out at least four US military deaths from the Iran war, which officials disputed. Frank's nomination faces a tight clock: the Senate has about a week left in session, and if it does not vote, the White House must resubmit his name.",
+        "Sources: The Washington Post; The Associated Press; Air & Space Forces Magazine; The Jerusalem Post; CBS News."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/12357501/pexels-photo-12357501.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Soldiers near a tank during a training exercise. The March 1 drone strike on Port Shuaiba, Kuwait, killed six US soldiers and wounded at least 43. Photo: Bojan Milic / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027",
       "sections": [
@@ -6499,6 +6530,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 11, 20:42",
+      "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
+      "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
+    },
+    {
       "time": "Dec 11, 12:46",
       "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
       "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
@@ -6542,11 +6578,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 09, 16:46",
       "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
       "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
-    },
-    {
-      "time": "Dec 09, 12:45",
-      "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
-      "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
     }
   ],
   "liveUpdates": [

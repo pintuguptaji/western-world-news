@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027"
+    "heroSlug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted"
   },
   "breaking": {
-    "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
-    "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
+    "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
+    "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
   },
   "articles": [
+    {
+      "slug": "kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted",
+      "sections": [
+        "war-conflict"
+      ],
+      "section": "war-conflict",
+      "headline": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
+      "dek": "An unredacted Army investigation reviewed by The Washington Post puts the wounded at 43, far above earlier counts, and the number was blacked out of the version given to Congress. Senators grilled the general who ordered the inquiry at his confirmation hearing on Thursday.",
+      "date": "December 11, 2026",
+      "source": "The Jerusalem Post",
+      "source_url": "https://www.jpost.com/middle-east/article-917875",
+      "related": [],
+      "image": "https://images.pexels.com/photos/12357501/pexels-photo-12357501.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Soldiers near a tank during a training exercise. The March 1 drone strike on Port Shuaiba, Kuwait, killed six US soldiers and wounded at least 43. Photo: Bojan Milic / Pexels",
+      "reviewed": true,
+      "words": 948
+    },
     {
       "slug": "h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027",
       "sections": [
@@ -4079,6 +4096,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 11, 20:42",
+      "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
+      "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
+    },
+    {
       "time": "Dec 11, 12:46",
       "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
       "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
@@ -4122,11 +4144,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 09, 16:46",
       "text": "Afghanistan launches retaliatory airstrikes on Pakistan as cross-border fighting escalates",
       "link": "articles/afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates.html"
-    },
-    {
-      "time": "Dec 09, 12:45",
-      "text": "Thailand launches airstrikes on Cambodia as border fighting shatters Trump-brokered ceasefire",
-      "link": "articles/thailand-launches-airstrikes-on-cambodia-as-border-fighting-shatters-trump-brokered-ceasefire.html"
     }
   ],
   "liveUpdates": [
