@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed"
+    "heroSlug": "g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club"
   },
   "breaking": {
-    "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
-    "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
+    "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
+    "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
   },
   "articles": [
+    {
+      "slug": "g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
+      "dek": "World leaders are arriving in Miami for a G20 summit at Donald Trump's Doral golf resort, with Vladimir Putin joining by video link and a dinner with China's Xi Jinping ahead, but officials are playing down hopes of any breakthroughs.",
+      "date": "December 13, 2026",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/united-states/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi",
+      "related": [],
+      "image": "https://images.pexels.com/photos/1660830/pexels-photo-1660830.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The Miami skyline. World leaders are arriving in the city for the G20 summit at Donald Trump's Doral resort. Photo: Yaseen Yaseen / Pexels",
+      "reviewed": true,
+      "words": 942
+    },
     {
       "slug": "trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed",
       "sections": [
@@ -4147,6 +4164,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 13, 08:44",
+      "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
+      "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
+    },
+    {
       "time": "Dec 12, 16:44",
       "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
       "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
@@ -4190,11 +4212,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 10, 16:45",
       "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
       "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
-    },
-    {
-      "time": "Dec 10, 12:46",
-      "text": "Government shutdown looms as Senate fails to advance funding bill",
-      "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
     }
   ],
   "liveUpdates": [
