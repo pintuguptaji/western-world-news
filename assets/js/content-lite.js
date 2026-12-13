@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club"
+    "heroSlug": "trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen"
   },
   "breaking": {
-    "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
-    "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
+    "text": "Trump plays down Cuba military action but warns something will probably happen",
+    "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
   },
   "articles": [
+    {
+      "slug": "trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen",
+      "sections": [
+        "world"
+      ],
+      "section": "world",
+      "headline": "Trump plays down Cuba military action but warns something will probably happen",
+      "dek": "Donald Trump said the US is \"not thinking about\" military action against Cuba \"quite yet\" after reports that Washington offered the island's leaders exile in Turkiye, but warned that \"something will probably happen\" as Havana bolsters its defenses.",
+      "date": "December 13, 2026",
+      "source": "The Straits Times",
+      "source_url": "https://www.straitstimes.com/world/united-states/trump-downplays-reports-of-cuba-attack-planning-as-havana-bolsters-defenses",
+      "related": [],
+      "image": "https://images.pexels.com/photos/4226101/pexels-photo-4226101.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The Havana waterfront and cityscape. Cuba is in the grip of an energy crisis after a year of US pressure cut off its oil supplies. Photo: alleksana / Pexels",
+      "reviewed": true,
+      "words": 940
+    },
     {
       "slug": "g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club",
       "sections": [
@@ -57,7 +74,7 @@ window.WWN_DEFAULT_CONTENT = {
       ],
       "section": "world",
       "headline": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
-      "dek": "A series of powerful explosions tore through the Prva Iskra explosives factory in the town of Baric early on Saturday, killing several people including a firefighter, injuring more than 1,000, and forcing the evacuation of the whole town.",
+      "dek": "A series of powerful explosions tore through the Prva Iskra explosives factory in the town of Baric early on Saturday, killing at least 13 people, injuring more than 1,700, and forcing the evacuation of the whole town.",
       "date": "December 12, 2026",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents",
@@ -65,7 +82,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/14529288/pexels-photo-14529288.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "imageCaption": "Illustrative photo: A firefighter works to extinguish a large fire from a crane. The blast at the Prva Iskra explosives factory in Baric injured more than 1,000 people. Photo: Onur Uslu / Pexels",
       "reviewed": true,
-      "words": 959
+      "words": 1054
     },
     {
       "slug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends",
@@ -4164,6 +4181,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 13, 16:44",
+      "text": "Trump plays down Cuba military action but warns something will probably happen",
+      "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
+    },
+    {
       "time": "Dec 13, 08:44",
       "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
       "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
@@ -4207,11 +4229,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 10, 17:06",
       "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
       "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
-    },
-    {
-      "time": "Dec 10, 16:45",
-      "text": "US House passes stock trading ban for Congress, president and Supreme Court justices",
-      "link": "articles/us-house-passes-stock-trading-ban-congress-president-supreme-court-justices.html"
     }
   ],
   "liveUpdates": [
