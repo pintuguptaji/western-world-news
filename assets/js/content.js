@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade"
+    "heroSlug": "trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed"
   },
   "breaking": {
-    "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
-    "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
+    "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
+    "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
   },
   "articles": [
+    {
+      "slug": "trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed",
+      "sections": [
+        "war-conflict"
+      ],
+      "section": "war-conflict",
+      "headline": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
+      "dek": "Donald Trump says Vladimir Putin has agreed to two brief holiday ceasefires in Ukraine, from December 31 to January 2 and from January 6 to 8, alongside the largest prisoner exchange of the war, but the announcement came on one of the bloodiest days of the conflict.",
+      "date": "December 12, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+      "body": [
+        "Donald Trump has said Vladimir Putin agreed to two brief ceasefires in the war in Ukraine over the Christmas and New Year holidays, in a phone call the US president described as \"a very productive conversation\". The announcement, made on Friday, also finalised the largest prisoner exchange of the war, with 3,404 soldiers due to return home to their families.",
+        "The first pause will run from December 31 to January 2, covering the New Year, and the second from January 6 to 8, covering Orthodox Christmas on January 7. Each will begin \"at one minute past midnight\", Trump wrote on Truth Social. A third pause, from December 24 to 26, has also been requested and is \"being considered by both sides\", he added. That window matters in Kyiv, where many Ukrainians now celebrate Christmas on December 25.",
+        "The deal was struck in back-to-back phone calls on Friday. Trump spoke to Putin for 45 minutes, their seventh call this year, according to Kremlin aide Yury Ushakov, and then to Volodymyr Zelenskyy for more than 50 minutes. The two sides disagree about whose idea the truces were: Ushakov said Putin proposed both pauses and Trump \"immediately supported\" them, while Zelenskyy credited the US president, writing on X: \"The American President proposed a ceasefire, and Ukraine supports it.\"",
+        "[[IMAGE: https://images.pexels.com/photos/35366855/pexels-photo-35366855/free-photo-of-damaged-building-in-kyiv-with-ukrainian-flag.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A damaged building in Kyiv with the Ukrainian flag displayed prominently. The war, now in its fifth year, has left cities across Ukraine scarred by strikes. Photo: Alexander Zvir / Pexels]]",
+        "The prisoner exchange was agreed during US-mediated talks in Abu Dhabi in November and will free 1,702 prisoners from each side, Trump said. It would be the largest swap of the war, passing the 1,000-for-1,000 exchange agreed in Istanbul in May 2025. Ushakov said it would take place \"tentatively\" on December 15 and 16. Prisoner swaps have been one of the few areas in which Moscow and Kyiv still cooperate: in February they swapped 157 prisoners each, and in early March 500 each over two days.",
+        "The announcement followed one of the most violent days of the war. A car bomb in Kyiv killed four people believed to be senior military officials, and at least 25 people were killed in two Russian drone attacks on buses in the city of Zaporizhzhia. The truces were agreed on a day when the fighting showed no sign of easing.",
+        "The calls also produced a smaller, separate deal. Putin said Trump agreed to release Mikhail Akinchenko, a correspondent for Russian state-run Channel One who was arrested by the US Department of Homeland Security on December 2. The department said his work for a US-sanctioned broadcaster breached the International Emergency Economic Powers Act, and Akinchenko has been released from detention pending removal from the United States. Putin said Moscow had recently freed a US citizen, Stephen Hubbard, unconditionally, and that Washington had now reciprocated. Hubbard, 74, had been imprisoned in Russia for more than four years on charges of fighting as a mercenary, and was freed in late October after a direct plea from Trump.",
+        "There is good reason to ask whether the new pauses will hold: previous truces have been brief and quickly broken. In January 2023 Putin ordered a 36-hour truce for Orthodox Christmas, which Zelenskyy rejected as a ploy to buy time to reinforce Russian troops. Putin unilaterally declared a 30-hour Easter truce in April 2025, and a 32-hour Easter halt this April after a request from Zelenskyy, but both sides quickly accused the other of violating them. During the 2025 Easter truce, Zelenskyy said Ukrainian forces recorded 2,935 Russian violations; this April, Ukraine recorded nearly 2,300, and Russia almost 2,000. A three-day ceasefire around Russia's Victory Day commemorations in May ended the same way, in mutual accusations.",
+        "The most significant pause came in late October, when First Lady Melania Trump helped broker a local ceasefire in Oleshky, a Russian-occupied city in southern Ukraine's Kherson region. That pause lasted from October 27 to November 1 and allowed about 800 residents to evacuate while aid was delivered. \"There have been pauses in fighting before, but both sides have argued that the other committed breaches, and they have never lasted any great length of time,\" Al Jazeera's US correspondent Alan Fisher said.",
+        "Kyiv wants more than a pause. \"We would really like to avoid having to return to war after this truce,\" Zelenskyy said. \"Moments like these are a good opportunity to stop the war and negotiate a lasting peace.\" Zelenskyy had already said Ukraine was [[LINK: zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line | ready for a ceasefire along the current front line]], and he described the nine days under discussion as a chance to show that diplomacy works: \"Nine days that can give people a real opportunity to feel that diplomacy and leadership do work. We hope it all goes well.\" Earlier in the week, Putin said he believed Russia would in time take the whole of Ukraine's Zaporizhzhia region, and that capturing the rest of Donetsk remained a priority.",
+        "What happens next is a matter of detail and trust. Zelenskyy said he expects the details to be worked out as quickly as possible, and the prisoner exchange is due within days. Trump is hosting the G20 summit in Miami next week, where the wars in Ukraine and Iran are expected to loom large. Neither Putin nor Zelenskyy will attend, though Russia is sending a delegation led by Foreign Minister Sergey Lavrov. Trump said this week that he never considered inviting Zelenskyy. The two leaders' talks in Florida [[LINK: trump-zelenskyy-a-lot-closer-to-ukraine-peace-deal-after-florida-talks | had brought them closer to a peace deal]], according to both sides, but the gap between a nine-day pause and a lasting settlement is wide.",
+        "Sources: Al Jazeera; CNN; Reuters."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/11849382/pexels-photo-11849382.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A Ukrainian flag flies beside a damaged building. The holiday ceasefires agreed on Friday would be the first nationwide pauses in fighting since the spring. Photo: Serhii Bondarchuk / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade",
       "sections": [
@@ -6592,6 +6622,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 12, 16:44",
+      "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
+      "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
+    },
+    {
       "time": "Dec 12, 12:43",
       "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
       "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
@@ -6635,11 +6670,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 10, 12:46",
       "text": "Government shutdown looms as Senate fails to advance funding bill",
       "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
-    },
-    {
-      "time": "Dec 10, 08:50",
-      "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
-      "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
     }
   ],
   "liveUpdates": [

@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade"
+    "heroSlug": "trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed"
   },
   "breaking": {
-    "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
-    "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
+    "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
+    "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
   },
   "articles": [
+    {
+      "slug": "trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed",
+      "sections": [
+        "war-conflict"
+      ],
+      "section": "war-conflict",
+      "headline": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
+      "dek": "Donald Trump says Vladimir Putin has agreed to two brief holiday ceasefires in Ukraine, from December 31 to January 2 and from January 6 to 8, alongside the largest prisoner exchange of the war, but the announcement came on one of the bloodiest days of the conflict.",
+      "date": "December 12, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold",
+      "related": [],
+      "image": "https://images.pexels.com/photos/11849382/pexels-photo-11849382.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A Ukrainian flag flies beside a damaged building. The holiday ceasefires agreed on Friday would be the first nationwide pauses in fighting since the spring. Photo: Serhii Bondarchuk / Pexels",
+      "reviewed": true,
+      "words": 954
+    },
     {
       "slug": "serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade",
       "sections": [
@@ -4130,6 +4147,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 12, 16:44",
+      "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
+      "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
+    },
+    {
       "time": "Dec 12, 12:43",
       "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
       "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
@@ -4173,11 +4195,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 10, 12:46",
       "text": "Government shutdown looms as Senate fails to advance funding bill",
       "link": "articles/government-shutdown-looms-as-senate-fails-to-advance-funding-bill.html"
-    },
-    {
-      "time": "Dec 10, 08:50",
-      "text": "Israel's Knesset votes today on Eisenkot government that would end Netanyahu era",
-      "link": "articles/israels-knesset-votes-today-on-eisenkot-government-that-would-end-netanyahu-era.html"
     }
   ],
   "liveUpdates": [
