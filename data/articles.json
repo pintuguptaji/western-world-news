@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "slug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage",
+      "headline": "31.5 million Nutribullet blenders recalled: check your cup for damage",
+      "dek": "Capital Brands is recalling about 31.5 million Nutribullet 600 and 900 series personal blenders in the US and nearly 783,000 in Canada after hundreds of burn and cut injuries. Here is how to check yours and claim a free replacement cup.",
+      "date": "December 14, 2026",
+      "body": [
+        "If there is a Nutribullet personal blender on your kitchen counter, check the rim of its cup before you use it again. Capital Brands is recalling about 31.5 million Nutribullet 600 and 900 series blenders in the United States, and nearly 783,000 more in Canada, because a damaged cup can blow apart while blending, burning and cutting the person holding it.",
+        "The US Consumer Product Safety Commission announced the recall on December 10. It covers every Nutribullet 600 and 900 series personal blender, in all colors, sold between March 2012 and November 2026 at Walmart, Target, The Home Depot, Best Buy, Macy's, QVC, Sam's Club and BJ's Wholesale Club, as well as online through Amazon and the company's own website. The blenders sold for between $65 and $120.",
+        "The problem is the cup, not the motor. When the rim of the blending cup is damaged, with visible indentations or notches along the edge, pressurized contents can escape during blending and force the cup and blade assembly apart without warning. The commission says that poses burn and laceration hazards.",
+        "This is not a theoretical risk. Capital Brands has received more than 1,350 reports of incidents involving the blenders since 2012, including more than 330 that caused cuts or burns to people's hands, arms, faces and bodies. Many of the burns were first- or second-degree. In Canada, Health Canada says the company had received five incident reports by December 9, and all five involved injuries.",
+        "Checking yours takes a minute. Turn the blender base over: if \"600W\" or \"900W\" is embossed on the underside and \"Nutribullet\" is printed on the front, it is one of the recalled series. Then look closely around the rim of every cup you use with it for dents or notches. If you find any damage, stop using that cup straight away.",
+        "[[IMAGE: https://images.pexels.com/photos/8845077/pexels-photo-8845077.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A woman blending a smoothie at home. Owners are being told to inspect the rim of every Nutribullet 600 and 900 series cup for dents or notches. Photo: Yaroslav Shuraev / Pexels]]",
+        "Owners with a damaged cup can get a free replacement. Photograph the damage, register on the company's recall website, 600-900w-blenderrecall.expertinquiry.com, and upload the photo. The company says not to throw the damaged cup away until the photo has been approved, and there is no need to return the blender itself to the store. Everyone who registers also receives updated instructions and a warning sticker: blend only in one-minute bursts, and never blend hot or carbonated ingredients.",
+        "The recall is a joint action with Health Canada, which counts about 782,914 of the blenders sold in Canada between January 2016 and November 2026. The fix there is the same: inspect the cup, and claim a free replacement if the rim is damaged. Health Canada is also asking anyone hurt by the product to report it through its Consumer Product Incident Report Form.",
+        "Capital Brands, the Los Angeles company behind Nutribullet, said it is working with regulators in both countries and urged customers to inspect their cups and immediately stop using any cup showing visible damage along the rim. In a statement, the company said its \"immediate focus is ensuring affected consumers receive the information and support they need.\"",
+        "With more than 32 million units sold across the two countries over 14 years, this is one of the largest kitchen-appliance recalls in recent memory. Because the blenders were sold for so long, many owners will have no receipt and may not remember where they bought theirs. None of that matters for the remedy: the free cup depends only on the photo of the damage, a small relief for households already watching every dollar with [[LINK: us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot | US inflation still running at 3.7%]]. Owners with questions can call Capital Brands on 866-204-6110, Monday to Friday, 8 a.m. to 5 p.m. Eastern, or email CapitalBrands5077@sedgwick.com.",
+        "For now, the advice from both regulators is simple: check the rim before your next smoothie. If it is damaged, stop, take the photo, and claim the free cup.",
+        "Sources: US Consumer Product Safety Commission; Health Canada; USA Today; People."
+      ],
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/10/nutribullet-blender-recall-december-2026/93177975007/",
+      "image": "https://images.pexels.com/photos/8845109/pexels-photo-8845109.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A person blending a fresh fruit smoothie at home. About 31.5 million Nutribullet 600 and 900 series blenders are being recalled in the US. Photo: Yaroslav Shuraev / Pexels",
+      "related": [],
+      "section": "us",
+      "sections": [
+        "us"
+      ],
+      "auto": false
+    },
+    {
       "auto": false,
       "body": [
         "Donald Trump has played down reports that the United States is about to take military action against Cuba, saying Washington is \"not thinking about that quite yet\" — but he warned that \"something will probably happen with Cuba over the not too distant future.\" The US president spoke to reporters on the tarmac at West Palm Beach airport in Florida on Saturday, a day after two American news outlets reported that his administration had offered Cuba's leaders exile in Turkiye and was weighing an incursion before the end of the year.",
@@ -6845,6 +6875,11 @@
   ],
   "justIn": [
     {
+      "time": "14 Dec, 01:29",
+      "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
+      "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
+    },
+    {
       "time": "13 Dec, 16:44",
       "text": "Trump plays down Cuba military action but warns something will probably happen",
       "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
@@ -6888,11 +6923,6 @@
       "time": "10 Dec, 20:47",
       "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
       "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
-    },
-    {
-      "time": "10 Dec, 17:06",
-      "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
-      "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
     }
   ],
   "liveUpdates": [
@@ -6954,9 +6984,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen",
+  "heroSlug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage",
   "breaking": {
-    "text": "Trump plays down Cuba military action but warns something will probably happen",
-    "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
+    "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
+    "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
   }
 }

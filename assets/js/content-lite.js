@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen"
+    "heroSlug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage"
   },
   "breaking": {
-    "text": "Trump plays down Cuba military action but warns something will probably happen",
-    "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
+    "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
+    "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
   },
   "articles": [
+    {
+      "slug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "31.5 million Nutribullet blenders recalled: check your cup for damage",
+      "dek": "Capital Brands is recalling about 31.5 million Nutribullet 600 and 900 series personal blenders in the US and nearly 783,000 in Canada after hundreds of burn and cut injuries. Here is how to check yours and claim a free replacement cup.",
+      "date": "December 14, 2026",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/money/consumer-protection/recalls-alerts/2026/12/10/nutribullet-blender-recall-december-2026/93177975007/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/8845109/pexels-photo-8845109.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A person blending a fresh fruit smoothie at home. About 31.5 million Nutribullet 600 and 900 series blenders are being recalled in the US. Photo: Yaroslav Shuraev / Pexels",
+      "reviewed": true,
+      "words": 682
+    },
     {
       "slug": "trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen",
       "sections": [
@@ -4181,6 +4198,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 14, 01:29",
+      "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
+      "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
+    },
+    {
       "time": "Dec 13, 16:44",
       "text": "Trump plays down Cuba military action but warns something will probably happen",
       "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
@@ -4224,11 +4246,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 10, 20:47",
       "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
       "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
-    },
-    {
-      "time": "Dec 10, 17:06",
-      "text": "US inflation eases to 3.7% in November as gas prices fall, core inflation stays hot",
-      "link": "articles/us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot.html"
     }
   ],
   "liveUpdates": [
