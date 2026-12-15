@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage"
+    "heroSlug": "uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16"
   },
   "breaking": {
-    "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
-    "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
+    "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
+    "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
   },
   "articles": [
+    {
+      "slug": "uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16",
+      "sections": [
+        "war-conflict",
+        "europe"
+      ],
+      "section": "war-conflict",
+      "headline": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
+      "dek": "Britain says Russia's FSB Center 16 almost certainly carried out a June cyberattack on the UK energy sector, the first known Russian state attack of its kind on Britain. The impact was limited and supply was never threatened, Downing Street says, as Moscow calls the accusation groundless.",
+      "date": "December 14, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+      "body": [
+        "Britain has accused Russia of carrying out a cyberattack on its energy sector this summer, the first time London has directly blamed Moscow for targeting the infrastructure that keeps the lights on in British homes. Prime Minister Andy Burnham said on Monday that the attack, in June, was almost certainly the work of Russia's Federal Security Service, the FSB, and his government sanctioned the unit it holds responsible.",
+        "Downing Street said the FSB \"almost certainly carried out an offensive cyberattack against a target in Britain's energy sector\" and called it \"the first known of its kind by the Russian state against the UK\". Officials gave no details of which system was hit, but said the impact was limited and at no point threatened Britain's energy supply. For households watching the announcement, that is the reassuring part: the government says the power stayed on, and was never at risk of going off.",
+        "The unit named is FSB Center 16, the service's arm dedicated to electronic communications and technical penetration, in plain terms, breaking into other people's networks. London added Center 16 to its cyber sanctions regime on Monday. The government also said it acted immediately after the June attack to brief energy sector chief executives on what they need to do to protect their systems, a sign of how seriously ministers took an intrusion they kept quiet for six months.",
+        "[[IMAGE: https://images.pexels.com/photos/5483248/pexels-photo-5483248.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A laptop displaying cybersecurity text. Britain says FSB Center 16, a unit dedicated to breaking into networks, was almost certainly behind the June attack. Photo: cottonbro studio / Pexels]]",
+        "\"Russian aggression doesn't stop at Ukraine's borders. This cyber-attack on our energy sector shows the lengths the Kremlin is willing to go to,\" Burnham said. \"We will not tolerate state-backed attacks on our critical infrastructure or on our allies.\" He made the announcement while traveling to Miami for the [[LINK: g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club | G20 summit]], where Russian President Vladimir Putin has been invited to join remotely. Burnham has said that if Putin dials in, he will stay in the room and \"unequivocally call out Russia's illegal invasion of Ukraine\" and demand an immediate ceasefire, rather than walk out.",
+        "Moscow rejected the accusation outright. The Kremlin called the allegations groundless, and spokesman Dmitry Peskov told reporters they were \"utterly baseless accusations with no foundation in fact\". That denial follows the pattern of every previous Western attribution of Russian cyber operations, which Moscow has never accepted.",
+        "Britain says Center 16 has form. Downing Street said the same unit was likely behind a cyberattack in December 2025 on Poland's energy system, which the UK and the European Union blamed on Russia earlier this year. The Kyiv Independent noted that Washington warned about Center 16 in August 2025, saying the unit had collected configuration files for thousands of networking devices linked to US critical infrastructure, the kind of mapping an attacker does before deciding where a future strike would hurt most. London has blamed Russian intelligence for cyber campaigns before, including a May 2025 operation against logistics and technology organisations supporting Ukraine.",
+        "The announcement lands alongside a stark warning from Britain's military chief. Air Chief Marshal Richard Knighton, the Chief of the Defense Staff, was due to say on Monday evening that Putin will \"probably undertake increasingly assertive 'sub-threshold' activity against NATO states as he seeks to weaken and divide us\", action deliberately kept below the level that would trigger a military response. A newly declassified assessment by the UK's Joint Intelligence Committee reaches a similar conclusion: Russia does not want war with the West, but is likely to intensify hybrid attacks in Europe in 2027. It is the latest chapter in [[LINK: russias-hybrid-war-on-europe-evolving-but-failing-iiss | Russia's hybrid war on Europe]], a campaign officials say spans cyberattacks, sabotage, arson, information manipulation and targeted lethal operations against countries backing Ukraine.",
+        "For ordinary readers, the practical question is whether an attack like June's could one day mean blackouts. On the evidence ministers have released, not this time: the impact was limited, supply was never threatened, and energy bosses were briefed on hardening their defenses. But the decision to name Center 16 publicly, and to sanction it, is itself the message, London wants Moscow, and British voters, to know it can trace these intrusions and is willing to say so. Last week the government urged businesses to rapidly bolster their cyber defenses, with security minister Dan Jarvis calling it a moment of \"national reckoning\" on cybersecurity as artificial intelligence exposes new weaknesses in online systems.",
+        "What happens next will play out partly in Miami. Burnham arrives at the G20 having accused Putin's security service of attacking Britain's energy sector, while President Donald Trump has been pressing for a [[LINK: trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed | Ukraine holiday ceasefire]] and urging leaders to treat Putin with respect. Whether the Russian president joins by video, and what Burnham says to him if he does, will test how far that tension goes. At home, the harder test is quieter: whether the defenses briefed to energy chiefs in June are strong enough that the next attempt, which Britain's own intelligence assessment expects, also fails to threaten supply.",
+        "Sources: Al Jazeera; Channel NewsAsia (AFP); Kyiv Independent."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/2802106/pexels-photo-2802106.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A high-voltage transmission tower and power lines against a cloudy sky. Britain says a June cyberattack on its energy sector never threatened supply. Photo: H&CO / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage",
       "sections": [
@@ -6715,6 +6745,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 14, 16:42",
+      "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
+      "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
+    },
+    {
       "time": "Dec 14, 01:29",
       "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
       "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
@@ -6758,11 +6793,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 11, 08:49",
       "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
       "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
-    },
-    {
-      "time": "Dec 10, 20:47",
-      "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
-      "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
     }
   ],
   "liveUpdates": [

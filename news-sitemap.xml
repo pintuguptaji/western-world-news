@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14</news:publication_date>
+      <news:title>UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://westernworldnews.com/articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14</news:publication_date>
+      <news:title>31.5 million Nutribullet blenders recalled: check your cup for damage</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html</loc>
     <news:news>
       <news:publication>
@@ -54,50 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-12</news:publication_date>
       <news:title>Gadi Eisenkot becomes Israel&#x27;s prime minister as Netanyahu era ends</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline</news:title>
     </news:news>
   </url>
 </urlset>

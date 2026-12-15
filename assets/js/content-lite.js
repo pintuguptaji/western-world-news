@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage"
+    "heroSlug": "uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16"
   },
   "breaking": {
-    "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
-    "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
+    "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
+    "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
   },
   "articles": [
+    {
+      "slug": "uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16",
+      "sections": [
+        "war-conflict",
+        "europe"
+      ],
+      "section": "war-conflict",
+      "headline": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
+      "dek": "Britain says Russia's FSB Center 16 almost certainly carried out a June cyberattack on the UK energy sector, the first known Russian state attack of its kind on Britain. The impact was limited and supply was never threatened, Downing Street says, as Moscow calls the accusation groundless.",
+      "date": "December 14, 2026",
+      "source": "Al Jazeera",
+      "source_url": "https://www.aljazeera.com/amp/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector",
+      "related": [],
+      "image": "https://images.pexels.com/photos/2802106/pexels-photo-2802106.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A high-voltage transmission tower and power lines against a cloudy sky. Britain says a June cyberattack on its energy sector never threatened supply. Photo: H&CO / Pexels",
+      "reviewed": true,
+      "words": 861
+    },
     {
       "slug": "31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage",
       "sections": [
@@ -4198,6 +4216,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 14, 16:42",
+      "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
+      "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
+    },
+    {
       "time": "Dec 14, 01:29",
       "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
       "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
@@ -4241,11 +4264,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 11, 08:49",
       "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
       "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
-    },
-    {
-      "time": "Dec 10, 20:47",
-      "text": "AI attacks hit unemployment systems in 17 US states as seven take benefit portals offline",
-      "link": "articles/ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline.html"
     }
   ],
   "liveUpdates": [
