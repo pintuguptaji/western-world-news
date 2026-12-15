@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15</news:publication_date>
+      <news:title>Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html</loc>
     <news:news>
       <news:publication>
@@ -43,39 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-13</news:publication_date>
       <news:title>G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>Gadi Eisenkot becomes Israel&#x27;s prime minister as Netanyahu era ends</news:title>
     </news:news>
   </url>
 </urlset>

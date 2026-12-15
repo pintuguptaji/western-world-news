@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16"
+    "heroSlug": "trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced"
   },
   "breaking": {
-    "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
-    "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
+    "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
+    "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
   },
   "articles": [
+    {
+      "slug": "trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced",
+      "sections": [
+        "business-finance",
+        "politics"
+      ],
+      "section": "business-finance",
+      "headline": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
+      "dek": "Trump and Modi signed an interim trade deal at the G20 that Trump values at more than $500 billion, with India set to buy $500 billion of US goods over five years. But the final tariff rate on Indian goods was not announced, exporters are counting on 17%.",
+      "date": "December 15, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/india/india-says-us-trade-deal-will-benefit-textiles-drugs-farm-exports-2026-12-15/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/28438218/pexels-photo-28438218.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Stacked shipping containers on a cargo ship at sea. Trump says the interim trade deal with India is worth more than $500 billion. Photo: Simon R. Minshall / Pexels",
+      "reviewed": true,
+      "words": 846
+    },
     {
       "slug": "uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16",
       "sections": [
@@ -4216,6 +4234,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 15, 08:53",
+      "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
+      "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
+    },
+    {
       "time": "Dec 14, 16:42",
       "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
       "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
@@ -4259,11 +4282,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 11, 12:46",
       "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
       "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
-    },
-    {
-      "time": "Dec 11, 08:49",
-      "text": "Why is the stock market down today? Dow drops 1,586 points as gold, silver and Bitcoin plunge too",
-      "link": "articles/why-is-the-stock-market-down-today-dow-drops-1586-points-as-gold-silver-and-bitcoin-plunge-too.html"
     }
   ],
   "liveUpdates": [
