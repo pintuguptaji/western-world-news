@@ -322,6 +322,28 @@
       }).join("");
     }
 
+    // Latest News sidebar (article pages): true latest, minus this page.
+    var sideLatest = $("#latest-sidebar-list");
+    if (sideLatest) {
+      var ex = sideLatest.getAttribute("data-exclude") || "";
+      var rows = store.articles.filter(function (a) { return a.slug !== ex; }).slice(0, 5);
+      if (rows.length) {
+        sideLatest.innerHTML = rows.map(function (a) {
+          return '<li><a href="' + articleUrl(a.slug) + '">' + esc(a.headline) + "</a>" +
+            "<small>" + esc(sectionLabel(a.section)) + " &middot; " + esc(a.date) + "</small></li>";
+        }).join("");
+      }
+    }
+
+    // Popular Categories counts.
+    $all("[data-cat-count]").forEach(function (el) {
+      var key = el.getAttribute("data-cat-count");
+      var n = store.articles.filter(function (a) {
+        return (a.sections || [a.section]).indexOf(key) !== -1;
+      }).length;
+      if (n) el.textContent = n + (n === 1 ? " story" : " stories");
+    });
+
     // Live blog.
     var live = $("#live-updates");
     if (live) {

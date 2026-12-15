@@ -1109,18 +1109,17 @@ def _related_slugs(s, limit=3):
     for r in (s.get("related") or []):
         if r in BY_SLUG and r != s["slug"] and r not in out:
             out.append(r)
+    # Fill deterministically (same-section neighbours in slug order) so a
+    # new article does not rewrite the related list of every older page.
     if len(out) < limit:
-        for x in STORIES:
+        pool = sorted(x["slug"] for x in STORIES
+                      if x["section"] == s["section"] and x["slug"] != s["slug"])
+        start = next((i for i, slug in enumerate(pool) if slug > s["slug"]), 0)
+        for slug in pool[start:] + pool[:start]:
             if len(out) >= limit:
                 break
-            if x["slug"] != s["slug"] and x["section"] == s["section"] and x["slug"] not in out:
-                out.append(x["slug"])
-    if len(out) < limit:
-        for x in STORIES:
-            if len(out) >= limit:
-                break
-            if x["slug"] != s["slug"] and x.get("source") == s.get("source") and x["slug"] not in out:
-                out.append(x["slug"])
+            if slug not in out:
+                out.append(slug)
     return out[:limit]
 
 
@@ -1166,12 +1165,10 @@ def mini_list_html(stories, prefix=""):
 
 
 def trending_html(prefix="", limit=10):
+    # Stable server render: only the fixed MOST_READ list. The browser
+    # script tops this up to 10 from data/articles.json, so publishing a
+    # new article no longer rewrites the sidebar of every existing page.
     slugs = [s for s in MOST_READ if s in BY_SLUG]
-    for s in STORIES:
-        if len(slugs) >= limit:
-            break
-        if s["slug"] not in slugs:
-            slugs.append(s["slug"])
     items = "".join(
         f'<li><div><a href="{prefix}articles/{s["slug"]}.html">{s["headline"]}</a>'
         f'<small>{SECTIONS[s["section"]]} &middot; {s["date"]}</small></div></li>'
@@ -1184,13 +1181,9 @@ def trending_html(prefix="", limit=10):
 
 
 def latest_sidebar_html(prefix="", exclude_slug="", limit=5):
-    items = []
-    for s in STORIES:
-        if s["slug"] == exclude_slug:
-            continue
-        items.append(s)
-        if len(items) >= limit:
-            break
+    # Stable server render (fixed MOST_READ fallback); the browser script
+    # replaces this with the true latest stories from data/articles.json.
+    items = [BY_SLUG[slug] for slug in MOST_READ if slug in BY_SLUG][:limit]
     rows = "".join(
         f'<li><a href="{prefix}articles/{s["slug"]}.html">{s["headline"]}</a>'
         f'<small>{SECTIONS[s["section"]]} &middot; {s["date"]}</small></li>'
@@ -1198,7 +1191,7 @@ def latest_sidebar_html(prefix="", exclude_slug="", limit=5):
     )
     return f"""<aside class="sidebar-block" aria-label="Latest news">
 <h2>Latest News</h2>
-<ul class="side-list">{rows}</ul>
+<ul class="side-list" id="latest-sidebar-list" data-exclude="{exclude_slug}">{rows}</ul>
 </aside>"""
 
 
@@ -1209,7 +1202,7 @@ def categories_sidebar_html(prefix=""):
         n = len(stories_for(key))
         if n:
             rows += (f'<li><a href="{prefix}{key}.html">{SECTIONS[key]}</a>'
-                     f'<span>{n} {("story" if n == 1 else "stories")}</span></li>')
+                     f'<span data-cat-count="{key}"></span></li>')
     return f"""<aside class="sidebar-block" aria-label="Popular categories">
 <h2>Popular Categories</h2>
 <ul class="cat-list">{rows}</ul>
@@ -2270,6 +2263,28 @@ MAIN_JS = """// Western World News: front-end behavior (v4 redesign).
           "<small>" + esc(sectionLabel(a.section)) + " &middot; " + esc(a.date) + "</small></div></li>";
       }).join("");
     }
+
+    // Latest News sidebar (article pages): true latest, minus this page.
+    var sideLatest = $("#latest-sidebar-list");
+    if (sideLatest) {
+      var ex = sideLatest.getAttribute("data-exclude") || "";
+      var rows = store.articles.filter(function (a) { return a.slug !== ex; }).slice(0, 5);
+      if (rows.length) {
+        sideLatest.innerHTML = rows.map(function (a) {
+          return '<li><a href="' + articleUrl(a.slug) + '">' + esc(a.headline) + "</a>" +
+            "<small>" + esc(sectionLabel(a.section)) + " &middot; " + esc(a.date) + "</small></li>";
+        }).join("");
+      }
+    }
+
+    // Popular Categories counts.
+    $all("[data-cat-count]").forEach(function (el) {
+      var key = el.getAttribute("data-cat-count");
+      var n = store.articles.filter(function (a) {
+        return (a.sections || [a.section]).indexOf(key) !== -1;
+      }).length;
+      if (n) el.textContent = n + (n === 1 ? " story" : " stories");
+    });
 
     // Live blog.
     var live = $("#live-updates");
