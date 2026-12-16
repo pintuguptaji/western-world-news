@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "slug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it",
+      "headline": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
+      "dek": "Galleri is the first FDA-approved multi-cancer blood test, for adults 50 and over with a prescription. The price falls to $799, but experts warn it has not yet been shown to help people live longer and must not replace routine screening.",
+      "date": "December 16, 2026",
+      "body": [
+        "The US Food and Drug Administration has approved a blood test that looks for signs of more than 50 cancers in a single draw, the first multi-cancer detection test to win the agency's approval. The test, called Galleri and made by the California company Grail, is intended for adults aged 50 and older who are not already being evaluated for suspected cancer. It needs a prescription, and the FDA is clear that it is meant to sit alongside routine screening, not replace it.",
+        "Grail marked the decision on Tuesday by cutting the self-pay price from $949 to $799. Galleri has been available by prescription since 2021 under rules for laboratory-developed tests, so approval does not make it brand new. What changes is its status: it can now be marketed as FDA-approved, which could pave the way for insurance coverage, although nobody can yet say when, or whether, that will happen. For now, most people will still pay out of pocket.",
+        "[[IMAGE: https://mmx.prnewswire.com/media/MS2052943/GrailBio-Galleri-2026-FDA-MCD-14.jpg?id=OA3128675 | The Galleri test kit. A single blood draw is screened for DNA fragments shed by cancer cells. Photo: GRAIL / PR Newswire]]",
+        "How it works is the part that has drawn so much attention. Cancers shed tiny fragments of DNA into the bloodstream, carrying chemical patterns, known as methylation, that differ from healthy DNA. Galleri reads those patterns, flags a shared cancer signal, then predicts the tissue or organ where it most likely began, so doctors know where to look next. Grail says it can screen for a signal from about 100 cancer types and subtypes, including pancreatic, ovarian and stomach cancers, many with no recommended screening test at all. In the United States, guideline screening exists for only a handful of cancers, so most are found after symptoms appear.",
+        "The evidence comes mainly from two large studies. PATHFINDER 2 enrolled about 35,000 adults in the United States and Canada. Galleri's sensitivity over 12 months was 35%, meaning it picked up about a third of cancers diagnosed in the year after testing, while its false-positive rate was low at 0.15%. When it flagged a signal, 77% of those people had cancer, and it predicted the origin accurately 94.3% of the time, according to Grail. Among cancers it detected, 49% were stages I or II and 69% stages I to III; 82% of that earlier-stage group received treatment intended to cure them.",
+        "The second study, the NHS-Galleri trial in Britain, enrolled more than 140,000 adults and is where the argument starts. Sensitivity was 31.6% with a false-positive rate of 0.26%, but people screened for three years were about as likely to be diagnosed with late-stage cancer in the following year as people with no Galleri screening. The labelling puts the limit plainly: Galleri did not detect a signal for two out of three cancers across all types. Grail points to signs repeat screening may have reduced the most advanced diagnoses, but that needs follow-up. Britain's NHS is already under severe winter pressure, as [[LINK: nhs-boss-warns-of-horrible-spike-in-flu-as-hospital | hospital admissions surge]], so any screening programme there would face hard cost questions.",
+        "That mixed record is why the FDA's own advisers were split. The advisory committee voted 6-4 that Galleri was effective, and separately 7-2, with one abstention, that its benefits outweigh its risks, while acknowledging there is no proof it reduces deaths from cancer. Stanford oncologist Maximilian Diehn told Science News that Grail has not shown the test helps patients live longer, adding: \"That's really what's needed for an advance in a screening test.\" The FDA itself avoided calling Galleri an \"early\" detection test in its approval language, referring only to a test that can spot multiple cancers. Even so, Michelle Tarver, director of the FDA's Center for Devices and Radiological Health, called the approval \"a landmark moment for cancer screening\" that may help patients and doctors make more informed decisions.",
+        "For anyone over 50 wondering whether to ask for it, doctors stress two cautions. First, a negative result does not rule out cancer, and skipping a mammogram, Pap smear or bowel screening because Galleri came back clear is exactly what specialists fear. Carmen Guerra of the University of Pennsylvania told Science News that FDA approval is not the same as a doctor's recommendation, and no cancer society has put Galleri into screening guidelines. Second, a positive result is not a diagnosis: it starts scans and possibly biopsies, and false positives are more common over 80, at about 10 in 1,000 people compared with about 1 in 1,000 for ages 50 to 79. The test also has limited ability to detect thyroid, brain and skin cancers, and the benefits and risks of repeated annual screening are not yet established.",
+        "None of that makes the approval unimportant. A single blood draw that can flag cancers with no existing screening, and point doctors to where to look, is a genuine step, and the technology is likely to improve. It sits in a wider shift where [[LINK: ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline | AI-driven systems]] are already reshaping public services, for better and worse. But at $799 out of pocket, with no proof yet that it saves lives, Galleri is an additional signal for people who understand its limits, not an all-clear. The question to take to your own doctor is simple: given my age and risk, what would a positive or negative result actually change?",
+        "Sources: Science News, Medscape Medical News and Grail's announcement of the FDA approval, all published 15 December 2026. Consumer safety coverage on this site has also followed [[LINK: 31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage | the Nutribullet blender recall]] affecting millions of US households."
+      ],
+      "source": "Science News",
+      "source_url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+      "image": "https://images.pexels.com/photos/4173239/pexels-photo-4173239.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A doctor reads clinical records in a hospital. Galleri is intended for adults aged 50 and older, with a prescription, alongside routine cancer screening. Photo: Gustavo Fring / Pexels",
+      "related": [],
+      "section": "us",
+      "sections": [
+        "us",
+        "world"
+      ],
+      "reviewed": true,
+      "auto": false
+    },
+    {
       "slug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe",
       "headline": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
       "dek": "Hackers may have accessed names, home addresses, emails and phone numbers from Sainsbury's Food to Order website days before Christmas. Passwords, Nectar details and card numbers were not taken, and orders will go ahead - here is what to watch for now.",
@@ -6996,6 +7026,11 @@
   ],
   "justIn": [
     {
+      "time": "16 Dec, 08:43",
+      "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
+      "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
+    },
+    {
       "time": "15 Dec, 20:44",
       "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
       "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
@@ -7039,11 +7074,6 @@
       "time": "12 Dec, 12:43",
       "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
       "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
-    },
-    {
-      "time": "12 Dec, 08:44",
-      "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
-      "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
     }
   ],
   "liveUpdates": [
@@ -7105,9 +7135,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe",
+  "heroSlug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it",
   "breaking": {
-    "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
-    "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
+    "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
+    "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
   }
 }

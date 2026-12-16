@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe"
+    "heroSlug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it"
   },
   "breaking": {
-    "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
-    "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
+    "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
+    "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
   },
   "articles": [
+    {
+      "slug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it",
+      "sections": [
+        "us",
+        "world"
+      ],
+      "section": "us",
+      "headline": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
+      "dek": "Galleri is the first FDA-approved multi-cancer blood test, for adults 50 and over with a prescription. The price falls to $799, but experts warn it has not yet been shown to help people live longer and must not replace routine screening.",
+      "date": "December 16, 2026",
+      "source": "Science News",
+      "source_url": "https://www.sciencenews.org/article/fda-galleri-multicancer-detection-blood-test",
+      "related": [],
+      "image": "https://images.pexels.com/photos/4173239/pexels-photo-4173239.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A doctor reads clinical records in a hospital. Galleri is intended for adults aged 50 and older, with a prescription, alongside routine cancer screening. Photo: Gustavo Fring / Pexels",
+      "reviewed": true,
+      "words": 928
+    },
     {
       "slug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe",
       "sections": [
@@ -4270,6 +4288,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 16, 08:43",
+      "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
+      "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
+    },
+    {
       "time": "Dec 15, 20:44",
       "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
       "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
@@ -4313,11 +4336,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 12, 12:43",
       "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
       "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
-    },
-    {
-      "time": "Dec 12, 08:44",
-      "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
-      "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
     }
   ],
   "liveUpdates": [
