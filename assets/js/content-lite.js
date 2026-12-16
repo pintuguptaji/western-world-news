@@ -9,13 +9,49 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced"
+    "heroSlug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe"
   },
   "breaking": {
-    "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
-    "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
+    "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
+    "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
   },
   "articles": [
+    {
+      "slug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe",
+      "sections": [
+        "europe",
+        "business-finance"
+      ],
+      "section": "europe",
+      "headline": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
+      "dek": "Hackers may have accessed names, home addresses, emails and phone numbers from Sainsbury's Food to Order website days before Christmas. Passwords, Nectar details and card numbers were not taken, and orders will go ahead - here is what to watch for now.",
+      "date": "December 15, 2026",
+      "source": "Computer Weekly",
+      "source_url": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
+      "related": [],
+      "image": "https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A shopping cart in a supermarket. Sainsbury's says Christmas Food to Order orders will go ahead as planned despite the cyber attack. Photo: Christian Naccarato / Pexels",
+      "reviewed": true,
+      "words": 929
+    },
+    {
+      "slug": "car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
+      "dek": "The FCA has scrapped its £9.1 billion car finance compensation scheme after finding further errors in its data. Drivers owed an average of £829 must now claim from their lender, here is exactly what to do, and what not to pay for.",
+      "date": "December 15, 2026",
+      "source": "Financial Conduct Authority",
+      "source_url": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
+      "related": [],
+      "image": "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A customer is handed a contract to sign. The FCA has dropped its car finance compensation scheme, so drivers must now claim from their lender. Photo: Andrea Piacquadio / Pexels",
+      "reviewed": true,
+      "words": 933
+    },
     {
       "slug": "trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced",
       "sections": [
@@ -4234,6 +4270,16 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 15, 20:44",
+      "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
+      "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
+    },
+    {
+      "time": "Dec 15, 12:45",
+      "text": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
+      "link": "articles/car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829.html"
+    },
+    {
       "time": "Dec 15, 08:53",
       "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
       "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
@@ -4272,16 +4318,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 12, 08:44",
       "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
       "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
-    },
-    {
-      "time": "Dec 11, 20:42",
-      "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
-      "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
-    },
-    {
-      "time": "Dec 11, 12:46",
-      "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
-      "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
     }
   ],
   "liveUpdates": [

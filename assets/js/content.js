@@ -9,13 +9,72 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced"
+    "heroSlug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe"
   },
   "breaking": {
-    "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
-    "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
+    "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
+    "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
   },
   "articles": [
+    {
+      "slug": "sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe",
+      "sections": [
+        "europe",
+        "business-finance"
+      ],
+      "section": "europe",
+      "headline": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
+      "dek": "Hackers may have accessed names, home addresses, emails and phone numbers from Sainsbury's Food to Order website days before Christmas. Passwords, Nectar details and card numbers were not taken, and orders will go ahead - here is what to watch for now.",
+      "date": "December 15, 2026",
+      "source": "Computer Weekly",
+      "source_url": "https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos",
+      "body": [
+        "Sainsbury's has warned customers that hackers may have accessed their personal details in a cyber attack on its Food to Order website, the service many shoppers use to pre-order Christmas food. The warning came on Tuesday, just a day before the supermarket's Christmas order deadline, and with just over a week to go until Christmas Day. The good news for anyone waiting on a turkey or a party platter is that Sainsbury's says orders have not been disrupted and will go ahead as planned.",
+        "The UK's second-largest supermarket said the details that may have been accessed are customers' names, email addresses, home addresses and telephone numbers. It said passwords, Nectar loyalty details and payment card numbers were not compromised. On the company's account, attackers did not get card numbers, but may have got exactly the contact details scammers use to impersonate a trusted brand.",
+        "\"We are contacting you to make you aware of a data security incident involving our food-to-order website, where an unauthorised third party may have accessed some of your personal information,\" Mark Given, Sainsbury's chief technology, marketing and data officer, told customers in an email. \"We acted quickly to contain and resolve the incident, and our food-to-order website is secure.\" He added: \"Your order will go ahead as planned, and you can continue to use our food-to-order service as normal.\"",
+        "[[IMAGE: https://images.pexels.com/photos/6801874/pexels-photo-6801874.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: A person checks their smartphone. Sainsbury's says it will never ask for account credentials or payment information by email, phone or text. Photo: Hanna Pad / Pexels]]",
+        "The attack is understood to have taken place towards the end of last week and was confined to the Food to Order website, which operates separately from the main shop. Sainsbury's said its main grocery website, its app and its other online services, including Argos, were unaffected, and that its stores are open as usual. Computer Weekly reported that the breach is understood to affect a small subset of Food to Order customers, who have been contacted by email. Sainsbury's has not said how many people are affected, who was responsible, or how the attackers got in, and there is no firm indication linking the incident to ransomware or to the other attacks hitting UK businesses this month.",
+        "The timing could hardly be worse for shoppers. Customers have until midnight on December 16 to place Christmas food orders for collection between December 22 and 24, so the disclosure landed at the busiest point of the supermarket's year. That is also, security specialists say, precisely the point. \"What stands out in the Sainsbury's incident is where it happened: a separate, seasonal ordering site, not the main shop,\" said Neena Sharma of the cyber security firm Filigran. \"Systems that come alive for Christmas, often run by partners or set up for a few weeks, are exactly the edges attackers look for.\"",
+        "Sainsbury's is the latest in a run of British companies hit in the run-up to Christmas. The fashion retailer New Look halted online sales through its website and app earlier this week while it investigated a cyber incident, and the investment platforms AJ Bell and Hargreaves Lansdown have also been attacked. Airlines including Ryanair, Jet2 and Virgin Atlantic were also hit through a third-party provider; Ryanair said 500,000 passengers' details were compromised. The British Retail Consortium has called an emergency cyber security briefing for members amid mounting concern about threats to gift card and loyalty schemes, and the National Cyber Security Center warned in November that Britain was facing an \"unprecedented rise in the number of cyber incidents\". The pattern echoes the [[LINK: uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16 | cyberattack on the UK energy sector]] that ministers blamed on Russia this week, and the [[LINK: ai-attacks-hit-unemployment-systems-in-17-us-states-as-seven-take-benefit-portals-offline | AI-driven attacks on US benefit systems]] reported earlier this month.",
+        "So what should customers do now? Sainsbury's says customers are not being asked to take any direct action, and it has stressed that it would never request personal details such as account credentials or payment information by email, phone or text. Any message claiming to be from Sainsbury's that asks for those things should be ignored and deleted. That warning is the heart of the risk: as McAfee's Vonny Gamot put it, incidents like this \"create opportunities for scammers to launch phishing campaigns and lookalike websites designed to steal more personal information and money\", and scammers commonly pose as legitimate organisations offering compensation after a breach.",
+        "A few sensible precautions are still worth taking. If you use the same password for Sainsbury's as for your email, change it, and turn on multi-factor authentication wherever it is offered. Keep an eye on bank and card statements over the next few weeks, even though card numbers were not taken, and be suspicious of any unexpected email, call or text that creates a sense of urgency about an order, a refund or a delivery slot. It is the same habit needed for the [[LINK: car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829 | car finance compensation changes]] this week: go to the company's own website yourself rather than following a link someone sent you.",
+        "For now, Christmas dinner is not the casualty here. Orders stand, the Food to Order site is back under the company's control, and the main shop was never touched. The unanswered questions are how many customers had their details accessed, whether that information was copied out, and who did it. Until Sainsbury's answers those, the safest assumption for anyone who got that email is simple: your order is fine, but treat any message that knows your name and address with suspicion.",
+        "Sources: Computer Weekly; Retail Gazette; The Times."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A shopping cart in a supermarket. Sainsbury's says Christmas Food to Order orders will go ahead as planned despite the cyber attack. Photo: Christian Naccarato / Pexels",
+      "reviewed": true
+    },
+    {
+      "slug": "car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
+      "dek": "The FCA has scrapped its £9.1 billion car finance compensation scheme after finding further errors in its data. Drivers owed an average of £829 must now claim from their lender, here is exactly what to do, and what not to pay for.",
+      "date": "December 15, 2026",
+      "source": "Financial Conduct Authority",
+      "source_url": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
+      "body": [
+        "Millions of British drivers who were expecting a single, automatic payout for mis-sold car finance will now have to claim for themselves. The Financial Conduct Authority (FCA) said on Tuesday that it is dropping its industry-wide motor finance compensation scheme, abandoning a plan that was due to pay an average of £829 on an estimated 12.1 million agreements. The money has not disappeared, but the route to it has changed completely, and for some drivers payment is likely to take longer.",
+        "The scheme, finalised in March, covered car finance agreements taken out between April 6 20November 07 and 1 2024 where the lender paid commission to the broker or dealer who arranged the deal. It was expected to return about £7.5 billion to consumers, within a total bill of about £9.1 billion once lenders' administrative costs were included. Instead of one national formula, claims will now go back to the ordinary complaints process: complain to your lender first, then to the Financial Ombudsman Service for free if you are unhappy with the answer.",
+        "\"We have decided it is no longer in the public interest to continue to defend\" the legal challenges to the scheme, the FCA said, adding that a new industry-wide scheme is \"very unlikely\". The regulator admitted last month that it had made errors in how some of the data used to calculate compensation was categorised. While preparing its court response, it then found, in its words, \"a further data categorisation inconsistency\". The FCA says the two errors together are unlikely to have had a significant impact, if any, on the average compensation drivers would have received, but it accepts they damaged its position in what it called heavily contested litigation.",
+        "[[IMAGE: https://images.pexels.com/photos/4969878/pexels-photo-4969878.jpeg?auto=compress&cs=tinysrgb&w=1200 | Illustrative photo: A woman driving her car. Drivers who financed a car between April 2007 and November 2024 may be owed compensation over commission they were not properly told about. Photo: Maria Orlova / Pexels]]",
+        "The collapse is the latest turn in a scandal that has run for years. The FCA first began reviewing the car finance market in 2017 and in January 2021 banned so-called discretionary commission arrangements, under which dealers could earn bigger commissions from lenders by selling finance packages with higher borrowing costs, in effect, the more interest the customer paid, the more the dealer could make. Three lenders, the motor finance arms of Volkswagen and Mercedes-Benz, and France's Credit Agricole, challenged it in court, while a consumer group challenged it from the other side, arguing it short-changed motorists. The case had been due to be heard at the Upper Tribunal in February; the FCA has now asked the court and the challengers to pause the litigation until February 16, 2027, when the hearing would have begun, to allow an orderly move to handling complaints without a scheme.",
+        "So what should drivers do now? If you have already complained about your car finance agreement, you do not need to complain again, keep your letters and reference numbers and wait for your lender to deal with the claim. If you have never complained and you took out finance in the period covered, you can complain to your lender directly, and doing so is free. Under the normal rules, the lender must respond within eight weeks. If you are unhappy with that response, the Financial Ombudsman Service will review the case for free, judging what is fair and reasonable in light of recent Supreme Court and High Court rulings on motor finance. The FCA warns against claims management firms, which can charge up to 36% of any compensation for work you can do yourself, a warning worth heeding at a time when household budgets are already being squeezed by [[LINK: uk-inflation-3-6-percent | rising prices]] and the [[LINK: bank-of-england-raises-rates | Bank of England's rate rises]].",
+        "Over the next month the FCA will also talk to lenders about lender-specific redress programmes to settle claims faster. It wants drivers under any such program to get at least what the dropped scheme would have paid, plus interest: 100% of commission in the most serious cases, and in less serious cases the lower of 90% of commission or the total cost of credit, adjusted for a reasonable cost of credit. So £829 is a useful average benchmark, but your figure depends on your agreement and commission.",
+        "For lenders, Tuesday's decision brings uncertainty rather than relief. Shares in Lloyds, which has set aside about £2 billion for compensation, fell 1.4%. The FCA itself estimated in June that the industry's bill could rise by more than £6 billion if the scheme were scrapped and lenders had to handle redress on their own, and warned claims could take three years to resolve that way. Volkswagen Financial Services, one of the challengers, welcomed the decision, saying any redress \"must be lawful, fair and properly targeted\". FCA chief Nikhil Rathi faces the Commons Treasury committee on Wednesday.",
+        "The practical message for drivers is simple, even if the saga behind it is not. The automatic scheme is gone, and a replacement is very unlikely. But the right to complain is untouched, the courts have already ruled that compensation is due in unfair cases, and the first step costs nothing. Dig out your finance agreement, check the dates and who the lender was, and complain to that lender if you have not already, the same consumer-protection fight now playing out over [[LINK: trump-vows-to-work-with-democrats-to-cap-credit-card-interest | credit card interest]] in the United States. Waiting quietly for a check that is no longer coming is the one option that guarantees you get nothing.",
+        "Sources: Financial Conduct Authority; Sky News; The Times."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A customer is handed a contract to sign. The FCA has dropped its car finance compensation scheme, so drivers must now claim from their lender. Photo: Andrea Piacquadio / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced",
       "sections": [
@@ -6774,6 +6833,16 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 15, 20:44",
+      "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
+      "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
+    },
+    {
+      "time": "Dec 15, 12:45",
+      "text": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
+      "link": "articles/car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829.html"
+    },
+    {
       "time": "Dec 15, 08:53",
       "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
       "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
@@ -6812,16 +6881,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 12, 08:44",
       "text": "Gadi Eisenkot becomes Israel's prime minister as Netanyahu era ends",
       "link": "articles/gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends.html"
-    },
-    {
-      "time": "Dec 11, 20:42",
-      "text": "Kuwait drone strike: 43 US troops wounded in Iranian attack, far more than the Army admitted",
-      "link": "articles/kuwait-drone-strike-43-us-troops-wounded-in-iranian-attack-far-more-than-army-admitted.html"
-    },
-    {
-      "time": "Dec 11, 12:46",
-      "text": "H-1B minimum wage increase: US raises salary benchmarks by up to 33% from February 2027",
-      "link": "articles/h-1b-minimum-wage-increase-us-raises-salary-benchmarks-from-february-2027.html"
     }
   ],
   "liveUpdates": [
