@@ -2943,8 +2943,8 @@ window.WWN_DEFAULT_CONTENT = {
         "They were also keeping an eye on possible retaliation against US President Donald Trump's proposed tariffs of up to 20 percent on some of the United States' biggest trading partners, including China, the European Union, India, Japan and South Korea. Oil prices extended Thursday's gains of more than 1 percent amid fresh concerns over an escalation of hostilities in the Middle East after Iran-aligned Houthis struck a Saudi refinery, temporarily halting some operations."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6802049/pexels-photo-6802049.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A person holds a smartphone displaying a financial chart, with stock market data on a laptop behind. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -3429,8 +3429,8 @@ window.WWN_DEFAULT_CONTENT = {
         "Sources: Al Jazeera, Reuters, CNN and USA Today."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/10941893/pexels-photo-10941893.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A traveller walks through heavy snowfall past snow-covered cars. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -3599,8 +3599,8 @@ window.WWN_DEFAULT_CONTENT = {
         "The handling of the operation drew criticism from both sides. Democratic Illinois Representative Mike Quigley called the holiday-eve scheduling and lack of communication “unconscionable”, writing on X: “It is unfair that our military leaders are releasing 9,500 pounds of unstable lead azide on our friends in Iowa the day before Thanksgiving.” Iowa’s incoming Democratic governor, Rob Sand, praised the experts who “did all they could to make this detonation as safe as possible”, while saying the “lead-up to the detonation should never have been so chaotic and unclear”. Trump posted on social media that the Army had done a “great job”. For Middletown residents, told to shelter in place within 20 miles of the plant, the blast is over, but the testing, and the argument about how it was handled, has only just begun."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/10501125/pexels-photo-10501125.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Soldiers in camouflage march in formation. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -4107,8 +4107,8 @@ window.WWN_DEFAULT_CONTENT = {
         "Sources: Dawn, Agence Europe and the European Court of Human Rights press releases."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/11679655/pexels-photo-11679655.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A long metal border fence casting shadows across a desert path. Photo: Mark Stebnicki / Pexels",
       "reviewed": true
     },
     {
@@ -4450,8 +4450,8 @@ window.WWN_DEFAULT_CONTENT = {
         "What happens next will depend on whether the sanctions bite. The networks Washington is targeting are, by design, hard to see and hard to dismantle: front companies, exchange houses and intermediaries spread across several jurisdictions, moving money through channels that are difficult to trace. The Treasury’s message is that it will keep going until the networks are gone. Iran’s message is that it will find another way. The contest between those two claims will play out in the months ahead, in bank accounts as much as on battlefields."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/1036865/pexels-photo-1036865.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A large tanker-type cargo ship on calm sea. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -4509,8 +4509,8 @@ window.WWN_DEFAULT_CONTENT = {
         "Sources: Al Arabiya, the Deccan Chronicle and the Times of Central Asia."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/40038209/pexels-photo-40038209/free-photo-of-historic-binnenhof-and-modern-skyline-in-the-hague.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: The Binnenhof in The Hague, the Dutch city where the International Criminal Court sits. Photo: Lajos Kristóf Kántor / Pexels",
       "reviewed": true
     },
     {
@@ -4652,8 +4652,8 @@ window.WWN_DEFAULT_CONTENT = {
         "Sources: Al Jazeera, Reuters, Dawn and the Manila Times."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/38323235/pexels-photo-38323235.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A library interior with rows of bookshelves. Photo: Ssümçiğ / Pexels",
       "reviewed": true
     },
     {
@@ -4766,8 +4766,8 @@ window.WWN_DEFAULT_CONTENT = {
         "For the passengers caught in Monday’s shutdown, the political argument was academic. More than 50,000 people had their plans torn up in a single day, not by weather, not by a technical failure, but by a strike. The airports reopened on Tuesday, the planes flew again, and the underlying dispute over austerity, pensions and public spending remains exactly where it was."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6544058/pexels-photo-6544058.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Travellers move through an airport terminal under large departure boards. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -4824,8 +4824,8 @@ window.WWN_DEFAULT_CONTENT = {
         "The best medicine, as Tedros said, is peace. Until it comes, the health workers of Ituri will keep doing what they have done for six months: treating the sick, burying the dead, and hoping that the next day is quieter than the last."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6129121/pexels-photo-6129121.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A doctor wearing a face mask reviews a clipboard in a hospital corridor. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -4853,8 +4853,8 @@ window.WWN_DEFAULT_CONTENT = {
         "Sources: the Committee to Protect Journalists, the Manila Times, Turkish Minute and The Business Standard."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/35531912/pexels-photo-35531912/free-photo-of-protesta-a-istanbul-amb-banderes-i-cartells-turcs.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A large protest crowd waves Turkish flags in a city square. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -5459,8 +5459,8 @@ window.WWN_DEFAULT_CONTENT = {
         "iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready",
         "anc-fights-to-keep-control-of-south-africa-s-key-cities"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/18273586/pexels-photo-18273586.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Uniformed police officers walk down a narrow cobblestone street. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -5567,8 +5567,8 @@ window.WWN_DEFAULT_CONTENT = {
         "Drought linked to the El Niño climate pattern is adding to the strain, affecting up to 55% of cropland in Sennar state and 70% in Gedaref, two of Sudan’s main farming states. The World Food Program has forecast that drought could push an additional 350,000 people into severe hunger by the end of 2026. For Fatima Mohamed Haroun and her grandchildren, sleeping on the ground in al-Ghadir, those statistics are already reality."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6918512/pexels-photo-6918512.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A person walks through a dusty encampment lined with white tents. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -5624,8 +5624,8 @@ window.WWN_DEFAULT_CONTENT = {
         "For the families who protested on Saturday, the question is simple: when does the destruction stop? The ceasefire promised an end to the bombing and the beginning of rebuilding. More than a year later, they are still watching their homes being demolished, still counting the dead, and still living in tents that flood when it rains. Their protest was not only about the air strikes, it was about a truce that, from where they stand, has not yet arrived."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/19488923/pexels-photo-19488923.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A crowd gathers holding Palestinian flags. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -5881,8 +5881,8 @@ window.WWN_DEFAULT_CONTENT = {
         "The BJP has not commented on the lawsuit but has called the Congress protests vandalism. The Congress, meanwhile, faces criticism of its own: in Kerala, where it leads the state government, it has been accused of enforcing similar restrictions, with 15,627 pieces of content removed within six months of the government coming to power, according to critics cited by Deshabhimani. The campaign has drawn international attention, the Youth Congress said on November 27 that it had been covered by 106 media sources, but it has also exposed an uncomfortable fact: the politics of content takedowns in India cuts across party lines."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/30530422/pexels-photo-30530422.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A hand holding a smartphone with an app open. Photo: Matheus Bertelli / Pexels",
       "reviewed": true
     },
     {
@@ -5946,8 +5946,8 @@ window.WWN_DEFAULT_CONTENT = {
         "uk-anti-migrant-activist-jailed-for-slashing-channel-dinghy",
         "a-new-nepal-an-old-neighbour-balendra-shah-s-india-test"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/7714736/pexels-photo-7714736.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Two police officers in uniform standing outdoors. Photo: Kindel Media / Pexels",
       "reviewed": true
     },
     {
@@ -5976,8 +5976,8 @@ window.WWN_DEFAULT_CONTENT = {
         "Sources: the BBC and Al Jazeera."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/133388/pexels-photo-133388.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Small wooden boats pulled up on a shore beside calm water. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -6009,8 +6009,8 @@ window.WWN_DEFAULT_CONTENT = {
         "they-were-fined-811m-for-conning-detained-migrants-but-the",
         "republican-senator-blocks-trump-cyber-nominee-over-january"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6755083/pexels-photo-6755083.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A close-up of a printed circuit board with electronic components. Photo: Pexels",
       "reviewed": true
     },
     {
@@ -6038,8 +6038,8 @@ window.WWN_DEFAULT_CONTENT = {
         "What happens next will be decided in Brussels as much as in Copenhagen. If the EU adopts Denmark’s visa proposals, the Kyivstoner plot will have consequences far beyond one expelled attaché. If it does not, Denmark will have made its point and moved on, but the rapper, and other Ukrainian figures in Europe, will continue to live with the knowledge that they are targets."
       ],
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/39049423/pexels-photo-39049423/free-photo-of-european-flags-against-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: European flags flying against a clear blue sky. Photo: Tim Diercks / Pexels",
       "reviewed": true
     },
     {
@@ -6612,8 +6612,8 @@ window.WWN_DEFAULT_CONTENT = {
         "russia-ukraine-missile-attack",
         "icj-myanmar-genocide-ruling"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/34454411/pexels-photo-34454411.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Gaza City under dark clouds. Photo: Mohamed Zarandah / Pexels",
       "reviewed": true
     },
     {

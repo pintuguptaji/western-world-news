@@ -1758,8 +1758,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/economy/2026/11/27/asian-stock-markets-rise-after-earlier-tech-rout",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6802049/pexels-photo-6802049.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A person holds a smartphone displaying a financial chart, with stock market data on a laptop behind. Photo: Pexels",
       "reviewed": true,
       "words": 175
     },
@@ -2056,8 +2056,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "DW",
       "source_url": "https://www.dw.com/en/extreme-weather-threatens-thanksgiving-festivities-in-us/a-80055880",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/10941893/pexels-photo-10941893.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A traveller walks through heavy snowfall past snow-covered cars. Photo: Pexels",
       "reviewed": true,
       "words": 859
     },
@@ -2160,8 +2160,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/25/us-army-declares-iowa-lead-azide-detonation-tremendously-successful",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/10501125/pexels-photo-10501125.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Soldiers in camouflage march in formation. Photo: Pexels",
       "reviewed": true,
       "words": 880
     },
@@ -2477,8 +2477,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "DW",
       "source_url": "https://www.dw.com/en/european-court-states-can-turn-back-migrants-in-some-cases/a-80038352",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/11679655/pexels-photo-11679655.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A long metal border fence casting shadows across a desert path. Photo: Mark Stebnicki / Pexels",
       "reviewed": true,
       "words": 754
     },
@@ -2688,8 +2688,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/23/us-escalates-sanctions-on-iran-targets-shadow-banking-networks",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/1036865/pexels-photo-1036865.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A large tanker-type cargo ship on calm sea. Photo: Pexels",
       "reviewed": true,
       "words": 819
     },
@@ -2724,8 +2724,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "DW",
       "source_url": "https://www.dw.com/en/tajikistan-follows-us-call-withdraws-from-icc/a-80023903",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/40038209/pexels-photo-40038209/free-photo-of-historic-binnenhof-and-modern-skyline-in-the-hague.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: The Binnenhof in The Hague, the Dutch city where the International Criminal Court sits. Photo: Lajos Kristóf Kántor / Pexels",
       "reviewed": true,
       "words": 761
     },
@@ -2813,8 +2813,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "DW",
       "source_url": "https://www.dw.com/en/schools-across-german-receive-bomb-threats-by-email-in-similar-pattern-seen-in-other-european-countries/a-80018842",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/38323235/pexels-photo-38323235.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A library interior with rows of bookshelves. Photo: Ssümçiğ / Pexels",
       "reviewed": true,
       "words": 713
     },
@@ -2884,8 +2884,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/23/belgiums-airports-set-to-shut-down-due-to-anti-austerity-strike",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6544058/pexels-photo-6544058.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Travellers move through an airport terminal under large departure boards. Photo: Pexels",
       "reviewed": true,
       "words": 726
     },
@@ -2920,8 +2920,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/23/who-chief-calls-for-peace-amid-heavy-fighting-in-ebola-hit-dr-congo-region",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6129121/pexels-photo-6129121.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A doctor wearing a face mask reviews a clipboard in a hospital corridor. Photo: Pexels",
       "reviewed": true,
       "words": 751
     },
@@ -2938,8 +2938,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "DW",
       "source_url": "https://www.dw.com/en/turkey-thousands-protest-closure-of-critical-media-outlets/a-80015347",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/35531912/pexels-photo-35531912/free-photo-of-protesta-a-istanbul-amb-banderes-i-cartells-turcs.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A large protest crowd waves Turkish flags in a city square. Photo: Pexels",
       "reviewed": true,
       "words": 739
     },
@@ -3350,8 +3350,8 @@ window.WWN_DEFAULT_CONTENT = {
         "iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready",
         "anc-fights-to-keep-control-of-south-africa-s-key-cities"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/18273586/pexels-photo-18273586.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Uniformed police officers walk down a narrow cobblestone street. Photo: Pexels",
       "reviewed": true,
       "words": 237
     },
@@ -3421,8 +3421,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/features/2026/11/22/displaced-from-darfur-sudan-families-face-volatile-winter-as-aid-cuts-loom",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6918512/pexels-photo-6918512.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A person walks through a dusty encampment lined with white tents. Photo: Pexels",
       "reviewed": true,
       "words": 871
     },
@@ -3456,8 +3456,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/22/displaced-palestinians-protest-as-israeli-air-strikes-continue-in-gaza",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/19488923/pexels-photo-19488923.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A crowd gathers holding Palestinian flags. Photo: Pexels",
       "reviewed": true,
       "words": 701
     },
@@ -3613,8 +3613,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/21/indias-opposition-stages-protests-against-meta-over-account-removals",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/30530422/pexels-photo-30530422.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A hand holding a smartphone with an app open. Photo: Matheus Bertelli / Pexels",
       "reviewed": true,
       "words": 877
     },
@@ -3655,8 +3655,8 @@ window.WWN_DEFAULT_CONTENT = {
         "uk-anti-migrant-activist-jailed-for-slashing-channel-dinghy",
         "a-new-nepal-an-old-neighbour-balendra-shah-s-india-test"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/7714736/pexels-photo-7714736.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Two police officers in uniform standing outdoors. Photo: Kindel Media / Pexels",
       "reviewed": true,
       "words": 798
     },
@@ -3673,8 +3673,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "DW",
       "source_url": "https://www.dw.com/en/uk-anti-migrant-activist-jailed-for-slashing-channel-dinghy/a-80007576",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/133388/pexels-photo-133388.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Small wooden boats pulled up on a shore beside calm water. Photo: Pexels",
       "reviewed": true,
       "words": 669
     },
@@ -3695,8 +3695,8 @@ window.WWN_DEFAULT_CONTENT = {
         "they-were-fined-811m-for-conning-detained-migrants-but-the",
         "republican-senator-blocks-trump-cyber-nominee-over-january"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/6755083/pexels-photo-6755083.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: A close-up of a printed circuit board with electronic components. Photo: Pexels",
       "reviewed": true,
       "words": 891
     },
@@ -3713,8 +3713,8 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/21/denmark-expels-russian-diplomat-over-alleged-plot-to-kill-ukrainian-rapper",
       "related": [],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/39049423/pexels-photo-39049423/free-photo-of-european-flags-against-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: European flags flying against a clear blue sky. Photo: Tim Diercks / Pexels",
       "reviewed": true,
       "words": 672
     },
@@ -4111,8 +4111,8 @@ window.WWN_DEFAULT_CONTENT = {
         "russia-ukraine-missile-attack",
         "icj-myanmar-genocide-ruling"
       ],
-      "image": "",
-      "imageCaption": "",
+      "image": "https://images.pexels.com/photos/34454411/pexels-photo-34454411.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "imageCaption": "Illustrative photo: Gaza City under dark clouds. Photo: Mohamed Zarandah / Pexels",
       "reviewed": true,
       "words": 254
     },
