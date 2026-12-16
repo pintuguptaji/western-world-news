@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it"
+    "heroSlug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow"
   },
   "breaking": {
-    "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
-    "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
+    "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
+    "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
   },
   "articles": [
+    {
+      "slug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
+      "dek": "Cheaper petrol held UK inflation at 3.6% in November, below forecasts. The Bank of England decides on Thursday whether to raise rates again to 4.25% - here is what either outcome means for mortgages, savings and January bills.",
+      "date": "December 16, 2026",
+      "source": "The Wall Street Journal",
+      "source_url": "https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3",
+      "body": [
+        "UK inflation held at 3.6% in November, defying forecasts of another rise and leaving Thursday's Bank of England interest rate decision on a knife edge. Consumer prices were 3.6% higher than a year earlier, the same rate as in October, the Office for National Statistics said on Wednesday. Economists had expected 3.7%, and the Bank had pencilled in 3.8% for year-end.",
+        "Cheaper fuel did most of the work. Motor fuel prices fell 3.7% compared with October, the largest monthly drop since September 2024, according to the Wall Street Journal's reading of the data, while the RAC estimated unleaded petrol fell by 16p a litre in November, the steepest decline since its records began in 2000. That relief offset dearer clothing and footwear, the biggest upward pressure, and food inflation at its highest since June, The Times reported.",
+        "[[IMAGE: https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A shopping cart in a supermarket. Food inflation rose in November even as cheaper petrol held the headline rate at 3.6%. Photo: Christian Naccarato / Pexels]]",
+        "The detail underneath the headline is what will matter most in the Bank's meeting room. Core inflation, which strips out volatile energy and food costs, stayed at 2.8%, and services inflation, which is closely watched because it is driven by domestic wages, held at 3.7%. There is little sign yet that this year's energy shock is spilling into other prices or pay settlements, the second-round effects the Bank fears most. Wage growth slowed in the three months to October, unemployment rose, and real pay failed to rise for the first time since mid-2023, figures published on Tuesday showed.",
+        "That is the case for waiting. The case for acting anyway is the calendar. Household energy bills are set to rise by 26% in January, food prices are expected to accelerate as higher energy costs work through supply chains, and the Bank expects inflation to top 4% in the new year. Its central forecast has inflation peaking at 4.9% in spring 2027, AFP reported. At 3.6%, inflation remains well above the Bank's 2% target and at its highest level in more than a year, even after [[LINK: uk-inflation-3-6-percent | reaching a 12-month high in October]].",
+        "Bank Rate already stands at 4%, after the Monetary Policy Committee [[LINK: bank-of-england-raises-rates | raised rates in November for the first time in more than three years]]. A further rise on Thursday, to 4.25%, would mean increases at consecutive meetings for the first time in over three years, following the Federal Reserve's hike last week, with the European Central Bank also expected to lift its rate the same day. Markets still lean towards a rise, but investors trimmed their bets after Wednesday's data and the pound fell against the dollar. \"Today's data will make a December hike a more finely balanced call,\" said Sanjay Raja, Deutsche Bank's chief UK economist, who still expects the committee to \"just about pull the trigger\" on Thursday. Matt Swannell of the Item Club said second-round effects remain \"subdued\" but the Bank will likely raise rates to \"buy some insurance against this risk\".",
+        "For households, what Thursday means depends entirely on the type of mortgage they have. Borrowers on tracker deals would see their rate rise by the same quarter point, usually from their next payment or the one after. On a £200,000 repayment mortgage over 25 years, that adds roughly £28 a month, or about £334 a year, if the rise is passed on in full. Standard variable rates are set by lenders, who decide whether and when to follow. Anyone on a fixed rate feels nothing until their deal ends, so the decision matters most to people remortgaging in early 2027. Savers on variable accounts may gain if providers pass the rise on.",
+        "There is also a real chance the Bank holds. Growth stalled in October, business surveys on Wednesday showed private-sector activity growing more frailly in December than expected, and higher government bond yields have already raised borrowing costs without the Bank lifting a finger. Kit Rees, an investment strategist at Quilter, said the figures \"throw a curveball\" for the Bank, though expectations remain that it will hike. Suren Thiru, chief economist at the Institute of Chartered Accountants in England and Wales, warned that a hold would \"merely be a stay of execution\", with a February rise then highly likely as energy and food costs push inflation above 4%.",
+        "Britain is not alone in this squeeze. In the United States, [[LINK: us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot | US inflation eased to 3.7% in November]] as gasoline prices fell, yet core inflation stayed hot enough for the Federal Reserve to raise rates anyway. The pattern is the same on both sides of the Atlantic: cheaper fuel flatters the headline while the underlying rate refuses to return to target. Drivers at home face wider pressures too, with [[LINK: car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829 | 12.1 million car finance customers]] now told to claim compensation from their lender after the regulator dropped its scheme.",
+        "The Bank announces its decision at noon on Thursday. A rise to 4.25% would confirm that, even with inflation holding steady and the economy cooling, officials judge the January energy shock too dangerous to sit through. A hold would be a bet that the shock fades without infecting wages and prices. Either way, Wednesday's figures bought households a little breathing space at the petrol pump, not an end to the squeeze: the bigger bills are already dated for January.",
+        "Sources: Office for National Statistics November 2026 inflation release, reported by The Wall Street Journal, The Times and AFP via Kuwait Times, December 16, 2026. Mortgage example is an illustration for a £200,000 repayment mortgage over 25 years with a quarter-point rise passed on in full; individual payments depend on balance, term and lender."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/3812750/pexels-photo-3812750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A woman fills up her car at a petrol station. Cheaper motor fuel held UK inflation at 3.6% in November, offsetting dearer food and clothing. Photo: Andrea Piacquadio / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it",
       "sections": [
@@ -6862,6 +6892,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 16, 12:43",
+      "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
+      "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
+    },
+    {
       "time": "Dec 16, 08:43",
       "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
       "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
@@ -6905,11 +6940,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 12, 16:44",
       "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
       "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
-    },
-    {
-      "time": "Dec 12, 12:43",
-      "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
-      "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
     }
   ],
   "liveUpdates": [

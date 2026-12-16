@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it"
+    "heroSlug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow"
   },
   "breaking": {
-    "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
-    "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
+    "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
+    "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
   },
   "articles": [
+    {
+      "slug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
+      "dek": "Cheaper petrol held UK inflation at 3.6% in November, below forecasts. The Bank of England decides on Thursday whether to raise rates again to 4.25% - here is what either outcome means for mortgages, savings and January bills.",
+      "date": "December 16, 2026",
+      "source": "The Wall Street Journal",
+      "source_url": "https://www.wsj.com/world/uk/u-k-inflation-holds-steady-raising-chances-of-boe-rate-hold-c09e11b3",
+      "related": [],
+      "image": "https://images.pexels.com/photos/3812750/pexels-photo-3812750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A woman fills up her car at a petrol station. Cheaper motor fuel held UK inflation at 3.6% in November, offsetting dearer food and clothing. Photo: Andrea Piacquadio / Pexels",
+      "reviewed": true,
+      "words": 955
+    },
     {
       "slug": "fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it",
       "sections": [
@@ -4288,6 +4306,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 16, 12:43",
+      "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
+      "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
+    },
+    {
       "time": "Dec 16, 08:43",
       "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
       "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
@@ -4331,11 +4354,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 12, 16:44",
       "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
       "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
-    },
-    {
-      "time": "Dec 12, 12:43",
-      "text": "Serbia explosion: more than 1,000 injured as blasts rip through explosives factory near Belgrade",
-      "link": "articles/serbia-explosion-more-than-1000-injured-as-blasts-rip-through-explosives-factory-near-belgrade.html"
     }
   ],
   "liveUpdates": [
