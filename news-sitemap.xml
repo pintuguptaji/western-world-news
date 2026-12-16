@@ -56,26 +56,4 @@
       <news:title>31.5 million Nutribullet blenders recalled: check your cup for damage</news:title>
     </news:news>
   </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>Trump plays down Cuba military action but warns something will probably happen</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club</news:title>
-    </news:news>
-  </url>
 </urlset>

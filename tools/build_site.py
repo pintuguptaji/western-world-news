@@ -34,9 +34,10 @@ NEWSLETTER_BUTTONDOWN_USERNAME = "pintu"
 # How to connect it: create a free form at https://formspree.io (sign up,
 # create a form, copy its endpoint, which looks like
 # https://formspree.io/f/xxxxxxxx), paste it here, rebuild and push.
-# While this is empty, the contact page shows the form disabled with an
-# honest note pointing at the email address instead — it never pretends
-# to send a message. The honeypot field ("website") catches simple bots;
+# While this is empty, the contact form opens the visitor's own email
+# app with the message addressed to the site operator (mailto) — it
+# works with no third-party signup and never pretends a server sent it.
+# The honeypot field ("website") catches simple bots;
 # Formspree also filters spam on its side.
 CONTACT_FORM_ENDPOINT = ""
 
@@ -1255,9 +1256,9 @@ def contact_form_html():
 
     Posts to CONTACT_FORM_ENDPOINT (Formspree) when set; the form
     includes a honeypot field ("website") that real visitors leave
-    blank. While the endpoint is unset, the form renders disabled with
-    an honest note pointing at the email address — it never pretends
-    to send a message.
+    blank. While the endpoint is unset, the form opens the visitor's
+    own email app addressed to the site operator — a working contact
+    route with no third-party signup.
     """
     if CONTACT_FORM_ENDPOINT:
         return f"""<form class="contact-form" action="{CONTACT_FORM_ENDPOINT}" method="post">
@@ -1273,18 +1274,18 @@ def contact_form_html():
 <button type="submit">Send message</button>
 </form>
 <p class="note">Your message goes to the site operator at lurenmira@gmail.com. Please include the story headline when reporting a correction.</p>"""
-    return """<form class="contact-form" action="#" method="post" onsubmit="return false;">
+    return """<form class="contact-form" action="mailto:lurenmira@gmail.com" method="post" enctype="text/plain">
 <label for="cf-name">Your name</label>
-<input id="cf-name" type="text" name="name" disabled>
+<input id="cf-name" type="text" name="name" autocomplete="name" required>
 <label for="cf-email">Your email</label>
-<input id="cf-email" type="email" name="email" disabled>
+<input id="cf-email" type="email" name="email" autocomplete="email" required>
 <label for="cf-subject">Subject</label>
-<input id="cf-subject" type="text" name="subject" disabled>
+<input id="cf-subject" type="text" name="subject" required>
 <label for="cf-message">Message</label>
-<textarea id="cf-message" name="message" rows="6" disabled></textarea>
-<button type="submit" disabled>Send message</button>
+<textarea id="cf-message" name="message" rows="6" required></textarea>
+<button type="submit">Open email to send</button>
 </form>
-<p class="note">The contact form is not connected yet. Please email lurenmira@gmail.com for now — news tips, corrections and advertising inquiries all go there.</p>"""
+<p class="note">This opens your email app with your message addressed to <a href="mailto:lurenmira@gmail.com">lurenmira@gmail.com</a> — news tips, corrections and advertising inquiries all go there. Please include the story headline when reporting a correction.</p>"""
 
 
 def stories_for(section):
@@ -3387,9 +3388,9 @@ def main():
         "contact", "Contact Western World News",
         "Contact Western World News: news tips, corrections and advertising inquiries.",
         "Contact",
-        ["News tips, corrections and general inquiries: lurenmira@gmail.com.",
+        ["News tips, corrections and general inquiries: <a href='mailto:lurenmira@gmail.com'>lurenmira@gmail.com</a>.",
          "For corrections, please include the story headline and the fact to be corrected. Corrections are made manually after your report is read; we do not promise a response time.",
-         "Advertising inquiries: lurenmira@gmail.com."],
+         "Advertising inquiries: <a href='mailto:lurenmira@gmail.com'>lurenmira@gmail.com</a>."],
         extra=contact_form_html())))
     files.append(write("privacy.html", build_info(
         "privacy", "Privacy policy | Western World News",

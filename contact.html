@@ -63,21 +63,21 @@
 </header>
 <main id="main"><div class="wrap">
 <div class="info-page"><h1 class="section-head">Contact</h1>
-<p>News tips, corrections and general inquiries: lurenmira@gmail.com.</p>
+<p>News tips, corrections and general inquiries: <a href='mailto:lurenmira@gmail.com'>lurenmira@gmail.com</a>.</p>
 <p>For corrections, please include the story headline and the fact to be corrected. Corrections are made manually after your report is read; we do not promise a response time.</p>
-<p>Advertising inquiries: lurenmira@gmail.com.</p>
-<form class="contact-form" action="#" method="post" onsubmit="return false;">
+<p>Advertising inquiries: <a href='mailto:lurenmira@gmail.com'>lurenmira@gmail.com</a>.</p>
+<form class="contact-form" action="mailto:lurenmira@gmail.com" method="post" enctype="text/plain">
 <label for="cf-name">Your name</label>
-<input id="cf-name" type="text" name="name" disabled>
+<input id="cf-name" type="text" name="name" autocomplete="name" required>
 <label for="cf-email">Your email</label>
-<input id="cf-email" type="email" name="email" disabled>
+<input id="cf-email" type="email" name="email" autocomplete="email" required>
 <label for="cf-subject">Subject</label>
-<input id="cf-subject" type="text" name="subject" disabled>
+<input id="cf-subject" type="text" name="subject" required>
 <label for="cf-message">Message</label>
-<textarea id="cf-message" name="message" rows="6" disabled></textarea>
-<button type="submit" disabled>Send message</button>
+<textarea id="cf-message" name="message" rows="6" required></textarea>
+<button type="submit">Open email to send</button>
 </form>
-<p class="note">The contact form is not connected yet. Please email lurenmira@gmail.com for now — news tips, corrections and advertising inquiries all go there.</p></div>
+<p class="note">This opens your email app with your message addressed to <a href="mailto:lurenmira@gmail.com">lurenmira@gmail.com</a> — news tips, corrections and advertising inquiries all go there. Please include the story headline when reporting a correction.</p></div>
 </div></main>
 <footer class="site-footer"><div class="wrap">
 <div class="cols">
