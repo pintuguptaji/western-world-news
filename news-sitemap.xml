@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17</news:publication_date>
+      <news:title>Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html</loc>
     <news:news>
       <news:publication>
@@ -65,28 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>31.5 million Nutribullet blenders recalled: check your cup for damage</news:title>
     </news:news>
   </url>
 </urlset>

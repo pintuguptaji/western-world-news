@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc"
+    "heroSlug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars"
   },
   "breaking": {
-    "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
-    "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
+    "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
+    "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
   },
   "articles": [
+    {
+      "slug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars",
+      "sections": [
+        "war-conflict",
+        "business-finance"
+      ],
+      "section": "war-conflict",
+      "headline": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
+      "dek": "Iran claims four tankers are burning in the Strait of Hormuz, a claim Reuters could not verify, while drone attacks on tankers near Iraq's Basra port are confirmed. Brent crude has jumped to $87.99 a barrel.",
+      "date": "December 17, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/1036866/pexels-photo-1036866.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An oil tanker cruising through the ocean. Iran says four tankers are on fire in the Strait of Hormuz, while confirmed drone attacks hit tankers near Iraq's Basra port. Photo: Alexander Bobrov / Pexels",
+      "reviewed": true,
+      "words": 974
+    },
     {
       "slug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc",
       "sections": [
@@ -4324,6 +4342,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 17, 04:43",
+      "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
+      "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
+    },
+    {
       "time": "Dec 16, 16:44",
       "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
       "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
@@ -4367,11 +4390,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 13, 16:44",
       "text": "Trump plays down Cuba military action but warns something will probably happen",
       "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
-    },
-    {
-      "time": "Dec 13, 08:44",
-      "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
-      "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
     }
   ],
   "liveUpdates": [

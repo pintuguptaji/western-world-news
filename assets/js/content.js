@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc"
+    "heroSlug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars"
   },
   "breaking": {
-    "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
-    "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
+    "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
+    "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
   },
   "articles": [
+    {
+      "slug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars",
+      "sections": [
+        "war-conflict",
+        "business-finance"
+      ],
+      "section": "war-conflict",
+      "headline": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
+      "dek": "Iran claims four tankers are burning in the Strait of Hormuz, a claim Reuters could not verify, while drone attacks on tankers near Iraq's Basra port are confirmed. Brent crude has jumped to $87.99 a barrel.",
+      "date": "December 17, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/middle-east/iran-says-oil-tankers-fire-hormuz-announces-new-phase-management-2026-12-16/",
+      "body": [
+        "Iran says four oil tankers are on fire in the Strait of Hormuz, and oil prices have jumped for a second day as a separate wave of drone attacks on tankers near Iraq's Basra port was confirmed by officials there. Brent crude rose 2.1% in early trade on Thursday to $87.99 a barrel, extending Wednesday's roughly 3% gain, while US West Texas Intermediate climbed 2% to $79.90, Reuters reported via Channel News Asia.",
+        "Only one of the two sets of reports has been independently confirmed. Iran's Revolutionary Guards Navy said on Wednesday that four tankers were burning in the strait: two that suffered explosions while transferring crude between ships in the eastern part of the waterway, and two in the western sector that it said struck naval mines. Reuters said it could not independently verify that claim, and noted that Iran has repeatedly announced similar mine incidents in the strait in recent weeks.",
+        "[[IMAGE: https://images.pexels.com/photos/3812750/pexels-photo-3812750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A woman fills up her car at a petrol station. Brent crude jumped to $87.99 a barrel in early trade on Thursday as tanker attacks revived supply fears. Photo: Andrea Piacquadio / Pexels]]",
+        "The United States disputes the mine account directly. US Central Command said on Sunday that all primary transit routes through the strait were cleared of sea mines by US forces earlier this year and remain clear today. The Guards, for their part, said two of the tankers were operating under US military protection and had tried to use what Tehran called unauthorised routes, and declared that a \"new phase of management, intelligent monitoring, and control of maritime traffic in the Strait of Hormuz has begun\", with responsibility for safety lying with vessel owners and captains. Iran's navy had earlier on Wednesday reported a tanker on fire after hitting a mine in the eastern strait; it was not clear whether that vessel was one of the four announced later.",
+        "What is confirmed is the attack further north, inside Iraqi waters. Drone attacks hit two oil tankers that were loading petroleum products near Basra port on Wednesday, setting one ablaze at the stern and damaging the second without setting it on fire, security and port officials told Reuters. Both crews were evacuated and no casualties were reported. Iraq's Security Media Cell placed the attacks in a ship-to-ship transfer area about 7 to 8 kilometres west of Basra port, and the Iraqi government said unidentified drones had targeted several tankers in its territorial waters, including vessels contracted by the state oil marketer SOMO, one of them carrying Iraqi crude.",
+        "Baghdad called the strikes a serious violation of Iraq's sovereignty and an attempt to disrupt oil exports, and said security forces were working to identify those responsible. A third tanker carrying Iraqi crude was targeted more than 100 nautical miles from Basra's ports, a person at Iraq's Oil Ministry told Reuters, and the UK Maritime Trade Operations agency said a tanker was struck by an unidentified projectile 96 nautical miles east of Saudi Arabia's Ras Al Khafji, sparking a fire in its engine room. It was the second day running of attacks near Basra: on Tuesday a drone struck the tanker Pure Point as it loaded fuel near the oil port, causing minor damage, with all crew safe, Iraqi officials said.",
+        "The market reaction shows why drivers far from the Gulf should care. Brent settled on Wednesday at $86.18 a barrel, up $3.01 or 3.62%, its biggest one-day gain since November 5, before pushing higher again on Thursday morning. US crude inventories also fell unexpectedly by 2.1 million barrels to 422.5 million in the week ended December 11, the Energy Information Administration said. \"With attacks on tankers in the Strait of Hormuz on the rise again, supply concerns have resurfaced, triggering short-covering,\" said Chiyoki Chen, chief analyst at Sunward Securities, adding that as winter heating demand increases the market is likely to remain volatile.",
+        "Crude is the main input cost for petrol, diesel and heating oil, so a sustained rise in Brent tends to feed through to pump prices and energy bills within days to weeks, even when no cargo bound for a particular country has been hit: [[LINK: uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow | UK inflation held at 3.6% in November]] partly because cheaper motor fuel offset dearer food, a cushion that a prolonged oil spike would remove.",
+        "The wider context is a waterway that has been contested since the United States and Israel began their war against Iran in February. Iran has been warning ships against passing through the strait without coordination and clearance from its armed forces, in effect blockading one of the world's major oil shipping routes, Reuters reported. The incidents have kept coming: [[LINK: oil-tanker-explodes-after-hitting-sea-mine-strait-of-hormuz | an oil tanker was reported to have exploded after hitting a sea mine in the strait]] earlier this month, and [[LINK: us-destroys-iranian-sea-drone-laying-mines-strait-of-hormuz | the US said it destroyed an Iranian sea drone laying mines]] in the same waters. Saudi air defenses also intercepted a Houthi cruise missile towards the Riyadh region on Wednesday, the Saudi-led coalition said.",
+        "What happens next depends on facts that are still missing. No group has been identified by Iraq as responsible for the Basra drone attacks, the four tankers Iran says are burning in the strait have not been independently confirmed, and Washington and Tehran are giving flatly opposed accounts of whether the transit routes are mined. For everyone else, the number to watch is Brent: if it holds near $88 or climbs further, the tanker war will start showing up in the price of filling a car and heating a home this winter.",
+        "Sources: Reuters (Iran tanker claim and US Central Command statement, December 16; oil prices and US inventories, December 17), Arab News reporting Reuters and Iraqi officials on the Basra attacks (December 16), Channel News Asia carrying Reuters market reporting (December 17)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/1036866/pexels-photo-1036866.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An oil tanker cruising through the ocean. Iran says four tankers are on fire in the Strait of Hormuz, while confirmed drone attacks hit tankers near Iraq's Basra port. Photo: Alexander Bobrov / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc",
       "sections": [
@@ -6922,6 +6952,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 17, 04:43",
+      "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
+      "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
+    },
+    {
       "time": "Dec 16, 16:44",
       "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
       "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
@@ -6965,11 +7000,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 13, 16:44",
       "text": "Trump plays down Cuba military action but warns something will probably happen",
       "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
-    },
-    {
-      "time": "Dec 13, 08:44",
-      "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
-      "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
     }
   ],
   "liveUpdates": [
