@@ -1,6 +1,38 @@
 {
   "articles": [
     {
+      "slug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override",
+      "headline": "Trump vetoes Epstein files bill minutes before midnight deadline — Congress votes today on overriding him",
+      "dek": "President Trump vetoed the Epstein Files Transparency Act II late on Wednesday, minutes before it would have become law. The bill passed the House 419-4 and the Senate unanimously, and Congress votes on Thursday morning on overriding him.",
+      "body": [
+        "President Donald Trump vetoed a bipartisan bill on Wednesday night that would have forced his administration to release more records on Jeffrey Epstein, minutes before the measure would have become law without his signature. The House clerk read out the veto message on the House floor moments before the midnight deadline, and Congress is expected to vote Thursday morning on overriding him.",
+        "The bill, called the Epstein Files Transparency Act II, had passed with overwhelming support earlier this month: 419-4 in the Republican-controlled House and unanimously in the Senate, [[LINK: senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump | as Western World News reported when the Senate sent it to the president]]. It was presented to the White House on 4 December, giving Trump ten days, not counting Sundays, to sign or veto it before it became law automatically, provided Congress remained in session. For weeks neither he nor the White House would say what he intended to do.",
+        "An override requires a two-thirds majority in both the House and the Senate — a threshold the original votes cleared easily, with only four dissenting votes in the two chambers combined. House Speaker Mike Johnson's office said an override vote would be held on Thursday morning, with House votes scheduled for 10:15am Washington time, and Johnson suggested it was likely to pass, while cautioning that members needed time to process the veto. He declined to say how he himself would vote.",
+        "[[IMAGE: https://images.pexels.com/photos/38466098/pexels-photo-38466098.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The dome of the US Capitol in Washington, DC, where the House is expected to vote on Thursday morning on overriding President Trump's veto of the Epstein files bill. Photo: Ben Kelsey / Pexels]]",
+        "In his veto message, Trump called the Epstein controversy \"old, yesterday's news\" and said he had been \"fully exonerated and was never even a subject of the Epstein investigation\". He argued that Justice Department officials had already spent significant resources reviewing and releasing Epstein files that should have gone to fighting violent crime, and that the bill could violate victims' privacy rights by requiring disclosure of extremely sensitive information about them without their consent. Reuters reported that he called the legislation \"patently UNCONSTITUTIONAL\" and said: \"I cannot allow for victims to become political pawns, in violation of their Constitutional and statutory rights.\"",
+        "Trump said he would gladly sign a different version, in his words a constitutional bill with \"no liability for innocent prosecutors, agents, and people who had nothing to do with Epstein, and don't even know who he was\". The Justice Department also opposed it as \"deeply flawed legislation\".",
+        "The new bill was written because lawmakers in both parties were frustrated with how the first law was carried out. That original Epstein Files Transparency Act, which Trump signed last year, produced the release of about 3.5 million pages of records, but many were heavily redacted and some 2.5 million pages have still not been made public, with the department saying it did not intend to release them. The second bill would give that first law teeth: state and local prosecutors, members of Congress and Epstein's survivors could sue the Justice Department for failing to release documents, victims could obtain their own case files, and a judge could order redactions removed or more records released.",
+        "The reaction in Congress was immediate and bipartisan. Senate Democratic leader Chuck Schumer called it \"one of the most pathetic presidential vetoes of all time\" and urged the House to override at once. Republican Senator Tom Cotton said he \"strongly disagreed\" with the veto, pointing to the unanimous Senate vote and the 419-4 House result, and urged the House to act immediately so the Senate could do the same. Representative Nancy Mace, one of the Republicans who helped force votes on both Epstein files bills, said the veto was guaranteed to be overridden within hours: \"It's going to go down in a ball of flames tomorrow.\"",
+        "Survivors pushed back on the privacy argument. Danielle Bensky, who has said she was groomed in Epstein's orbit as a 17-year-old, called the veto \"truly unbelievable\", noting her own name and accounts of her abuse were exposed in earlier releases. \"They never seem to care about survivors,\" she told CNN.",
+        "The fight also lands in the middle of a feud inside the president's own party. The bill was led in Congress by outgoing Republican Representative Thomas Massie and Democratic Representative Ro Khanna. Massie, who lost his seat to a Trump-backed primary challenger earlier this year and had predicted hours earlier that Trump did not have \"the stomach\" to veto the bill, called the veto \"terrible for Republicans\". It is the third veto of Trump's term since returning to the White House.",
+        "What happens next is a straight test of numbers. If two-thirds of the House votes to override on Thursday morning and the Senate follows, the bill becomes law despite the veto, and survivors, state prosecutors and members of Congress gain the right to challenge the Justice Department in court over the roughly 2.5 million pages still withheld. If the override falls short in either chamber, the veto stands, the department keeps control of what is released, and the argument over the Epstein files — which has dogged the administration since Trump returned to office and divided his own coalition — carries into the new Congress, where Massie has warned the bill will be brought back. Either way, the question is no longer whether Congress wants the files released, but whether it will overrule the president to get them, after a week in which [[LINK: trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced | Trump signed a trade deal with India]] and hosted [[LINK: g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club | the G20 summit in Miami]].",
+        "Sources: CNN (veto, override vote timing, reactions, 16 December), USA Today (veto message, bill provisions, congressional reaction, 16 December), Reuters via GMA News (veto statement, vote counts, Justice Department position, 17 December)."
+      ],
+      "date": "December 17, 2026",
+      "section": "politics",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump",
+      "image": "https://images.pexels.com/photos/34331368/pexels-photo-34331368/free-photo-of-crowds-visiting-the-iconic-white-house.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Visitors outside the White House in Washington, DC. President Trump vetoed the Epstein files bill late on Wednesday, minutes before it would have become law without his signature. Photo: James L / Pexels",
+      "related": [],
+      "reviewed": true,
+      "auto": false
+    },
+    {
       "slug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars",
       "headline": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88 — what it means for gas prices",
       "dek": "Iran claims four tankers are burning in the Strait of Hormuz, a claim Reuters could not verify, while drone attacks on tankers near Iraq's Basra port are confirmed. Brent crude has jumped to $87.99 a barrel.",
@@ -7121,6 +7153,11 @@
   ],
   "justIn": [
     {
+      "time": "17 Dec, 08:53",
+      "text": "Trump vetoes Epstein files bill minutes before midnight deadline — Congress votes today on overriding him",
+      "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
+    },
+    {
       "time": "17 Dec, 04:43",
       "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88 — what it means for gas prices",
       "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
@@ -7164,11 +7201,6 @@
       "time": "14 Dec, 01:29",
       "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
       "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
-    },
-    {
-      "time": "13 Dec, 16:44",
-      "text": "Trump plays down Cuba military action but warns something will probably happen",
-      "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
     }
   ],
   "liveUpdates": [
@@ -7230,9 +7262,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars",
+  "heroSlug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override",
   "breaking": {
-    "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88 — what it means for gas prices",
-    "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
+    "text": "Trump vetoes Epstein files bill minutes before midnight deadline — Congress votes today on overriding him",
+    "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
   }
 }

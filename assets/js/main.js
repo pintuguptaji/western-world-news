@@ -308,13 +308,17 @@
     }
     initPagination();
 
-    // Trending Stories: numbered list, up to 10.
+    // Top Stories: numbered list of the 10 newest stories. The stored
+    // mostRead list is a fixed seed from 27 Nov 2026 that nothing
+    // updates, so it pinned five stale stories at the top of every
+    // page; the newest stories are the click-first articles the
+    // publisher just wrote, and this refreshes itself on every publish
+    // with no extra files to upload.
     var mr = $("#most-read-list");
     if (mr) {
-      var slugs = (store.mostRead || []).filter(function (s) { return bySlug[s]; });
-      store.articles.forEach(function (a) {
-        if (slugs.length < 10 && slugs.indexOf(a.slug) === -1) slugs.push(a.slug);
-      });
+      var mrHead = mr.parentNode ? mr.parentNode.querySelector("h2") : null;
+      if (mrHead) mrHead.textContent = "Top Stories";
+      var slugs = store.articles.slice(0, 10).map(function (a) { return a.slug; });
       mr.innerHTML = slugs.slice(0, 10).map(function (slug) {
         var a = bySlug[slug];
         return '<li><div><a href="' + articleUrl(slug) + '">' + esc(a.headline) + "</a>" +

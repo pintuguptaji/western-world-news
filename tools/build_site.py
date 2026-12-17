@@ -254,10 +254,40 @@ def _load_data():
     with open(path, encoding="utf-8") as f:
         return _clean_obj(_json.load(f))
 
+def _derived_live_updates(stories, limit=10):
+    """Live page updates, derived from the newest Ukraine-war articles.
+
+    The stored liveUpdates list in articles.json stopped being fed when
+    the full-article publisher replaced the old hourly publisher, so
+    live.html sat at 27 Nov 2026 while Ukraine articles kept publishing.
+    Deriving the list at build time means every new Ukraine/Russia
+    article refreshes the live page in the same publish, with no extra
+    step and no invented times: the update time is the article date,
+    the headline is verbatim (so it links to the article) and the text
+    is the article's own dek.
+    """
+    kw = _re.compile(r"ukrain|russia|putin|zelenskyy|kyiv|moscow|kremlin", _re.I)
+    months = {"January": "Jan", "February": "Feb", "March": "Mar",
+              "April": "Apr", "May": "May", "June": "Jun", "July": "Jul",
+              "August": "Aug", "September": "Sep", "October": "Oct",
+              "November": "Nov", "December": "Dec"}
+    out = []
+    for s in stories:
+        if not kw.search(s.get("headline", "")):
+            continue
+        m = _re.match(r"(\w+) (\d{1,2}), (\d{4})", s.get("date", "") or "")
+        when = f"{months.get(m.group(1), m.group(1)[:3])} {int(m.group(2))}" if m else (s.get("date") or "")
+        out.append((when, s["headline"], s.get("dek", "")))
+        if len(out) >= limit:
+            break
+    return out
+
+
 _DATA = _load_data()
 STORIES = _DATA["articles"]
 JUST_IN = [(it["time"], it["text"], it.get("link")) for it in _DATA.get("justIn", [])]
-LIVE_UPDATES = [(u["time"], u["headline"], u["text"]) for u in _DATA.get("liveUpdates", [])]
+LIVE_UPDATES = _derived_live_updates(STORIES) or [
+    (u["time"], u["headline"], u["text"]) for u in _DATA.get("liveUpdates", [])]
 MOST_READ = list(_DATA.get("mostRead", []))
 HERO_SLUG = _DATA.get("heroSlug", STORIES[0]["slug"] if STORIES else "")
 BREAKING = _DATA.get("breaking", {"text": "", "link": ""})
@@ -1565,7 +1595,7 @@ def build_live():
     last_line = f"Last updated {last}." if last else ""
     body = f"""
 <h1 class="section-head"><span class="live-dot"></span>Live: Ukraine war</h1>
-<p>Rolling updates on Russia's war in Ukraine and Europe's response. Times are in UTC. {last_line}</p>
+<p>Latest updates on Russia's war in Ukraine and Europe's response, newest first. {last_line}</p>
 <div id="live-updates">{updates}</div>
 <p><a class="btn" href="articles/russia-ukraine-missile-attack.html">Read the full story</a></p>
 {newsletter_html()}
@@ -2251,13 +2281,17 @@ MAIN_JS = """// Western World News: front-end behavior (v4 redesign).
     }
     initPagination();
 
-    // Trending Stories: numbered list, up to 10.
+    // Top Stories: numbered list of the 10 newest stories. The stored
+    // mostRead list is a fixed seed from 27 Nov 2026 that nothing
+    // updates, so it pinned five stale stories at the top of every
+    // page; the newest stories are the click-first articles the
+    // publisher just wrote, and this refreshes itself on every publish
+    // with no extra files to upload.
     var mr = $("#most-read-list");
     if (mr) {
-      var slugs = (store.mostRead || []).filter(function (s) { return bySlug[s]; });
-      store.articles.forEach(function (a) {
-        if (slugs.length < 10 && slugs.indexOf(a.slug) === -1) slugs.push(a.slug);
-      });
+      var mrHead = mr.parentNode ? mr.parentNode.querySelector("h2") : null;
+      if (mrHead) mrHead.textContent = "Top Stories";
+      var slugs = store.articles.slice(0, 10).map(function (a) { return a.slug; });
       mr.innerHTML = slugs.slice(0, 10).map(function (slug) {
         var a = bySlug[slug];
         return '<li><div><a href="' + articleUrl(slug) + '">' + esc(a.headline) + "</a>" +
@@ -3335,7 +3369,8 @@ def load_export():
         })
     STORIES = stories
     JUST_IN = [(it.get("time", ""), it.get("text", ""), None) for it in data.get("justIn", [])]
-    LIVE_UPDATES = [(u.get("time", ""), u.get("headline", ""), u.get("text", "")) for u in data.get("liveUpdates", [])]
+    LIVE_UPDATES = _derived_live_updates(stories) or [
+        (u.get("time", ""), u.get("headline", ""), u.get("text", "")) for u in data.get("liveUpdates", [])]
     if data.get("mostRead"):
         MOST_READ = list(data["mostRead"])
     return data

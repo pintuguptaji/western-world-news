@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars"
+    "heroSlug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override"
   },
   "breaking": {
-    "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
-    "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
+    "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
+    "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
   },
   "articles": [
+    {
+      "slug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
+      "dek": "President Trump vetoed the Epstein Files Transparency Act II late on Wednesday, minutes before it would have become law. The bill passed the House 419-4 and the Senate unanimously, and Congress votes on Thursday morning on overriding him.",
+      "date": "December 17, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/16/politics/new-epstein-files-bill-law-trump",
+      "body": [
+        "President Donald Trump vetoed a bipartisan bill on Wednesday night that would have forced his administration to release more records on Jeffrey Epstein, minutes before the measure would have become law without his signature. The House clerk read out the veto message on the House floor moments before the midnight deadline, and Congress is expected to vote Thursday morning on overriding him.",
+        "The bill, called the Epstein Files Transparency Act II, had passed with overwhelming support earlier this month: 419-4 in the Republican-controlled House and unanimously in the Senate, [[LINK: senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump | as Western World News reported when the Senate sent it to the president]]. It was presented to the White House on December 4, giving Trump ten days, not counting Sundays, to sign or veto it before it became law automatically, provided Congress remained in session. For weeks neither he nor the White House would say what he intended to do.",
+        "An override requires a two-thirds majority in both the House and the Senate, a threshold the original votes cleared easily, with only four dissenting votes in the two chambers combined. House Speaker Mike Johnson's office said an override vote would be held on Thursday morning, with House votes scheduled for 10:15am Washington time, and Johnson suggested it was likely to pass, while cautioning that members needed time to process the veto. He declined to say how he himself would vote.",
+        "[[IMAGE: https://images.pexels.com/photos/38466098/pexels-photo-38466098.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The dome of the US Capitol in Washington, DC, where the House is expected to vote on Thursday morning on overriding President Trump's veto of the Epstein files bill. Photo: Ben Kelsey / Pexels]]",
+        "In his veto message, Trump called the Epstein controversy \"old, yesterday's news\" and said he had been \"fully exonerated and was never even a subject of the Epstein investigation\". He argued that Justice Department officials had already spent significant resources reviewing and releasing Epstein files that should have gone to fighting violent crime, and that the bill could violate victims' privacy rights by requiring disclosure of extremely sensitive information about them without their consent. Reuters reported that he called the legislation \"patently UNCONSTITUTIONAL\" and said: \"I cannot allow for victims to become political pawns, in violation of their Constitutional and statutory rights.\"",
+        "Trump said he would gladly sign a different version, in his words a constitutional bill with \"no liability for innocent prosecutors, agents, and people who had nothing to do with Epstein, and don't even know who he was\". The Justice Department also opposed it as \"deeply flawed legislation\".",
+        "The new bill was written because lawmakers in both parties were frustrated with how the first law was carried out. That original Epstein Files Transparency Act, which Trump signed last year, produced the release of about 3.5 million pages of records, but many were heavily redacted and some 2.5 million pages have still not been made public, with the department saying it did not intend to release them. The second bill would give that first law teeth: state and local prosecutors, members of Congress and Epstein's survivors could sue the Justice Department for failing to release documents, victims could obtain their own case files, and a judge could order redactions removed or more records released.",
+        "The reaction in Congress was immediate and bipartisan. Senate Democratic leader Chuck Schumer called it \"one of the most pathetic presidential vetoes of all time\" and urged the House to override at once. Republican Senator Tom Cotton said he \"strongly disagreed\" with the veto, pointing to the unanimous Senate vote and the 419-4 House result, and urged the House to act immediately so the Senate could do the same. Representative Nancy Mace, one of the Republicans who helped force votes on both Epstein files bills, said the veto was guaranteed to be overridden within hours: \"It's going to go down in a ball of flames tomorrow.\"",
+        "Survivors pushed back on the privacy argument. Danielle Bensky, who has said she was groomed in Epstein's orbit as a 17-year-old, called the veto \"truly unbelievable\", noting her own name and accounts of her abuse were exposed in earlier releases. \"They never seem to care about survivors,\" she told CNN.",
+        "The fight also lands in the middle of a feud inside the president's own party. The bill was led in Congress by outgoing Republican Representative Thomas Massie and Democratic Representative Ro Khanna. Massie, who lost his seat to a Trump-backed primary challenger earlier this year and had predicted hours earlier that Trump did not have \"the stomach\" to veto the bill, called the veto \"terrible for Republicans\". It is the third veto of Trump's term since returning to the White House.",
+        "What happens next is a straight test of numbers. If two-thirds of the House votes to override on Thursday morning and the Senate follows, the bill becomes law despite the veto, and survivors, state prosecutors and members of Congress gain the right to challenge the Justice Department in court over the roughly 2.5 million pages still withheld. If the override falls short in either chamber, the veto stands, the department keeps control of what is released, and the argument over the Epstein files, which has dogged the administration since Trump returned to office and divided his own coalition, carries into the new Congress, where Massie has warned the bill will be brought back. Either way, the question is no longer whether Congress wants the files released, but whether it will overrule the president to get them, after a week in which [[LINK: trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced | Trump signed a trade deal with India]] and hosted [[LINK: g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club | the G20 summit in Miami]].",
+        "Sources: CNN (veto, override vote timing, reactions, December 16), USA Today (veto message, bill provisions, congressional reaction, December 16), Reuters via GMA News (veto statement, vote counts, Justice Department position, December 17)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/34331368/pexels-photo-34331368/free-photo-of-crowds-visiting-the-iconic-white-house.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Visitors outside the White House in Washington, DC. President Trump vetoed the Epstein files bill late on Wednesday, minutes before it would have become law without his signature. Photo: James L / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars",
       "sections": [
@@ -6952,6 +6983,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 17, 08:53",
+      "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
+      "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
+    },
+    {
       "time": "Dec 17, 04:43",
       "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
       "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
@@ -6995,63 +7031,58 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 14, 01:29",
       "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
       "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
-    },
-    {
-      "time": "Dec 13, 16:44",
-      "text": "Trump plays down Cuba military action but warns something will probably happen",
-      "link": "articles/trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen.html"
     }
   ],
   "liveUpdates": [
     {
-      "time": "Nov 27, 18:21",
-      "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "text": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war."
+      "time": "Dec 14",
+      "headline": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
+      "text": "Britain says Russia's FSB Center 16 almost certainly carried out a June cyberattack on the UK energy sector, the first known Russian state attack of its kind on Britain. The impact was limited and supply was never threatened, Downing Street says, as Moscow calls the accusation groundless."
     },
     {
-      "time": "Nov 27",
-      "headline": "Russia’s hybrid war on Europe evolving, but failing: IISS",
-      "text": "Growing attacks have damaged European infrastructure, but have not reduced support for Ukraine, analysis says."
+      "time": "Dec 12",
+      "headline": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
+      "text": "Donald Trump says Vladimir Putin has agreed to two brief holiday ceasefires in Ukraine, from December 31 to January 2 and from January 6 to 8, alongside the largest prisoner exchange of the war, but the announcement came on one of the bloodiest days of the conflict."
     },
     {
-      "time": "Nov 26",
-      "headline": "UK to invest £9.5m in Ukraine windfarm to bolster war-hit energy system",
-      "text": "Project capable of powering 300,000 homes, with Britain having offered more than £770m to rebuild energy sector."
+      "time": "Dec 8",
+      "headline": "Trump says he 'never even thought' of inviting Zelenskyy to G20 summit",
+      "text": "Speaking before the Kennedy Center Honors, the president said Zelenskyy would be first in line for an invitation if he ends the war with Russia, and warned a government shutdown would cut off money for Ukraine."
     },
     {
-      "time": "Nov 25",
-      "headline": "Czech Republic ready to support Poland after Russian airspace violations",
-      "text": "Prague's offer comes after Russian weapons entered Polish airspace during a large-scale attack on western Ukraine on November 20."
+      "time": "Dec 7",
+      "headline": "Zelenskyy asks 'who is boss, Trump or Putin?' after US invites Russia to G20 but not Ukraine",
+      "text": "Ukraine's president says Washington invited Vladimir Putin to next week's G20 summit in Florida but left Kyiv off the list, and challenged the Russian leader to come and face him there."
     },
     {
-      "time": "Nov 24",
-      "headline": "Italy watches worryingly as Ukraine strikes Russian boats in Libya",
-      "text": "Ukraine's naval drone strikes on two Russian vessels in and off Benghazi have alarmed Italy, amid fears that the attacks could reignite Libya's civil war."
+      "time": "Dec 4",
+      "headline": "Five killed in explosion at Russia's Sarov nuclear weapons research center",
+      "text": "A propellant charge detonated during scheduled work at the secretive closed city, officials said, killing five staff. Radiation levels are normal and there is no wider threat, according to Russian authorities."
     },
     {
-      "time": "Nov 23",
-      "headline": "EU plans sports ban in sweeping new Russia sanctions proposal",
-      "text": "Proposed sanctions aim to curb Russian crypto financing and 'propaganda' in sports."
+      "time": "Dec 3",
+      "headline": "Rubio warns of 'unimaginable' dangers of Ukraine war spreading",
+      "text": "Speaking at NATO headquarters in Brussels, the US secretary of state said the war was showing alarming signs of spreading beyond Ukraine, as Washington weighs cutting troops in Europe and President Trump's envoys face a skeptical Senate."
     },
     {
-      "time": "Nov 23",
-      "headline": "EU goes after Russia's banks, soldiers and athletes in new sanctions package",
-      "text": "Russian banks, crypto, \"shadow fleet\", oil refineries, soldiers and athletes are all targeted in the latest sanctions package proposed by Brussels."
+      "time": "Dec 2",
+      "headline": "Russia launches daytime missile attack on Kyiv, killing five and wounding 58",
+      "text": "Four ballistic missiles, 36 cruise missiles and nearly 100 drones struck the Ukrainian capital in a rare daytime attack that also hit a bridge in Cherkasy and left power out in nine regions."
     },
     {
-      "time": "Nov 23",
-      "headline": "Sanctions, summits and strikes: The war in Ukraine shows no sign of slowing",
-      "text": "Sanctions, summits and strikes continue side by side as the war in Ukraine shows no sign of slowing, Euronews reports."
+      "time": "Dec 2",
+      "headline": "Trump says Turkey will get F-35 jets after agreeing to give up Russian S-400s",
+      "text": "Ankara has agreed to get rid of the Russian air defense system that saw it thrown out of the F-35 program in 2019, the US president said, but the jets will only follow once the S-400s have been moved out and their removal verified."
     },
     {
-      "time": "Nov 20, afternoon",
-      "headline": "Moscow rules out NATO-style guarantees for Ukraine",
-      "text": "Russia’s deputy foreign minister, Sergei Ryabkov, said any “quasi-membership of NATO” for Ukraine was unacceptable, pushing back on claims from the US negotiating team that Moscow was comfortable with Article 5-style security guarantees."
+      "time": "Dec 1",
+      "headline": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
+      "text": "After about three hours at Mar-a-Lago, the two leaders said security guarantees were nearly settled and it would be clear within weeks whether a deal is possible, but the fate of the Donbas and the Zaporizhzhia nuclear plant remain open."
     },
     {
-      "time": "Nov 20, morning",
-      "headline": "Coalition allies pledge €70bn for Ukraine in 2027",
-      "text": "The 40 countries in the “coalition of the willing” meeting in Berlin committed to honouring NATO’s pledge of €70 billion in military aid to Ukraine this year, and to keeping it at at least that level in 2027, despite pressure from Washington."
+      "time": "Nov 29",
+      "headline": "Zelenskyy says Ukraine ready for ceasefire along current front line",
+      "text": "Ukraine's president told Al Jazeera Kyiv is ready to stop fighting where its forces stand and move to diplomacy, calling the offer \"a very big compromise\", but he will not recognize Russia's annexation of Ukrainian land."
     }
   ],
   "mostRead": [
