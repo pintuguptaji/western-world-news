@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow"
+    "heroSlug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc"
   },
   "breaking": {
-    "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
-    "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
+    "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
+    "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
   },
   "articles": [
+    {
+      "slug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc",
+      "sections": [
+        "europe",
+        "politics"
+      ],
+      "section": "europe",
+      "headline": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
+      "dek": "The £180 TV license fee will be scrapped from 2028 and replaced by a £150 charge on every UK household, with a £100 rate for poorer homes. Existing payers save £30 a year; households that never watch the BBC face a new bill.",
+      "date": "December 16, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.lse.co.uk/news/rpt-update-7-britain-to-replace-bbc-license-with-150-household-levy-from-2028-1j4rnyf43z7whip.html",
+      "body": [
+        "Every household in Britain will have to pay for the BBC from 2028, whether or not anyone in the home watches television, under plans the government set out on Wednesday. The current £180-a-year TV license fee will be scrapped and replaced by a compulsory £150 annual levy on all households, Culture Secretary Lisa Nandy told MPs, in what Prime Minister Andy Burnham called the first cut in the license fee in its history.",
+        "For the roughly 80% of households who already pay, the change means a £30-a-year saving, presented by ministers as £12.50 a month. For the one in five who do not currently pay, including people who only stream Netflix and other on-demand services, and households with no television at all, it means a brand new bill of £150 a year for a service they may never use. That divide is why the plan landed so contentiously in the Commons, and why it matters to every household budget in the country.",
+        "[[IMAGE: https://images.pexels.com/photos/29253512/pexels-photo-29253512.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Big Ben and the Palace of Westminster in London, where MPs debated the new BBC levy on Wednesday. Photo: Matheus Bertelli / Pexels]]",
+        "The new charge will be called a national media license and will still be collected by the existing TV Licensing authority, not through council tax, a route ministers rejected. Nandy said some poorer households would pay a reduced £100 rate through a hardship fund, some young people could get an introductory offer, and existing concessions, including free licences for over-75s, would remain. She said she would consult on the details in the new year, so who qualifies for the £100 rate is not yet settled.",
+        "Non-payment is also set to change. Burnham promised \"significant sanctions\" for people who refuse to pay, but Nandy told MPs the universal model would let the government move from criminal enforcement to civil enforcement. Asked directly whether people would go to prison, she pointed to that civil route instead. The BBC may also get access to limited government datasets to make enforcement more accurate, and iPlayer users could in future have to prove they hold a license rather than simply clicking a box to say they do.",
+        "The government's case rests on two numbers Burnham repeated on Wednesday: about 95% of UK adults use the BBC each month, but only 80% of households pay the license fee, down from around 90% a decade ago. \"It is not fair to ask only some of us to shoulder an ever-increasing cost on behalf of us all,\" Nandy said. Ministers argue a levy on everyone is easier and cheaper to enforce than proving who watched live television without a license, and that funding the BBC from general taxation would threaten its independence while advertising would damage rival broadcasters.",
+        "That argument has not won over the opposition. Conservative leader Kemi Badenoch called the levy a \"TV poll tax on every family\" and said it broke Labor's promise not to raise taxes on working people, pledging to reverse it. Reform UK leader Nigel Farage called it \"extortion\", vowed to fight it and abolish the license fee entirely, and warned of mass non-compliance; his party's chairman, Lee Anderson, told MPs he would refuse to pay. The government's own polling, reported by Reuters, found a household levy was the least popular funding option with the public, with a commercial model seen as fairest.",
+        "Wednesday's announcement was not only about the money. In return for a permanent charter, ending the decade-by-decade renewal of the BBC's right to exist, the corporation will be told to curb excessive pay, move its headquarters out of London some time after 2028, and stop \"both-siding\" arguments where the evidence does not support equal weight. There will be no more political appointments to its board, Nandy said. The BBC, whose license-fee income has fallen by about a quarter in real terms since 2017, earlier this year set out plans to save £500 million from a budget of roughly £5 billion over three years, cutting up to 2,000 jobs.",
+        "For households already feeling the squeeze, [[LINK: uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow | UK inflation held at 3.6% in November]] and the Bank of England decides on interest rates on Thursday, the timing cuts both ways. Existing payers save £30 a year from 2028, but non-payers face £150 they do not pay today, on top of [[LINK: car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829 | other household money fights such as the car finance compensation scheme]]. Nothing changes before 2028: the £180 license fee still applies to anyone who watches live TV on any channel or uses BBC iPlayer, and people who only watch on-demand streaming remain exempt until the new system starts.",
+        "What happens next is a consultation in the new year on the £100 rate, the young people's offer and enforcement, then approval by Parliament, where Labor holds a large majority, ahead of the new charter in January 2028. The political fight will run alongside it: both the Conservatives and Reform UK have promised to undo or abolish the charge, so the levy's survival may ultimately depend on the next election. For now, the direction is clear, from 2028, opting out of paying for the BBC by not watching it will no longer be an option.",
+        "Sources: Reuters, December 16, 2026; AFP reporting via Dawn, December 16, 2026; The Times live coverage of Lisa Nandy's Commons statement, December 16, 2026."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/30029654/pexels-photo-30029654.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Big Ben in fog on a London street. Every UK household will pay a £150 BBC levy from 2028 under the government's plan, even if they never watch the BBC. Photo: Jabez Cutamora / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow",
       "sections": [
@@ -6892,6 +6922,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 16, 16:44",
+      "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
+      "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
+    },
+    {
       "time": "Dec 16, 12:43",
       "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
       "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
@@ -6935,11 +6970,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 13, 08:44",
       "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
       "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
-    },
-    {
-      "time": "Dec 12, 16:44",
-      "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
-      "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
     }
   ],
   "liveUpdates": [

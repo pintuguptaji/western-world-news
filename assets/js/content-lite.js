@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow"
+    "heroSlug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc"
   },
   "breaking": {
-    "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
-    "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
+    "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
+    "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
   },
   "articles": [
+    {
+      "slug": "bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc",
+      "sections": [
+        "europe",
+        "politics"
+      ],
+      "section": "europe",
+      "headline": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
+      "dek": "The £180 TV license fee will be scrapped from 2028 and replaced by a £150 charge on every UK household, with a £100 rate for poorer homes. Existing payers save £30 a year; households that never watch the BBC face a new bill.",
+      "date": "December 16, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.lse.co.uk/news/rpt-update-7-britain-to-replace-bbc-license-with-150-household-levy-from-2028-1j4rnyf43z7whip.html",
+      "related": [],
+      "image": "https://images.pexels.com/photos/30029654/pexels-photo-30029654.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Big Ben in fog on a London street. Every UK household will pay a £150 BBC levy from 2028 under the government's plan, even if they never watch the BBC. Photo: Jabez Cutamora / Pexels",
+      "reviewed": true,
+      "words": 891
+    },
     {
       "slug": "uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow",
       "sections": [
@@ -4306,6 +4324,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 16, 16:44",
+      "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
+      "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
+    },
+    {
       "time": "Dec 16, 12:43",
       "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
       "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
@@ -4349,11 +4372,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 13, 08:44",
       "text": "G20 summit Miami: world leaders arrive as Trump hosts at his Doral golf club",
       "link": "articles/g20-summit-miami-world-leaders-arrive-as-trump-hosts-at-his-doral-golf-club.html"
-    },
-    {
-      "time": "Dec 12, 16:44",
-      "text": "Trump says Putin agreed to Ukraine holiday ceasefire as prisoner swap agreed",
-      "link": "articles/trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed.html"
     }
   ],
   "liveUpdates": [
