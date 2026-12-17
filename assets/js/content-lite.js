@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override"
+    "heroSlug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage"
   },
   "breaking": {
-    "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
-    "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
+    "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
+    "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
   },
   "articles": [
+    {
+      "slug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
+      "dek": "The Bank of England kept Bank Rate at 4% on Thursday, defying investors who expected a rise to 4.25%, but warned a further increase could come as soon as February. The ECB raised rates to 2.75% hours later.",
+      "date": "December 17, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/30029654/pexels-photo-30029654.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Big Ben in fog on a London street. The Bank of England held interest rates at 4% in a surprise 5-4 vote on Thursday, but warned a rise could come in February. Photo: Jabez Cutamora / Pexels",
+      "reviewed": true,
+      "words": 950
+    },
     {
       "slug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override",
       "sections": [
@@ -4360,6 +4378,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 17, 16:43",
+      "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
+      "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
+    },
+    {
       "time": "Dec 17, 08:53",
       "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
       "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
@@ -4403,11 +4426,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 14, 16:42",
       "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
       "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
-    },
-    {
-      "time": "Dec 14, 01:29",
-      "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
-      "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
     }
   ],
   "liveUpdates": [

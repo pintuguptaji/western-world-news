@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override"
+    "heroSlug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage"
   },
   "breaking": {
-    "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
-    "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
+    "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
+    "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
   },
   "articles": [
+    {
+      "slug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
+      "dek": "The Bank of England kept Bank Rate at 4% on Thursday, defying investors who expected a rise to 4.25%, but warned a further increase could come as soon as February. The ECB raised rates to 2.75% hours later.",
+      "date": "December 17, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/business/finance/bank-england-wrong-foots-investors-by-holding-rates-could-move-february-2026-12-17/",
+      "body": [
+        "The Bank of England has held interest rates at 4% in a surprise decision that wrong-footed investors who had bet on another rise before Christmas. The Bank's Monetary Policy Committee voted 5-4 on Thursday to keep Bank Rate unchanged, with Governor Andrew Bailey among those voting to wait, Reuters reported. Shortly before the announcement, investors were putting a roughly 80% chance on a quarter-point rise to 4.25%.",
+        "For homeowners, the immediate news is simple: nothing changes this month. A tracker mortgage moves with Bank Rate, so payments stay where they are, and anyone on a fixed deal was never going to see a change until that deal ends. The rise that was avoided would have added roughly £28 a month to a £200,000 repayment mortgage over 25 years, as an illustration. The Times reported that the hold may also steer banks away from raising mortgage rates further, although lenders set their own standard variable rates and fixed deals are priced on where markets think rates are heading, not on one decision alone.",
+        "Bailey called it \"a close decision\" and said the evidence since November did not add up to a strong enough case for a back-to-back increase. \"Having increased Bank Rate in November, the Committee judges that the evidence since then does not justify a back-to-back increase at this meeting, although a further increase as soon as February is possible,\" the committee said in its statement. Bailey added that his assessment of the news on inflationary pressure had been, if anything, \"a little to the downside\".",
+        "The case for waiting rested on data that came in softer than the Bank expected. [[LINK: uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow | UK inflation held at 3.6% in November]], below forecasts, while oil prices have fallen by around a fifth since the Bank last met in early November, The Times reported. That allowed the Bank to cut its forecast for peak inflation to about 4% in the middle of next year, down from roughly 5% last month, though still double its 2% target. Unemployment rose, GDP unexpectedly stalled in October, and earnings growth has moderated, all signs the economy is losing momentum after withstanding the energy price shock for much of 2026.",
+        "[[IMAGE: https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A shopping cart in a supermarket. UK inflation held at 3.6% in November, and households face a 26% rise in energy bills in January. Photo: Christian Naccarato / Pexels]]",
+        "Savers get no Christmas present from a hold. Variable savings rates have no new push upwards, and with inflation at 3.6%, any account paying less than that is still losing buying power. The bigger household squeeze is still to come from energy: bills are set to rise 26% in January, Reuters reported, a hit the government can only partially soften. It lands in the same winter that households are digesting other new costs, including the [[LINK: bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc | £150 BBC levy planned for every household]].",
+        "The vote split shows how finely balanced the decision was. Bailey was joined in voting to hold by deputy governors Sarah Breeden and Dave Ramsden and external members Swati Dhingra and Alan Taylor, who said February would bring more evidence on whether the energy shock is feeding into pay settlements and company pricing. Ramsden said he thought at least one more rise would probably be needed, possibly in February. That is a sharp change from November, when [[LINK: bank-of-england-raises-rates | all nine members backed raising rates to 4%]] and one wanted a half-point increase. A rise on Thursday would have been the first back-to-back increase in more than three years.",
+        "Britain is now moving against the tide. Hours after the Bank of England held, the European Central Bank raised its deposit rate by a quarter point to 2.75%, its third increase of the year, with the new rates taking effect on December 23. ECB President Christine Lagarde said the energy shock that started in March had proved more persistent, and the ECB lifted its inflation projection for next year to 3.1%. Eurozone inflation was 3.7% in November. \"While the risks to the inflation outlook are still to the upside, they have become more balanced,\" Lagarde said, while acknowledging policymaking was taking place \"under a cloud of uncertainty\". The US Federal Reserve also raised borrowing costs earlier this month, its second increase of the year.",
+        "Economists were split on what the hold means. James Smith at ING told The Times the decision made \"a lot of sense\" and predicted the Bank could start cutting rates as soon as November next year. Yael Selfin, chief economist at KPMG UK, warned the hold \"should not be interpreted as the end of the hiking cycle\", saying a quarter-point rise may still be needed to offset the entrenched effects of the Middle East conflict. Much depends on energy prices, which remain hostage to the war: [[LINK: strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars | tanker attacks in the Strait of Hormuz pushed Brent crude to $88 this week]], a reminder of how quickly the inflation outlook can turn.",
+        "What happens next will be decided in February, when the Bank publishes its next full forecasts and sees the first pay settlements of the new year. If energy prices stay high and workers demand compensation for the January bill rise, the four members who wanted to move on Thursday may get their majority. If inflation keeps easing, the hold may come to look like the peak. For now, mortgage holders have been given a reprieve, not a guarantee.",
+        "Sources: Reuters (Bank of England decision, vote split and market reaction, December 17), The Times (decision, data backdrop and economist reaction, December 17), European Central Bank monetary policy statement and Reuters reporting via Nikkei Asia (ECB rate rise and projections, December 17)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/30029654/pexels-photo-30029654.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Big Ben in fog on a London street. The Bank of England held interest rates at 4% in a surprise 5-4 vote on Thursday, but warned a rise could come in February. Photo: Jabez Cutamora / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override",
       "sections": [
@@ -6983,6 +7013,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 17, 16:43",
+      "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
+      "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
+    },
+    {
       "time": "Dec 17, 08:53",
       "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
       "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
@@ -7026,11 +7061,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 14, 16:42",
       "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
       "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
-    },
-    {
-      "time": "Dec 14, 01:29",
-      "text": "31.5 million Nutribullet blenders recalled: check your cup for damage",
-      "link": "articles/31-5-million-nutribullet-blenders-recalled-check-your-cup-for-damage.html"
     }
   ],
   "liveUpdates": [
