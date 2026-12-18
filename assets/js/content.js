@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1"
+    "heroSlug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold"
   },
   "breaking": {
-    "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
-    "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
+    "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
+    "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
   },
   "articles": [
+    {
+      "slug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold",
+      "sections": [
+        "business-finance",
+        "technology"
+      ],
+      "section": "business-finance",
+      "headline": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
+      "dek": "Micron beat forecasts with $63.6 billion of sales, up 366% in a year, and promised another record quarter, yet its shares fell more than 6% after hours. The guidance, not the results, is what worried investors.",
+      "date": "December 18, 2026",
+      "source": "Bloomberg",
+      "source_url": "https://www.businesstimes.com.sg/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
+      "body": [
+        "Micron shares fell more than 6% in after-hours trading on Thursday, even though the memory-chip maker had just reported the strongest quarter in its history. Revenue for the three months to December 3 jumped 366% from a year earlier to $63.6 billion, comfortably ahead of the $62.2 billion analysts had expected on average, Bloomberg reported. Earnings excluding some items came in at $39.93 a share, against forecasts of $38.38.",
+        "For anyone holding the stock, the drop looks hard to explain at first glance. Micron beat expectations on sales, beat them on profit, and then promised another record quarter. What unsettled investors was not the numbers the company reported, but the ones it guided to next, and a warning that some of the forces powering the artificial intelligence boom are starting to bite.",
+        "Micron said revenue in its fiscal second quarter, which runs through February, will be about $68 billion. That is above the $67.3 billion average analyst forecast, but below the estimates of more than $70 billion that some on Wall Street had been hoping for, Bloomberg and Reuters reported. Profit excluding some items is expected to be about $43.50 a share, ahead of the $42.03 analysts had pencilled in.",
+        "[[IMAGE: https://images.pexels.com/photos/51165/cpu-processor-electronics-computer-51165.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A computer processor. Micron's memory chips sit alongside processors in the servers that run artificial intelligence systems, and demand for them has sent prices to record levels. Photo: Pixabay / Pexels]]",
+        "The growth implied by that guidance is slower than what Micron has just delivered. Reuters noted that $68 billion would be about 7% more than the quarter just reported, after growth of 17% in the first quarter. For a stock that has tripled this year and been the best performer in the Philadelphia Semiconductor Index, a slowdown in the rate of growth, even from an extraordinary pace, was enough to trigger selling.",
+        "Micron also struck a more cautious tone on demand. In a presentation posted to its website, the company said it was \"continuing to monitor factors like export control licensing, data center regulations and financing, and consumer market weakness\", adding that those factors had \"impacted our demand outlook\". Chief executive Sanjay Mehrotra told analysts that demand from cloud providers in Southeast Asia had slowed, as those companies come under scrutiny as a possible route for smuggling powerful AI chips to China, an issue [[LINK: jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling | at the center of this week's Senate grilling of Nvidia chief Jensen Huang]]. He said the slowdown had been more than offset by stronger orders from other large data center customers.",
+        "Demand for personal computers and consumer devices such as smartphones is also falling, Micron said, even as supplies of computer memory remain \"very tight\". That split, booming AI orders on one side, weakening consumer demand on the other, is what investors are now trying to price. It comes as [[LINK: us-stocks-fall-further-as-fears-over-ai-intensify | fears over AI spending have already knocked US stocks in recent sessions]], and with borrowing costs still rising after [[LINK: federal-reserve-raises-interest-rates-defying-trump-calls-for-cuts | the Federal Reserve raised interest rates last week]].",
+        "The underlying business, for now, remains exceptionally profitable. Micron's adjusted gross margin, the share of sales left after production costs, was 87% last quarter, above the 86.4% analysts expected, and the company expects it to stay around 87% this quarter. Higher memory prices, without a matching rise in costs, are doing the work. Micron, Samsung Electronics and SK Hynix have become the unlikely stars of the chip industry as AI companies compete for memory, and Micron is investing heavily in new factories in Boise, Idaho, and New York state to keep up with orders.",
+        "[[IMAGE: https://images.pexels.com/photos/6770610/pexels-photo-6770610.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Stock market charts on a laptop screen. Micron shares had risen 7.24% in regular trading on Thursday before falling more than 6% after the earnings report. Photo: Alesia Kozik / Pexels]]",
+        "The company also announced a $36 billion increase to its share buyback program, a move that would normally support the share price. Investors largely looked past it. Shares had already risen 7.24% in regular trading on Thursday before the results, and by Friday morning in Asia they were down 6.62% in extended trading, according to Reuters reporting carried by Lianhe Zaobao.",
+        "Wall Street's worry is about how long the boom can last. The memory-chip business is famous for sharp boom-and-bust cycles, and analysts are watching for signs that the red-hot market is cooling. Earlier in December, Bernstein analyst Mark Li cut his rating on Micron, saying he expects memory prices to peak within a year and return to normal levels in 2028, Bloomberg reported.",
+        "Mehrotra pushed back on that fear. He said industry supply and demand conditions are expected to stay tight through 2027 and 2028, with the imbalance between supply and demand persisting over that period. Micron and its rivals are also lining up multi-year contracts with customers desperate to lock in supplies, which could smooth out the cycle that has hurt the industry in the past.",
+        "What happens next will be decided when US markets open on Friday. If the after-hours fall holds, Micron will give back most of Thursday's gain, but the shares will still be roughly triple where they started the year. The question investors are asking is no longer whether AI demand is real, $63.6 billion of quarterly sales settled that, but whether even a record quarter is enough to justify a price built on perfection.",
+        "Sources: Bloomberg reporting via The Business Times; Reuters reporting via Lianhe Zaobao and Seoul Economic Daily."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/6801874/pexels-photo-6801874.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A person checks stock prices on a smartphone. Micron shares fell more than 6% in after-hours trading on Thursday despite record quarterly sales of $63.6 billion. Photo: Hanna Pad / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1",
       "sections": [
@@ -7042,6 +7075,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 18, 04:44",
+      "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
+      "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
+    },
+    {
       "time": "Dec 17, 20:42",
       "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
       "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
@@ -7085,11 +7123,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 15, 12:45",
       "text": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
       "link": "articles/car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829.html"
-    },
-    {
-      "time": "Dec 15, 08:53",
-      "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
-      "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
     }
   ],
   "liveUpdates": [

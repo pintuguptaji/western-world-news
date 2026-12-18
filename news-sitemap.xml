@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18</news:publication_date>
+      <news:title>Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html</loc>
     <news:news>
       <news:publication>
@@ -76,39 +87,6 @@
       </news:publication>
       <news:publication_date>2026-12-16</news:publication_date>
       <news:title>FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Sainsbury&#x27;s cyber attack: what data was taken and are Christmas orders safe?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-15</news:publication_date>
-      <news:title>Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced</news:title>
     </news:news>
   </url>
 </urlset>

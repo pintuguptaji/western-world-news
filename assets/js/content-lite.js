@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1"
+    "heroSlug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold"
   },
   "breaking": {
-    "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
-    "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
+    "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
+    "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
   },
   "articles": [
+    {
+      "slug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold",
+      "sections": [
+        "business-finance",
+        "technology"
+      ],
+      "section": "business-finance",
+      "headline": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
+      "dek": "Micron beat forecasts with $63.6 billion of sales, up 366% in a year, and promised another record quarter, yet its shares fell more than 6% after hours. The guidance, not the results, is what worried investors.",
+      "date": "December 18, 2026",
+      "source": "Bloomberg",
+      "source_url": "https://www.businesstimes.com.sg/companies-markets/micron-slides-over-6-after-sales-outlook-fails-impress-investors",
+      "related": [],
+      "image": "https://images.pexels.com/photos/6801874/pexels-photo-6801874.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A person checks stock prices on a smartphone. Micron shares fell more than 6% in after-hours trading on Thursday despite record quarterly sales of $63.6 billion. Photo: Hanna Pad / Pexels",
+      "reviewed": true,
+      "words": 913
+    },
     {
       "slug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1",
       "sections": [
@@ -4396,6 +4414,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 18, 04:44",
+      "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
+      "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
+    },
+    {
       "time": "Dec 17, 20:42",
       "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
       "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
@@ -4439,11 +4462,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 15, 12:45",
       "text": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
       "link": "articles/car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829.html"
-    },
-    {
-      "time": "Dec 15, 08:53",
-      "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
-      "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
     }
   ],
   "liveUpdates": [
