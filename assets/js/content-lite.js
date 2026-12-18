@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage"
+    "heroSlug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1"
   },
   "breaking": {
-    "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
-    "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
+    "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
+    "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
   },
   "articles": [
+    {
+      "slug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
+      "dek": "The House voted 415-5 and the Senate 98-1 on Thursday to override President Trump's veto of the Epstein Files Transparency Act II, making it law and giving victims and prosecutors the right to sue the Justice Department over withheld files.",
+      "date": "December 17, 2026",
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/17/gop-senate-overrides-trump-veto-epstein-files/93279013007/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/38466098/pexels-photo-38466098.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The dome of the US Capitol in Washington, DC. Congress voted overwhelmingly on Thursday to override President Trump's veto of the Epstein files bill. Photo: Ben Kelsey / Pexels",
+      "reviewed": true,
+      "words": 894
+    },
     {
       "slug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage",
       "sections": [
@@ -4378,6 +4396,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 17, 20:42",
+      "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
+      "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
+    },
+    {
       "time": "Dec 17, 16:43",
       "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
       "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
@@ -4421,11 +4444,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 15, 08:53",
       "text": "Trump signs trade deal with India worth $500 billion, but final tariff rate still not announced",
       "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
-    },
-    {
-      "time": "Dec 14, 16:42",
-      "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
-      "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
     }
   ],
   "liveUpdates": [

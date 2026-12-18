@@ -1,6 +1,36 @@
 {
   "articles": [
     {
+      "slug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1",
+      "headline": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
+      "dek": "The House voted 415-5 and the Senate 98-1 on Thursday to override President Trump's veto of the Epstein Files Transparency Act II, making it law and giving victims and prosecutors the right to sue the Justice Department over withheld files.",
+      "body": [
+        "Congress has overridden President Donald Trump's veto of the Epstein files bill, voting by huge margins in both chambers on Thursday to make the measure law despite his opposition. The House voted 415 to 5 to override, and the Senate followed hours later by 98 to 1, USA Today and CNN reported. It is the first veto override of Trump's second term, and only the second of the Trump era, according to CNN.",
+        "The votes came less than a day after Trump vetoed the Epstein Files Transparency Act II late on Wednesday, minutes before a midnight deadline that would have allowed it to become law without his signature, [[LINK: trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override | as Western World News reported on Thursday morning]]. Both chambers had passed the bill almost unanimously earlier this month — 419-4 in the House and unanimously in the Senate, [[LINK: senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump | as Western World News reported when the Senate passed it]] — so an override always looked likely. The size of Thursday's margins still stunned Washington: only six Republicans in the whole of Congress sided with the president.",
+        "[[IMAGE: https://images.pexels.com/photos/34331368/pexels-photo-34331368/free-photo-of-crowds-visiting-the-iconic-white-house.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Visitors outside the White House in Washington, DC. Congress voted on Thursday to override President Trump's veto of the Epstein files bill, making it law without his signature. Photo: James L / Pexels]]",
+        "The new law is designed to add teeth to the original Epstein Files Transparency Act, passed last year to compel the release of government records on the late convicted sex offender Jeffrey Epstein. The Justice Department released about 3.5 million pages under that first law but said it did not intend to release another 2.5 million pages, USA Today reported. The new law empowers Epstein's victims, state and local prosecutors and members of Congress to sue the Justice Department over files it has withheld or redacted.",
+        "For many Republicans, the vote was a rare open break with a president they have largely backed for two years, including through fights over tariffs and the Iran war. \"He is dead wrong. Dead wrong and I'm over it,\" said Republican Rep. Tim Burchett of Tennessee, CNN reported. Rep. Thomas Massie of Kentucky, who led the charge to release the files in the House, put it more bluntly: \"Trump's iron grip on the House GOP is over,\" according to USA Today. Even Speaker Mike Johnson, Trump's staunchest defender in Congress, voted to override, while calling the bill itself \"bad\" and \"terrible\". \"But that's the will of the House. We follow the will of the House,\" Johnson said.",
+        "Only five House Republicans voted against the override: Andy Ogles of Tennessee, Tom McClintock of California, John Rutherford of Florida, Clay Higgins of Louisiana and Chuck Edwards of North Carolina. In the Senate, the lone vote to uphold the veto came from Tommy Tuberville of Alabama, who said he was giving the president the \"benefit of the doubt\". \"He's got to have a good reason. I hope it's a good reason,\" Tuberville told reporters, USA Today reported. Sen. Thom Tillis of North Carolina called voting against the override \"political malpractice\" for Republicans: \"How on earth are you going to go back home and say we voted unanimously out of the Senate for this and I'm changing my vote because the president told me to?\"",
+        "Trump hit back on Thursday, accusing lawmakers of caving to political pressure. \"They don't want to run a campaign in a year or two years and have somebody say they're protecting a pedophile or any of that,\" he said, according to CNN. \"They're afraid of it. They have the yips, but I don't have the yips because I have nothing to hide.\" In his veto message, Trump called the Epstein files \"yesterday's news\", said he was \"fully exonerated\" and argued the bill would divert prosecutors and violate victims' privacy. He had said earlier on Thursday that he would keep vetoing \"again and again\" — but an overridden bill becomes law and does not return to the president's desk.",
+        "The fight now moves to the courts and to the Justice Department. Attorney General Todd Blanche said on Thursday that the department was prepared to challenge parts of the new law, and the department called the bill \"unconstitutional\" while insisting it had complied with the first transparency act, CNN reported. Democrats moved immediately to use the law: incoming House Oversight Chair Robert Garcia wrote to the department demanding witness and subject interviews from the Epstein and Ghislaine Maxwell investigations, plus all documents referencing or involving Trump, with a deadline of December 24.",
+        "The override was one of the last acts of the Republican-controlled Congress before Democrats take control of both chambers next month, after the party's heavy losses in November's midterm elections. The political cost of the Epstein fight is written into that result: none of the six House Republicans who forced votes on the two Epstein bills will be in the House when the new session starts, USA Today reported — Massie lost to a Trump-backed primary challenger, others lost elections or resigned. \"We're not coming back,\" Massie said on the House floor. \"We gave up our careers for this.\" What happens next depends on whether the Justice Department releases more files under the new law or fights it in court — and whether the remaining 2.5 million pages ever see daylight.",
+        "Sources: USA Today and CNN, reporting from Washington on Thursday, December 17, 2026."
+      ],
+      "date": "December 17, 2026",
+      "section": "politics",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "source": "USA Today",
+      "source_url": "https://www.usatoday.com/story/news/politics/2026/12/17/gop-senate-overrides-trump-veto-epstein-files/93279013007/",
+      "image": "https://images.pexels.com/photos/38466098/pexels-photo-38466098.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The dome of the US Capitol in Washington, DC. Congress voted overwhelmingly on Thursday to override President Trump's veto of the Epstein files bill. Photo: Ben Kelsey / Pexels",
+      "related": [],
+      "reviewed": true,
+      "auto": false
+    },
+    {
       "slug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage",
       "headline": "Bank of England holds interest rates at 4% in surprise 5-4 vote — what it means for your mortgage",
       "dek": "The Bank of England kept Bank Rate at 4% on Thursday, defying investors who expected a rise to 4.25%, but warned a further increase could come as soon as February. The ECB raised rates to 2.75% hours later.",
@@ -7184,6 +7214,11 @@
   ],
   "justIn": [
     {
+      "time": "17 Dec, 20:42",
+      "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
+      "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
+    },
+    {
       "time": "17 Dec, 16:43",
       "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote — what it means for your mortgage",
       "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
@@ -7227,11 +7262,6 @@
       "time": "15 Dec, 08:53",
       "text": "Trump signs trade deal with India worth $500 billion — but final tariff rate still not announced",
       "link": "articles/trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced.html"
-    },
-    {
-      "time": "14 Dec, 16:42",
-      "text": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Centre 16",
-      "link": "articles/uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16.html"
     }
   ],
   "liveUpdates": [
@@ -7293,9 +7323,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage",
+  "heroSlug": "congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1",
   "breaking": {
-    "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote — what it means for your mortgage",
-    "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
+    "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
+    "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
   }
 }
