@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold"
+    "heroSlug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics"
   },
   "breaking": {
-    "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
-    "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
+    "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
+    "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
   },
   "articles": [
+    {
+      "slug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
+      "dek": "The House Ethics Committee says it cannot trace more than $450,000 in cash Cory Mills deposited at ATMs in amounts under $10,000. Mills says he kept emergency cash at home since the pandemic and denies wrongdoing toward women. He has not been charged.",
+      "date": "December 18, 2026",
+      "source": "Associated Press",
+      "source_url": "https://www.reflector.com/news/national/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450-000-in/article_d54d0579-cd45-52fd-8189-1684731659d6.html",
+      "related": [],
+      "image": "https://images.pexels.com/photos/20417783/pexels-photo-20417783.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The US Capitol dome in Washington, DC. The House Ethics Committee has referred Representative Cory Mills to the Justice Department over more than $450,000 in unexplained cash deposits. Photo: Ivan Dražić / Pexels",
+      "reviewed": true,
+      "words": 932
+    },
     {
       "slug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold",
       "sections": [
@@ -4414,6 +4432,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 18, 20:43",
+      "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
+      "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
+    },
+    {
       "time": "Dec 18, 04:44",
       "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
       "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
@@ -4457,11 +4480,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 15, 20:44",
       "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
       "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
-    },
-    {
-      "time": "Dec 15, 12:45",
-      "text": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
-      "link": "articles/car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829.html"
     }
   ],
   "liveUpdates": [

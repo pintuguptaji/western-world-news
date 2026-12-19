@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold"
+    "heroSlug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics"
   },
   "breaking": {
-    "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
-    "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
+    "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
+    "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
   },
   "articles": [
+    {
+      "slug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
+      "dek": "The House Ethics Committee says it cannot trace more than $450,000 in cash Cory Mills deposited at ATMs in amounts under $10,000. Mills says he kept emergency cash at home since the pandemic and denies wrongdoing toward women. He has not been charged.",
+      "date": "December 18, 2026",
+      "source": "Associated Press",
+      "source_url": "https://www.reflector.com/news/national/house-ethics-committee-refers-gop-rep-cory-mills-for-criminal-probe-over-450-000-in/article_d54d0579-cd45-52fd-8189-1684731659d6.html",
+      "body": [
+        "The House Ethics Committee has referred Republican Representative Cory Mills of Florida to the Justice Department for a possible criminal investigation, after investigators said they could not establish where more than $450,000 in cash deposited during his time in Congress came from. The committee made its report public on Friday. Mills has not been charged with a crime, and it will now be for the Justice Department to decide whether to investigate.",
+        "Bank records examined by the committee showed a series of cash deposits into Mills's personal checking account at automated teller machines, the Associated Press reported. The deposits were in amounts under $10,000, the federal threshold at which banks must report large cash transactions, and were frequently made within days of each other, sometimes on the same day. At least nine times since 2023, multiple ATM deposits were made on the same day, according to the report. The committee said it could not determine the source of the funds, and that the total amount of cash Mills received is unknown.",
+        "[[IMAGE: https://images.pexels.com/photos/4488456/pexels-photo-4488456.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The US Capitol in Washington, DC, where the House Ethics Committee investigated Representative Cory Mills before referring him to the Justice Department. Photo: Thomas Lin / Pexels]]",
+        "One unidentified woman quoted in the report said Mills kept 'money bags' from various banks in his closet containing tens of thousands of dollars. 'Every time he was coming home, he had cash,' she said, according to the report, adding that people also came to their house with cash. The document was built from more than 4,800 records and interviews with more than 30 witnesses, CNN and the Associated Press reported.",
+        "Mills has offered an explanation for holding large amounts of cash. Before the report was released, he said he had saved the money over a long period and kept it in a safe since the coronavirus pandemic because he feared banks might block access to cash, the Associated Press reported. In a social media post on Thursday, he wrote: 'I pulled money monthly, sometimes weekly, in fear or concern of our bank's uncertainty.' He also said he is a watch and gun collector who buys, sells and trades, recently selling a watch for almost $50,000, he said, and argued how an American uses their money should not concern the government.",
+        "The committee was not persuaded that this accounted for the deposits. It described a 'wide range of misconduct by Representative Mills across his campaign, congressional career, and personal life since he first ran for congressional office,' CNN reported. The New York Post reported that the committee voted on December 2 to make the referral, and that an investigative subcommittee chose to publish its findings in the 'interests of justice' even though Mills is leaving Congress. He is a two-term incumbent who lost his Florida primary in August, so the committee faced a choice between referring the case now and losing jurisdiction when the new Congress begins in January, a point made by both CNN and the Associated Press. It comes in a turbulent final stretch for the outgoing Congress, days after [[LINK: congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1 | Congress voted overwhelmingly to override President Trump's veto of the Epstein files bill]].",
+        "Beyond the cash, the report covered Mills's conduct toward women, which the committee said showed a 'disturbing pattern' that does not reflect creditably on the House. One woman obtained a court order of protection after they broke up, the Associated Press reported. Investigators could not substantiate an allegation of physical assault, but concluded he had harassed two other girlfriends, the New York Post reported. Mills has denied the allegations about his conduct with women, and in his Thursday post he called the panel a joke and accused it of abusing its power, intimidating witnesses and exceeding the scope of its investigation.",
+        "The report also raised foreign-influence and gift-rule concerns. Investigators described 'highly alarming interactions with foreign policy influence efforts,' including an April 2025 trip to meet Syrian President Ahmed Al-Sharaa that the committee said violated House gift rules, the New York Post reported. The committee ordered him to pay $11,159.82 to the US Treasury to remediate impermissible gifts and to amend his financial disclosures, an area where [[LINK: us-house-passes-stock-trading-ban-congress-president-supreme-court-justices | Congress has separately voted to tighten the rules on members trading stock]] to list the unaccounted-for cash and other assets. It also found that a blind trust into which Mills said he had moved ownership of his munitions firm, Pacem, was not created until early 2024, a year after he entered Congress, was not truly blind, and was operated in a way that violated the gift rule, according to the New York Post.",
+        "[[IMAGE: https://images.pexels.com/photos/39524523/pexels-photo-39524523/free-photo-of-us-capitol-building-under-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The US Capitol under a clear blue sky in Washington, DC. The Ethics Committee said it referred the Mills case now because it would lose jurisdiction when he leaves Congress. Photo: Atilla Akdeniz / Pexels]]",
+        "What happens next rests with prosecutors, not Congress. A referral is a recommendation, not a charge, and the Justice Department did not immediately respond to requests for comment on Friday, the Associated Press and the New York Post reported. A message seeking comment was also left with Mills's Washington office. Investigators issued 25 subpoenas for documents and two for testimony and said they did not find all of Mills's testimony credible, according to the New York Post. For Mills, who leaves Congress in January, the unanswered question is the simplest one in the report: where the cash came from.",
+        "Sources: Associated Press, CNN and the New York Post reporting on the House Ethics Committee report, December 18, 2026."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/20417783/pexels-photo-20417783.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The US Capitol dome in Washington, DC. The House Ethics Committee has referred Representative Cory Mills to the Justice Department over more than $450,000 in unexplained cash deposits. Photo: Ivan Dražić / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold",
       "sections": [
@@ -7075,6 +7105,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 18, 20:43",
+      "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
+      "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
+    },
+    {
       "time": "Dec 18, 04:44",
       "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
       "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
@@ -7118,11 +7153,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 15, 20:44",
       "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
       "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
-    },
-    {
-      "time": "Dec 15, 12:45",
-      "text": "Car finance compensation scheme dropped: what 12.1 million drivers must do now to claim £829",
-      "link": "articles/car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829.html"
     }
   ],
   "liveUpdates": [
