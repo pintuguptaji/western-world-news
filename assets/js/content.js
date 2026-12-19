@@ -9,13 +9,42 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics"
+    "heroSlug": "rubio-clears-way-deport-somalis-4400-refugees-without-green-cards"
   },
   "breaking": {
-    "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
-    "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
+    "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
+    "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
   },
   "articles": [
+    {
+      "slug": "rubio-clears-way-deport-somalis-4400-refugees-without-green-cards",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
+      "dek": "Secretary of State Marco Rubio has determined that Somali refugees who have not obtained green cards pose \"serious adverse foreign policy consequences,\" allowing Homeland Security to begin removal proceedings against more than 4,400 people admitted legally to the United States.",
+      "date": "December 19, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/",
+      "body": [
+        "Secretary of State Marco Rubio has cleared the way for the Trump administration to begin deporting thousands of Somali refugees who were admitted to the United States legally but have not obtained green cards. In a determination made on Friday, Rubio said Somali nationals admitted as refugees who have not acquired lawful permanent resident status \"present serious adverse foreign policy consequences\" for the United States, the State Department said.",
+        "The finding, made under the Immigration and Nationality Act, allows the Department of Homeland Security to begin removal proceedings against more than 4,400 Somali nationals, according to the White House. Assistant Secretary of State Dylan Johnson said it would let the department begin \"removal operations against thousands of Somali nationals who have not integrated into American society.\" It was not immediately clear when removals would begin, or whether the administration intends to pursue every one of the 4,400 people identified.",
+        "[[IMAGE: https://images.pexels.com/photos/34331368/pexels-photo-34331368/free-photo-of-crowds-visiting-the-iconic-white-house.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Visitors outside the White House in Washington, DC. The White House said the State Department action sets the stage for removal proceedings against more than 4,400 Somali nationals. Photo: James L / Pexels]]",
+        "More than 150,000 Somalis have been admitted to the United States as refugees since 1991, and about 4,400 of them have not qualified for green cards, the State Department said, according to the Associated Press. Refugees can apply for permanent residency after living in the country for one year, and federal law requires them to apply for a green card after that first year. The vast majority of Somali refugees admitted over the past three decades have since become permanent residents or citizens and are not covered by Friday's determination.",
+        "The State Department did not set out individual conduct by the people covered. Instead, it cited what it described as a continuing terrorist threat from Somalia, saying terrorists use parts of the country as safe havens, and argued that decades of instability had made proper vetting impossible, a \"systemic risk that cannot be mitigated,\" in its words. It also claimed, without presenting evidence in the statement, that Somali refugees disproportionately rely on federal welfare and that significant proceeds from public benefits fraud committed by Somalis in the United States are sent to Somalia. Those claims are the department's; they were not independently established in its announcement.",
+        "Refugee advocates condemned the move and pointed to a problem at the heart of it: many of the people now facing removal may have done what the law asked. The US Citizenship and Immigration Services agency has largely frozen decisions on green card applications from recently arrived refugees, according to Global Refuge, a faith-based resettlement group. \"Our government vetted these families, welcomed them, and asked them to build a life here,\" its president, Krish O'Mara Vignarajah, said. \"They followed the law and did everything that was asked of them. Many have waited months on green card applications that a federal agency has refused to process, and now the same government wants to tear them from their homes over its own delay.\" The group called the determination \"cruel\" and said everyone affected had entered after completing extensive security screening.",
+        "Friday's step is the latest escalation in President Donald Trump's targeting of Somali immigrants, a community he has repeatedly attacked. Trump has called Somalis \"garbage,\" said \"I don't want them in our country,\" and accused them of ripping off the United States, particularly in Minnesota, which has the country's largest Somali community, some 76,000 immigrants from the Horn of Africa nation, Reuters reported. The administration has surged immigration enforcement operations in the Minneapolis area and earlier removed Somalia's Temporary Protected Status designation, stripping deportation relief and work permits from about 1,100 Somalis who received that protection in 2024, with another 1,400 applications pending. The move also follows [[LINK: video-of-ice-detaining-father-and-daughter-while-boarding | other high-profile immigration enforcement cases this year]] that have drawn protests and court challenges, including [[LINK: kilmar-abrego-garcia-leaving-us-for-spain-ending-trump | the long deportation battle involving Kilmar Ábrego García]].",
+        "The determination is not itself a removal order. Each person would still have to be placed in proceedings before an immigration judge, where they can contest deportation and apply for protections such as asylum or withholding of removal. But using a foreign-policy ground against an entire nationality, rather than named individuals, is unusual, and the move is likely to be challenged in court, as other parts of the administration's mass deportation campaign have been. The White House, for its part, framed Friday's action as confronting national security threats, cracking down on crime and stopping exploitation of taxpayers, and asserted that Somali nationals cannot be screened or vetted properly because of conditions in their home country.",
+        "What happens next depends on decisions the administration has not yet announced: how quickly the Department of Homeland Security files cases, whether it pursues all 4,400 people or a smaller group, and how immigration courts, and likely federal judges hearing challenges, treat a blanket foreign-policy finding against people the United States itself admitted as refugees. For the families affected, many of whom have built lives in the United States while waiting on green card applications the government has not decided, the uncertainty begins now.",
+        "Sources: Reuters, CNN and the Associated Press, reporting the State Department and White House statements of Friday, December 18, 2026."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/37772239/pexels-photo-37772239.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Crowds in the departure hall of an airport. Secretary of State Marco Rubio's determination allows removal proceedings against more than 4,400 Somali refugees who have not obtained green cards. Photo: Martijn Stoof / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics",
       "sections": [
@@ -7105,6 +7134,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 19, 04:44",
+      "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
+      "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
+    },
+    {
       "time": "Dec 18, 20:43",
       "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
       "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
@@ -7148,11 +7182,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 16, 08:43",
       "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
       "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
-    },
-    {
-      "time": "Dec 15, 20:44",
-      "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
-      "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
     }
   ],
   "liveUpdates": [

@@ -3406,6 +3406,9 @@ def main():
     files.append(write("search.html", build_search()))
     files.append(write("404.html", build_404()))
     files.append(write("ads.txt", ADS_TXT))
+    # IndexNow key file (Bing/Yandex/Naver/Seznam): proves host control
+    # so new article URLs can be pinged for crawling. Free, no account.
+    files.append(write("294248b759779f3db569496db5903486.txt", "294248b759779f3db569496db5903486" + chr(10)))
     files.append(write("search-index.json", search_index_json()))
     for s in STORIES:
         files.append(write("articles/" + s["slug"] + ".html", build_article(s)))

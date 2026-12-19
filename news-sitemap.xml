@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html</loc>
     <news:news>
       <news:publication>
@@ -65,39 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-17</news:publication_date>
       <news:title>Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>BBC license fee replaced by £150 levy for every household, even if you never watch BBC</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16</news:publication_date>
-      <news:title>FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?</news:title>
     </news:news>
   </url>
 </urlset>

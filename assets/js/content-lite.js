@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics"
+    "heroSlug": "rubio-clears-way-deport-somalis-4400-refugees-without-green-cards"
   },
   "breaking": {
-    "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
-    "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
+    "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
+    "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
   },
   "articles": [
+    {
+      "slug": "rubio-clears-way-deport-somalis-4400-refugees-without-green-cards",
+      "sections": [
+        "politics",
+        "us"
+      ],
+      "section": "politics",
+      "headline": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
+      "dek": "Secretary of State Marco Rubio has determined that Somali refugees who have not obtained green cards pose \"serious adverse foreign policy consequences,\" allowing Homeland Security to begin removal proceedings against more than 4,400 people admitted legally to the United States.",
+      "date": "December 19, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/legal/government/rubio-lays-groundwork-to-deport-somali-refugees-us-2026-12-19/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/37772239/pexels-photo-37772239.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Crowds in the departure hall of an airport. Secretary of State Marco Rubio's determination allows removal proceedings against more than 4,400 Somali refugees who have not obtained green cards. Photo: Martijn Stoof / Pexels",
+      "reviewed": true,
+      "words": 876
+    },
     {
       "slug": "cory-mills-referred-justice-department-450000-cash-deposits-house-ethics",
       "sections": [
@@ -4432,6 +4450,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 19, 04:44",
+      "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
+      "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
+    },
+    {
       "time": "Dec 18, 20:43",
       "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
       "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
@@ -4475,11 +4498,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 16, 08:43",
       "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
       "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
-    },
-    {
-      "time": "Dec 15, 20:44",
-      "text": "Sainsbury's cyber attack: what data was taken and are Christmas orders safe?",
-      "link": "articles/sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe.html"
     }
   ],
   "liveUpdates": [
