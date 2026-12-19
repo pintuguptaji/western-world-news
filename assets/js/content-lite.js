@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "rubio-clears-way-deport-somalis-4400-refugees-without-green-cards"
+    "heroSlug": "security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people"
   },
   "breaking": {
-    "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
-    "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
+    "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
+    "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
   },
   "articles": [
+    {
+      "slug": "security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people",
+      "sections": [
+        "us",
+        "politics"
+      ],
+      "section": "us",
+      "headline": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
+      "dek": "Five people have been arrested over an alleged cash-for-clearance scheme that let more than 1,000 people obtain Secret and Top Secret clearances, with about 240 still using them in government jobs.",
+      "date": "December 19, 2026",
+      "source": "US Department of Justice",
+      "source_url": "https://www.justice.gov/usao-dc/pr/five-charged-cash-clearance-scheme-sold-access-americas-national-clearance-process",
+      "related": [],
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg",
+      "imageCaption": "Illustrative photo: The J. Edgar Hoover Building, headquarters of the FBI in Washington, DC. Buyers who paid for a security clearance have until January 17, 2027 to turn themselves in to the FBI. Photo: Wikimedia Commons (CC BY 2.0)",
+      "reviewed": true,
+      "words": 942
+    },
     {
       "slug": "rubio-clears-way-deport-somalis-4400-refugees-without-green-cards",
       "sections": [
@@ -4450,6 +4468,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 19, 12:44",
+      "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
+      "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
+    },
+    {
       "time": "Dec 19, 04:44",
       "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
       "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
@@ -4493,11 +4516,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 16, 12:43",
       "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
       "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
-    },
-    {
-      "time": "Dec 16, 08:43",
-      "text": "FDA approves a blood test for 50-plus cancers: Galleri price cut to $799 - who can get it and does it work?",
-      "link": "articles/fda-approves-blood-test-for-50-plus-cancers-galleri-price-cut-to-799-who-can-get-it.html"
     }
   ],
   "liveUpdates": [
