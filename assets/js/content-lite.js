@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares"
+    "heroSlug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april"
   },
   "breaking": {
-    "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
-    "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
+    "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
+    "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
   },
   "articles": [
+    {
+      "slug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
+      "dek": "Universal Credit's standard allowance rises to £443.21 a month, PIP's enhanced daily living rate to £118.60 a week and the full new state pension to £250.70. Here is what goes up in April 2027, and what stays frozen.",
+      "date": "December 23, 2026",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+      "related": [],
+      "image": "https://images.pexels.com/photos/30029654/pexels-photo-30029654.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Big Ben in fog on a London street. Benefit and pension rates rise from April 2027, with Universal Credit up by more than inflation and the benefit cap frozen. Photo: Jabez Cutamora / Pexels",
+      "reviewed": true,
+      "words": 889
+    },
     {
       "slug": "trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares",
       "sections": [
@@ -4504,6 +4522,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 23, 16:44",
+      "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
+      "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
+    },
+    {
       "time": "Dec 23, 12:45",
       "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
       "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
@@ -4547,11 +4570,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 17, 08:53",
       "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
       "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
-    },
-    {
-      "time": "Dec 17, 04:43",
-      "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
-      "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
     }
   ],
   "liveUpdates": [

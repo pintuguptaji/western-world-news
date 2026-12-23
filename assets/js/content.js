@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares"
+    "heroSlug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april"
   },
   "breaking": {
-    "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
-    "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
+    "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
+    "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
   },
   "articles": [
+    {
+      "slug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
+      "dek": "Universal Credit's standard allowance rises to £443.21 a month, PIP's enhanced daily living rate to £118.60 a week and the full new state pension to £250.70. Here is what goes up in April 2027, and what stays frozen.",
+      "date": "December 23, 2026",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/government/publications/benefit-and-pension-rates-2027-to-2028/proposed-benefit-and-pension-rates-2027-to-2028",
+      "body": [
+        "Millions of people claiming Universal Credit, PIP or the state pension will see their payments rise from April 2027, under the proposed benefit and pension rates the Department for Work and Pensions has published for 2027/28. Most working-age and disability benefits go up by 3.5%, the state pension by 3.9%, and Universal Credit's standard allowance by more than either, but the benefit cap stays frozen again.",
+        "The increases follow the annual uprating review by Work and Pensions Secretary Pat McFadden. Inflation-linked benefits rise in line with the Consumer Prices Index rate for September 2026, which was 3.5%, while the basic and new state pensions rise by 3.9% in line with average earnings growth in May to July 2026, according to the House of Commons Library. McFadden told Parliament the new rates will mainly come into effect from April 12, 2027. The DWP still labels the figures proposed, because Parliament must approve the uprating order, but they are the rates claimants should plan around.",
+        "Universal Credit gets the biggest percentage rise. The standard allowance for a single person aged 25 or over goes from £424.90 to £443.21 a month, an extra £18.31. A single claimant under 25 rises from £338.58 to £353.87, up £15.29. Couples where one or both partners are 25 or over go from £666.97 to £695.71 a month, and couples both under 25 from £528.34 to £551.11. That is an increase of about 4.3% to 4.5%, above inflation, because the Universal Credit Act 2025 adds an extra uplift on top of the CPI rise, the Commons Library explains.",
+        "Other Universal Credit elements rise by the standard 3.5%. The child element for a first child born on or after April 6, 2017, and for subsequent children, goes from £303.94 to £314.58 a month; the higher rate for a first child born before that date rises from £351.88 to £364.20. The carer element increases from £209.34 to £216.67 a month, and the work allowances, how much some claimants can earn before their payment is reduced, rise to £735 a month at the higher rate and £442 at the lower rate.",
+        "Not every Universal Credit amount goes up. The limited capability for work element stays frozen at £158.76 a month, and the standard limited capability for work and work-related activity amount stays at £217.26 for newer claims. Claimants who were already getting that element before April 2026, or who meet the severe conditions criteria, see theirs rise from £429.80 to £441.41.",
+        "[[IMAGE: https://images.pexels.com/photos/3812750/pexels-photo-3812750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A woman fills up her car at a petrol station. Benefit rates rise in line with September inflation, while everyday costs such as fuel and food keep moving. Photo: Andrea Piacquadio / Pexels]]",
+        "Personal Independence Payment rises by 3.5% across both components. The enhanced daily living rate goes from £114.60 to £118.60 a week, and the standard daily living rate from £76.70 to £79.40. On the mobility side, the enhanced rate rises from £80.00 to £82.80 a week and the standard rate from £30.30 to £31.35. Attendance Allowance moves to the same figures as PIP daily living: £118.60 a week at the higher rate and £79.40 at the lower rate. Carer's Allowance rises from £86.45 to £89.50 a week.",
+        "Pensioners get the 3.9% earnings-linked rise. The full new state pension, for people who reached state pension age on or after April 6, 2016, goes from £241.30 to £250.70 a week, an extra £9.40, worth about £13,036 a year. The full basic state pension under the old system rises from £184.90 to £192.10 a week, up £7.20. Pension Credit's standard minimum guarantee also rises by 3.9%, to £247.30 a week for a single pensioner and £377.40 for a couple.",
+        "One figure does not move at all: the benefit cap. It stays at £1,835 a month for couples and families outside Greater London and £2,110.25 inside the capital, with lower limits for single adults without children. Because other payments are rising while the cap is frozen, more households in high-rent areas could find their total support trimmed back to the cap even as their headline rates increase. It is the fifth year running the cap has been held against inflation.",
+        "Whether the rises leave people better off depends on prices between now and April. The 3.5% figure is locked to last September's inflation, so if living costs climb faster over the winter, the increase will buy less by the time it arrives. [[LINK: uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow | UK inflation was running at 3.6% in November]], slightly above the uprating figure, and the [[LINK: bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage | Bank of England held interest rates at 4%]] this month while warning a rise could still come. For renters and mortgage holders on benefits, housing costs will decide how far the extra money stretches.",
+        "Claimants do not need to apply for the increases: the new rates are applied automatically to existing awards from April, although Universal Credit is paid monthly in arrears, so the first full payment at the new rate may not land until May depending on assessment periods. Check your award letter against the new figures, especially if you get the health elements or are close to the cap. The full table of proposed rates is on GOV.UK.",
+        "Sources: Department for Work and Pensions, proposed benefit and pension rates 2027 to 2028 (GOV.UK); House of Commons Library, Benefits Uprating 2027/28 briefing."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/30029654/pexels-photo-30029654.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: Big Ben in fog on a London street. Benefit and pension rates rise from April 2027, with Universal Credit up by more than inflation and the benefit cap frozen. Photo: Jabez Cutamora / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares",
       "sections": [
@@ -7233,6 +7264,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 23, 16:44",
+      "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
+      "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
+    },
+    {
       "time": "Dec 23, 12:45",
       "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
       "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
@@ -7276,11 +7312,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 17, 08:53",
       "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
       "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
-    },
-    {
-      "time": "Dec 17, 04:43",
-      "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
-      "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
     }
   ],
   "liveUpdates": [
