@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html</loc>
     <news:news>
       <news:publication>

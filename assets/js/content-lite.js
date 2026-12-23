@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people"
+    "heroSlug": "luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson"
   },
   "breaking": {
-    "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
-    "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
+    "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
+    "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
   },
   "articles": [
+    {
+      "slug": "luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson",
+      "sections": [
+        "us",
+        "politics"
+      ],
+      "section": "us",
+      "headline": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
+      "dek": "A federal judge in Manhattan sentenced Luigi Mangione to 35 years and five months for stalking and killing UnitedHealthcare CEO Brian Thompson, above the guideline range but short of the life term prosecutors wanted. He still faces a New York state murder trial in February.",
+      "date": "December 19, 2026",
+      "source": "Associated Press",
+      "source_url": "https://www.wvlt.tv/2026/12/18/luigi-mangione-be-sentenced-federal-charges-killing-unitedhealthcare-ceo/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/12564034/pexels-photo-12564034.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The New York County Courthouse in Manhattan. Mangione was sentenced in federal court in Manhattan on Friday and still faces a state murder trial in New York in February. Photo: Dustin D. / Pexels",
+      "reviewed": true,
+      "words": 921
+    },
     {
       "slug": "security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people",
       "sections": [
@@ -4468,6 +4486,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 19, 16:44",
+      "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
+      "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
+    },
+    {
       "time": "Dec 19, 12:44",
       "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
       "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
@@ -4511,11 +4534,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 16, 16:44",
       "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
       "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
-    },
-    {
-      "time": "Dec 16, 12:43",
-      "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
-      "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
     }
   ],
   "liveUpdates": [

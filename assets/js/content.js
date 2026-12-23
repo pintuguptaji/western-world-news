@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people"
+    "heroSlug": "luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson"
   },
   "breaking": {
-    "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
-    "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
+    "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
+    "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
   },
   "articles": [
+    {
+      "slug": "luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson",
+      "sections": [
+        "us",
+        "politics"
+      ],
+      "section": "us",
+      "headline": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
+      "dek": "A federal judge in Manhattan sentenced Luigi Mangione to 35 years and five months for stalking and killing UnitedHealthcare CEO Brian Thompson, above the guideline range but short of the life term prosecutors wanted. He still faces a New York state murder trial in February.",
+      "date": "December 19, 2026",
+      "source": "Associated Press",
+      "source_url": "https://www.wvlt.tv/2026/12/18/luigi-mangione-be-sentenced-federal-charges-killing-unitedhealthcare-ceo/",
+      "body": [
+        "Luigi Mangione has been sentenced to 35 years and five months in federal prison for stalking and killing UnitedHealthcare chief executive Brian Thompson, the executive shot dead on a Manhattan sidewalk in December 2024. The sentence, handed down on Friday, was longer than the term recommended under federal sentencing guidelines, but it stopped short of the life sentence prosecutors and Thompson's family had asked for.",
+        "Mangione, 28, pleaded guilty in August to two federal counts of stalking with the intent to kill. In doing so he admitted that he had trailed Thompson, who was 50, to UnitedHealth Group's annual investor conference in midtown Manhattan and shot him early on December 4, 2024. US District Judge Margaret Garnett announced the 425-month sentence after a hearing that lasted more than five hours, Reuters reported.",
+        "The judge said the crime was an assassination and called it an unfathomable act of deep moral evil, according to the Associated Press. She rejected the prosecution's argument that the killing amounted to terrorism, but she also refused to treat it as an ordinary crime. A civilized society, she said, cannot accept that a person can be gunned down in the street because of what they do for a living or what they believe.",
+        "[[IMAGE: https://images.pexels.com/photos/6077326/pexels-photo-6077326.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A judge's gavel on a courtroom desk. Mangione's federal sentence of 35 years and five months was above the 24-to-30-year range in the federal sentencing guidelines. Photo: Katrin Bolovtsova / Pexels]]",
+        "Prosecutors had pressed for life in prison. Assistant US Attorney Dominic Gentile told the court that Mangione wanted to send a message and inspire other acts of violence, pointing to the words delay, deny and depose scrawled on the spent ammunition left at the scene. He said Mangione's name had since been invoked in connection with murders, arson and shootings across the country, and he described the emergence of copycats as the outcome Mangione intended.",
+        "Mangione's lawyers asked for no more than 25 years, arguing that his capacity for rehabilitation and redemption should not be extinguished forever. Federal guidelines called for 24 to 30 years. Judge Garnett went above that range, saying more time fit the crime, while noting that it is rare for a defendant who has pleaded guilty to receive a life sentence.",
+        "Before the sentence was announced, Mangione apologised to Thompson's family and rejected the way some of his supporters have portrayed him. The narrative that he could be the hero and Thompson the villain, he said, was completely backwards and a grave injustice. He said anger over the health insurance system and despair over chronic pain from a back injury had driven him, but he called his own reasoning evil and said violence was not justified.",
+        "His defense lawyer, Karen Friedman Agnifilo, told the court that Mangione had lost sensation below the waist after back surgery and had been in prolonged despair, with physical and mental health problems that clouded his judgment. Prosecutors disputed how disabling his pain had been, noting that surveillance video on the day of the killing showed him carrying what appeared to be a heavy bag and later fleeing on a bicycle.",
+        "Thompson's widow, Paulette, told the court that while their sons were trying to come to terms with their father's murder, they had to watch strangers vilify the man they knew and loved. The killer did not murder a symbol, she said. He murdered Brian. Thompson's mother, Patricia, said she hoped the thought of a mother's broken heart would haunt Mangione for the rest of his life.",
+        "After the hearing, the family said they were deeply disappointed, arguing that the sentence did not fully reflect the severity of the crime or the loss they had suffered. Jamie McDonald, the top federal prosecutor in Manhattan, said the sentence should serve as a clear warning that no one can impose their beliefs through violence. Mangione may appeal the sentence.",
+        "The killing had turned Mangione into an unlikely hero for some Americans frustrated with a health system they believe puts profits before patients, and his legal defense fund had raised more than $1.6 million from online donors by December 17, Reuters reported. Supporters packed rows of the courtroom gallery on Friday and others rallied outside, even as Mangione himself pushed back against being lionised. It is the latest high-profile federal sentencing in New York's courts, following cases such as [[LINK: john-bolton-sentenced-to-six-months-in-prison-classified-documents-case | the sentencing of former national security adviser John Bolton]] earlier this year.",
+        "Mangione's legal troubles are not over. He still faces a separate trial in New York state court on charges including second-degree murder, weapons possession and forgery, brought by Manhattan District Attorney Alvin Bragg. If convicted of the top charge there, he could face 25 years to life in prison. That trial is scheduled to begin on February 9, although his lawyers have said they will appeal a ruling that rejected their bid to dismiss the state case on double jeopardy grounds, which could delay it.",
+        "Judge Garnett said she intends the federal sentence to run at the same time as any state sentence, because both cases arise from the same conduct, CNN reported. The state judge, Gregory Carro, will not be legally bound by that view, but legal experts told CNN it would carry weight, and that Mangione's admissions in federal court are likely to be used against him in the state case. Either way, Friday's sentence means Mangione, who will be in his sixties before the federal term ends, faces decades behind bars.",
+        "Sources: Associated Press; Reuters; CNN."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/12564034/pexels-photo-12564034.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: The New York County Courthouse in Manhattan. Mangione was sentenced in federal court in Manhattan on Friday and still faces a state murder trial in New York in February. Photo: Dustin D. / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people",
       "sections": [
@@ -7167,6 +7200,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 19, 16:44",
+      "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
+      "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
+    },
+    {
       "time": "Dec 19, 12:44",
       "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
       "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
@@ -7210,11 +7248,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 16, 16:44",
       "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
       "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
-    },
-    {
-      "time": "Dec 16, 12:43",
-      "text": "UK inflation holds at 3.6%: will the Bank of England raise interest rates tomorrow, and what it means for your mortgage",
-      "link": "articles/uk-inflation-holds-at-3-6-percent-will-bank-of-england-raise-interest-rates-tomorrow.html"
     }
   ],
   "liveUpdates": [
