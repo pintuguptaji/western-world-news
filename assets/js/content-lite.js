@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson"
+    "heroSlug": "trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares"
   },
   "breaking": {
-    "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
-    "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
+    "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
+    "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
   },
   "articles": [
+    {
+      "slug": "trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares",
+      "sections": [
+        "business-finance",
+        "us"
+      ],
+      "section": "business-finance",
+      "headline": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
+      "dek": "Millions of children already have a Trump Account waiting in their name. The $1,000 government deposit for babies born from 2025 to 2028 is not automatic, though, parents still have to claim the account and file one form.",
+      "date": "December 23, 2026",
+      "source": "NPR",
+      "source_url": "https://www.kdlg.org/as-heard-on-npr/2026-12-20/what-to-know-about-trump-accounts-and-their-1-000-gift",
+      "related": [],
+      "image": "https://images.pexels.com/photos/27176467/pexels-photo-27176467.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A mother and her baby look at a smartphone together on a sofa at home. Parents claim a child's Trump Account through the official app or TrumpAccounts.gov, then file Form 4547 for the $1,000 deposit. Photo: Helena Lopes / Pexels",
+      "reviewed": true,
+      "words": 866
+    },
     {
       "slug": "luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson",
       "sections": [
@@ -4486,6 +4504,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 23, 12:45",
+      "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
+      "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
+    },
+    {
       "time": "Dec 19, 16:44",
       "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
       "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
@@ -4529,11 +4552,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 17, 04:43",
       "text": "Strait of Hormuz news: Iran says four oil tankers are on fire as Brent jumps to $88, what it means for gas prices",
       "link": "articles/strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars.html"
-    },
-    {
-      "time": "Dec 16, 16:44",
-      "text": "BBC license fee replaced by £150 levy for every household, even if you never watch BBC",
-      "link": "articles/bbc-license-fee-replaced-by-150-levy-for-every-household-even-if-you-never-watch-bbc.html"
     }
   ],
   "liveUpdates": [
