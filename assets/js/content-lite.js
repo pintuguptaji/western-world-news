@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee"
+    "heroSlug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut"
   },
   "breaking": {
-    "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
-    "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
+    "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+    "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
   },
   "articles": [
+    {
+      "slug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut",
+      "sections": [
+        "war-conflict",
+        "europe"
+      ],
+      "section": "war-conflict",
+      "headline": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+      "dek": "Ballistic missiles and 73 drones struck Ukraine barely an hour after the 48-hour Christmas truce expired, killing one person in Kyiv, wounding 13 and cutting water to much of the capital. Two more holiday ceasefires are still scheduled.",
+      "date": "December 26, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
+      "related": [],
+      "image": "https://images.pexels.com/photos/8735108/pexels-photo-8735108.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An aerial view of Kyiv and the Dnipro River. Water supplies were disrupted on both banks of the river after Saturday's strikes. Photo: Daniel Eliashevsky / Pexels",
+      "reviewed": true,
+      "words": 915
+    },
     {
       "slug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee",
       "sections": [
@@ -4576,6 +4594,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 26, 08:46",
+      "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+      "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
+    },
+    {
       "time": "Dec 24, 14:20",
       "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
       "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
@@ -4619,14 +4642,14 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 18, 20:43",
       "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
       "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
-    },
-    {
-      "time": "Dec 18, 04:44",
-      "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
-      "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
     }
   ],
   "liveUpdates": [
+    {
+      "time": "Dec 26",
+      "headline": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+      "text": "Ballistic missiles and 73 drones struck Ukraine barely an hour after the 48-hour Christmas truce expired, killing one person in Kyiv, wounding 13 and cutting water to much of the capital. Two more holiday ceasefires are still scheduled."
+    },
     {
       "time": "Dec 14",
       "headline": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
@@ -4671,11 +4694,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 1",
       "headline": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
       "text": "After about three hours at Mar-a-Lago, the two leaders said security guarantees were nearly settled and it would be clear within weeks whether a deal is possible, but the fate of the Donbas and the Zaporizhzhia nuclear plant remain open."
-    },
-    {
-      "time": "Nov 29",
-      "headline": "Zelenskyy says Ukraine ready for ceasefire along current front line",
-      "text": "Ukraine's president told Al Jazeera Kyiv is ready to stop fighting where its forces stand and move to diplomacy, calling the offer \"a very big compromise\", but he will not recognize Russia's annexation of Ukrainian land."
     }
   ],
   "mostRead": [

@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee"
+    "heroSlug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut"
   },
   "breaking": {
-    "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
-    "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
+    "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+    "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
   },
   "articles": [
+    {
+      "slug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut",
+      "sections": [
+        "war-conflict",
+        "europe"
+      ],
+      "section": "war-conflict",
+      "headline": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+      "dek": "Ballistic missiles and 73 drones struck Ukraine barely an hour after the 48-hour Christmas truce expired, killing one person in Kyiv, wounding 13 and cutting water to much of the capital. Two more holiday ceasefires are still scheduled.",
+      "date": "December 26, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/25/europe/russia-ukraine-attacks-ceasefire-ends-intl-hnk",
+      "body": [
+        "Russia resumed ballistic missile and drone attacks on Ukraine in the early hours of Saturday, about an hour after a 48-hour Christmas ceasefire expired, killing one person and wounding 13 in Kyiv and cutting water supplies across much of the capital, Ukrainian authorities said. The strikes ended the first of three holiday pauses brokered by the United States and ignored calls from Ukraine and European leaders to extend the truce.",
+        "The ceasefire ran out at 11pm Kyiv time on Friday, 21:01 GMT, after two days in which major long-range attacks largely stopped. Explosions were heard in Kyiv on either side of midnight, AFP journalists reported, and Mayor Vitali Klitschko warned residents shortly afterwards that the capital was under ballistic missile attack and should stay in shelters. Ukraine's Air Force said Russia launched ballistic missiles and 73 long-range strike drones between the end of the ceasefire and 8:30am local time, targeting Kyiv as well as the Zaporizhzhia and Donetsk regions, according to CNN.",
+        "In the capital, a five-storey residential building was hit, the Kyiv city administration said, and the State Emergency Service put the toll at one person killed and 13 wounded. That was higher than the 11 wounded reported by the city's military administration in the first hours, a sign that rescue teams were still working through the damage on Saturday morning. Klitschko said an infrastructure facility had also been struck, disrupting water supplies on the left bank of the Dnipro River and in parts of the right bank, in a city where thousands of residents were already without heating from earlier attacks on energy facilities.",
+        "[[IMAGE: https://images.pexels.com/photos/11849382/pexels-photo-11849382.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A Ukrainian flag flies beside a damaged building. Kyiv residents were told to shelter again barely an hour after the Christmas ceasefire expired. Photo: Serhii Bondarchuk / Pexels]]",
+        "The attacks were not limited to Kyiv. Authorities in the southeastern city of Zaporizhzhia said strikes there killed an elderly woman and wounded two men, AFP reported, while officials in the central Vinnytsia region and the southern Kherson region also reported Russian strikes during the night. Russia's Defense Ministry confirmed it had struck Kyiv, saying it targeted a power plant that it alleged supplied military production facilities. Moscow offered no evidence for that claim in the reports, and Ukrainian officials have not identified the infrastructure site that was hit.",
+        "The speed of the resumption mattered because the pause had, by the standards of this war, largely held. The US military said on Friday that both countries had halted major long-range attacks during the ceasefire, Reuters reported, and President Donald Trump called the truce \"a great thing\" on Christmas Eve, saying it would be fantastic if it could stay that way. The three 48-hour pauses, for Christmas, the New Year and Orthodox Christmas in January, were agreed earlier this month after Trump spoke separately with Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy, as [[LINK: trump-says-putin-agreed-to-ukraine-holiday-ceasefire-as-prisoner-swap-agreed | Western World News reported when the holiday ceasefires were announced]].",
+        "That did not mean the front line was quiet. Each side accused the other of thousands of violations during the 48 hours, mostly drone strikes and shelling near the front. Ukraine's General Staff accused Russia of almost 7,400 violations and said Russian attacks during the truce killed one civilian and multiple military personnel, while Russia's Defense Ministry accused Ukraine of more than 3,500 violations, according to CNN; AFP put Moscow's figure at over 3,000 breaches. The claims could not be independently verified, but they show the agreement restrained long-range strikes on cities rather than stopping the fighting.",
+        "Ukraine and its European partners had tried to turn the pause into something longer. On Thursday, Zelenskyy and the leaders of Britain, France, Germany, Italy and Poland, together with the European Union, called for the ceasefire to remain in place after Christmas, calling it a unique opportunity to move towards a more permanent peace. The Kremlin rebuffed a Ukrainian proposal to extend the truce through to January 8, and Putin told a television interviewer that Moscow had received no proposal other than the three two-day periods. The missiles over Kyiv a few hours after the deadline were, in effect, Moscow's answer.",
+        "For residents of the capital, the pattern is familiar and grinding. [[LINK: russia-daytime-missile-attack-on-kyiv-kills-five | An earlier daytime missile attack on Kyiv killed five people and wounded 58]], and repeated strikes on power and heating infrastructure have left neighbourhoods facing winter nights without heat or water. Saturday's water outages, on top of existing heating damage, show how quickly a two-day pause can be undone: one night of strikes was enough to put large parts of a city of millions back into emergency mode.",
+        "Two more 48-hour ceasefires are still scheduled, one covering the New Year period and one for Orthodox Christmas in January, and Russia's TASS news agency said both were expected to follow. Whether they hold as well as the Christmas pause did, and whether either side uses them to push for a wider settlement, is now the open question. US-led negotiations on a permanent end to the war have produced little beyond prisoner exchanges and these short truces, while Russia still demands sweeping concessions and occupies around a fifth of Ukraine. For now, the pauses are exactly that: pauses, measured in hours, between rounds of attacks.",
+        "Sources: CNN, reporting Ukrainian Air Force, Kyiv city administration and State Emergency Service statements, December 26, 2026; AFP via The Times of Israel, December 26, 2026; Reuters via the Bangkok Post, December 26, 2026."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/8735108/pexels-photo-8735108.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An aerial view of Kyiv and the Dnipro River. Water supplies were disrupted on both banks of the river after Saturday's strikes. Photo: Daniel Eliashevsky / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee",
       "sections": [
@@ -7371,6 +7401,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 26, 08:46",
+      "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+      "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
+    },
+    {
       "time": "Dec 24, 14:20",
       "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
       "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
@@ -7414,14 +7449,14 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 18, 20:43",
       "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
       "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
-    },
-    {
-      "time": "Dec 18, 04:44",
-      "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
-      "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
     }
   ],
   "liveUpdates": [
+    {
+      "time": "Dec 26",
+      "headline": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
+      "text": "Ballistic missiles and 73 drones struck Ukraine barely an hour after the 48-hour Christmas truce expired, killing one person in Kyiv, wounding 13 and cutting water to much of the capital. Two more holiday ceasefires are still scheduled."
+    },
     {
       "time": "Dec 14",
       "headline": "UK accuses Russia of cyberattack on energy sector as Burnham sanctions FSB Center 16",
@@ -7466,11 +7501,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 1",
       "headline": "Trump and Zelenskyy 'a lot closer' to Ukraine peace deal after Florida talks, but Donbas still unresolved",
       "text": "After about three hours at Mar-a-Lago, the two leaders said security guarantees were nearly settled and it would be clear within weeks whether a deal is possible, but the fate of the Donbas and the Zaporizhzhia nuclear plant remain open."
-    },
-    {
-      "time": "Nov 29",
-      "headline": "Zelenskyy says Ukraine ready for ceasefire along current front line",
-      "text": "Ukraine's president told Al Jazeera Kyiv is ready to stop fighting where its forces stand and move to diplomacy, calling the offer \"a very big compromise\", but he will not recognize Russia's annexation of Ukrainian land."
     }
   ],
   "mostRead": [
