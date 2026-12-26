@@ -9,13 +9,120 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april"
+    "heroSlug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee"
   },
   "breaking": {
-    "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
-    "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
+    "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
+    "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
   },
   "articles": [
+    {
+      "slug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee",
+      "sections": [
+        "business-finance",
+        "us"
+      ],
+      "section": "business-finance",
+      "headline": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
+      "dek": "Costco has recovered $489 million in refunds from Trump's struck-down IEEPA tariffs and says most of it is going back to members as lower prices. Here are the 13 items named, the four exact price cuts, why there is no check to claim, and when the savings run out.",
+      "date": "December 24, 2026",
+      "source": "CFO Dive",
+      "source_url": "https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/",
+      "body": [
+        "Costco members will not get a check in the post from the warehouse club's $489 million tariff refund. They are getting the money another way: lower shelf prices on some of the items they buy most, from ribeye steaks and ground beef to Kirkland Signature coffee, toilet paper and baby wipes.",
+        "Chief financial officer Gary Millerchip told analysts on the company's December 10 earnings call: “Our commitment is to give the majority of tariff refunds back to members.” Chief executive Ron Vachris said Costco was aiming at its highest-volume lines so the saving reached as many members as possible, rather than spreading a thin discount across the whole warehouse.",
+        "## Where the $489 million came from",
+        "The money is a refund of duties Costco paid under President Donald Trump's tariffs imposed through the International Emergency Economic Powers Act, known as IEEPA. On February 20 the Supreme Court struck those tariffs down, ruling the law did not authorise them, although the court did not itself decide whether importers would get their money back, the Associated Press reported.",
+        "Refunds have since flowed back to companies that paid the duties. Costco collected about $184 million in its fiscal fourth quarter, then another $305 million in the quarter that ended on November 22, $289 million in refunds plus $16 million in interest, Millerchip said. That took the total recovered to $489 million, more than 90% of what the company expects to receive.",
+        "[[IMAGE: https://images.pexels.com/photos/6590644/pexels-photo-6590644.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: US dollar bills. Costco has recovered $489 million in tariff refunds and interest and says the majority will go back to members through lower prices. Photo: Sergei Starostin / Pexels]]",
+        "That earlier $184 million already helped cut prices on walnuts, coffee and black pepper. The new round targets the weekly shop, at a time when [[LINK: us-inflation-eases-to-3-7-percent-in-november-as-gas-prices-fall-core-inflation-stays-hot | US inflation was still running at 3.7% in November]].",
+        "## The 13 items Costco says got cheaper",
+        "On the earnings call, Vachris named nine products whose prices Costco had reduced using the refunds: ribeye steaks, Kirkland Signature bath tissue, Kirkland Signature beef sticks, Kirkland Signature organic maple syrup, Kirkland Signature whole bean coffee, Kirkland Signature baby wipes, Vital Proteins collagen and pre-lit Christmas trees, plus $7 off ground beef in the week of the call, a line he described as one of Costco's highest-volume products.",
+        "Four more Kirkland Signature cuts came with exact prices. Organic extra virgin olive oil fell from $16.89 to $15.59, a three-pack of organic honey from $19.69 to $17.79, shredded Parmesan cheese from $19.99 to $17.99, and macadamia nuts from $15.69 to $13.99.",
+        "One honest caveat matters here. Vachris tied the ground beef, toilet paper, coffee and maple syrup cuts directly to the tariff refunds. The four priced Kirkland items were given by Millerchip as examples of Costco's ongoing habit of trimming prices where it can, so not every one of those four cuts is clearly refund money. Costco has not published a complete list of reduced items, an end date for each cut, or a dollar total for the savings, and prices can vary by warehouse.",
+        "## Why there is no refund check to claim",
+        "Some members have asked why they are not simply sent their share, and Costco is among several retailers facing proposed class action lawsuits from customers who want refunds for the specific goods they bought rather than lower prices now, CFO Dive reported. There is no claim form and no member payment under Costco's plan: if you do not buy the discounted items, you do not see the money.",
+        "The company's argument is practical. Tariffs reached shoppers indirectly, through higher prices across whole ranges, rather than as a separate charge on a receipt that could now be reversed item by item. Cutting the price of toilet paper, coffee and ground beef, things most members buy again and again, is Costco's way of returning value to the broadest group. Vachris said the lower prices had resonated strongly, with unit sales more than doubling on some lines.",
+        "FedEx, by contrast, has begun issuing $800 million in refunds to customers who originally paid the charges, with no need to apply, and UPS and DHL have pledged the same, the Associated Press reported. Shippers collected duties directly, so they can refund them directly.",
+        "## How long the cheaper prices last",
+        "Not indefinitely. Millerchip said Costco would keep investing the refunds in lower prices through its second fiscal quarter, which runs into mid-February, and that this would be the last quarter in which IEEPA refunds and the related price cuts affect its results. The net effect turns negative in that quarter: Costco will spend more of the money it has already received on price cuts than it gets back in new refunds, because more than 90% of the expected total is already in hand.",
+        "The refunds added 26 cents a share to first-quarter earnings, when net sales rose 12.7% to about $74.4 billion. Whether lower prices survive once the money is spent is the question for Costco's next report, inside a wider [[LINK: trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced | tariff landscape that is still shifting under new trade deals]].",
+        "For members, the practical move is simple: check the price tags on the 13 items above over the next few weeks, especially ground beef, coffee and toilet paper, while the refund-funded cuts run into February. Just do not wait for a check, under Costco's plan, the refund only reaches you at the till.",
+        "Sources: CFO Dive, Costco recoups $489M in tariff refunds with inflows to ebb, CFO says, December 11, 2026 (https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/); Fast Company, Costco's $489 million tariff refund could make your next shopping trip cheaper, December 22, 2026 (https://www.fastcompany.com/91662452/costcos-489-million-tariff-refund-could-make-your-next-shopping-trip-cheaper); TheStreet, Costco is bringing lower prices to popular items in 2027, December 23, 2026 (https://www.thestreet.com/retail/costco-is-bringing-lower-prices-to-popular-items-in-2027)."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A shopping cart in a supermarket. Costco says the majority of its $489 million in tariff refunds will reach members through lower prices on high-volume items such as ground beef, coffee and toilet paper. Photo: Christian Naccarato / Pexels",
+      "reviewed": true
+    },
+    {
+      "slug": "morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
+      "dek": "New private parking rules covering Morrisons, Tesco, Asda and every other supermarket car park in England, Scotland and Wales took effect on December 21. Here is the time you now get to arrive and leave, and how an honest mistake is capped at £20 instead of £100.",
+      "date": "December 24, 2026",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/government/publications/private-parking-code-of-practice",
+      "body": [
+        "If you are heading to Morrisons, Tesco or Asda for the last Christmas shop, or back out for the Boxing Day sales, the rules in the car park outside are now in your favor. The government's Private Parking Code of Practice came into force on Monday December 21 across England, Scotland and Wales, and it gives every driver guaranteed time to arrive, decide and leave before a charge can be issued.",
+        "This is not a Morrisons, Tesco or Asda policy. It is a statutory code covering private car parks generally, supermarkets, retail parks, hospitals and service stations, replacing the industry's own rulebook. Operators are expected to follow it from December 21, with a short transition period for some standards.",
+        "## Five minutes to decide, 10 minutes to leave",
+        "The headline protection is time, in two separate windows. First comes a consideration period when you arrive: at least five minutes at most private sites to drive in, read the signs and decide whether to stay. At large free car parks with 500 or more spaces, that minimum rises to 10 minutes. If you read the terms and choose not to park, you should be able to leave without a charge. Pre-booked parking is the exception, because the terms were shown when you booked.",
+        "Second comes a grace period at the end: generally at least 10 minutes after your paid or permitted time runs out to get back to the car and drive out. At a supermarket, where parking is tied to visiting the shop, the practical minimum is five minutes on arrival and 10 minutes to leave. The two windows do different jobs and cannot be added together to claim 15 minutes of free parking, the code says so expressly.",
+        "[[IMAGE: https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A shopping cart in a supermarket. New private parking rules give drivers at Morrisons, Tesco, Asda and other stores five minutes to decide whether to park and 10 minutes to leave. Photo: Christian Naccarato / Pexels]]",
+        "The grace period is a buffer against the queue at the till, not extra free shopping time, and it applies where you have otherwise kept to the terms. Clearly signed short-stay areas offering under 30 minutes get the five minutes to decide but no grace period.",
+        "## Honest mistakes capped at £20 on appeal",
+        "The maximum private parking charge stays at £100, with a discount of at least 40%, bringing it to £60, if you pay within 14 days. What changes is how genuine mistakes are treated. If you appeal successfully and can show evidence of a minor mistake, the charge is reduced to a maximum of £20. That covers paying but entering the wrong registration, such as a partner's or your previous car's; holding a valid permit but forgetting to display it; and being entitled to park but failing to register your vehicle at the terminal. The RAC says the protection can also extend to repeat mistakes in these categories.",
+        "Some charges must be canceled altogether on appeal where circumstances were outside the driver's control, breakdowns, medical emergencies, delayed appointments, childcare issues or faulty payment machines, the RAC says. A new Appeals Charter sets out when charges must be canceled or reduced.",
+        "The RAC says a record 17 million parking tickets were sent to drivers this year, 8.5 million more than in 2019. Its head of policy, Simon Williams, called the code a landmark day for drivers. See also our guide to [[LINK: car-finance-compensation-scheme-dropped-what-12-1-million-drivers-must-do-now-to-claim-829 | car finance compensation and what drivers must do to claim]].",
+        "## What has not changed",
+        "The code does not make supermarket parking free, and it sets no national time limit. If your local store allows two hours, it still allows two hours, what changes is the margin around that limit, and what happens when you make a genuine mistake. It does not cover council car parks or on-street parking, which follow separate rules, and it does not apply in Northern Ireland. Crucially, it is not retrospective: the government says the standards do not apply to contraventions or disputes from before December 21, so a ticket from last week does not disappear.",
+        "One cost has not moved: operators can still add debt recovery fees of up to £70, taking a £100 charge to £170. The government will review those fees in early 2027. Operators that break the code risk losing access to DVLA keeper data, and independent bodies will certify and audit them.",
+        "## If a charge lands on your doormat",
+        "Do not ignore it: a private parking charge is still an enforceable invoice. You normally have 28 days to appeal to the operator, so keep the evidence, payment receipt, a photo of the signs, your permit or Blue Badge, because the £20 cap and cancellations depend on showing what happened. Appeal decision-makers must now have no links to the parking industry.",
+        "For shoppers this week, the practical change is simple. You get five minutes to decide, 10 minutes to leave, and a £20 ceiling instead of £100 when the mistake was honest and you can prove it. The time limit on the sign is still the limit, but being three minutes late back to the car after the Christmas shop should no longer cost you £100. Household budgets are under pressure elsewhere too, as our [[LINK: benefit-increases-2027-universal-credit-pip-state-pension-rates-april | guide to 2027 benefit increases]] sets out.",
+        "Sources: GOV.UK, Private Parking Code of Practice (https://www.gov.uk/government/publications/private-parking-code-of-practice), in force December 21, 2026; RAC, Private Parking Code of Practice comes into force, December 2026."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/4969878/pexels-photo-4969878.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A woman driving her car. New private parking rules at Morrisons, Tesco, Asda and other supermarket car parks give drivers five minutes to decide whether to park and a 10-minute grace period to leave. Photo: Maria Orlova / Pexels",
+      "reviewed": true
+    },
+    {
+      "slug": "canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills",
+      "sections": [
+        "business-finance",
+        "world"
+      ],
+      "section": "business-finance",
+      "headline": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
+      "dek": "Ottawa told households to hold emergency cash in case a cyberattack knocks out digital payments. Some branches then ran out of small bills. Here is what the government actually advised, and why there is no attack and no bank run.",
+      "date": "December 24, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116",
+      "body": [
+        "Canada's government has told households to keep enough cash at home to cover about 72 hours of essential spending, in small bills, in case a cyberattack knocks out digital payments, and some bank branches have already run short of the very notes people were told to hold. There has been no attack on Canada's banks and no warning that one is imminent. The shortages are demand-driven: many customers taking out small amounts at once, on top of Christmas shopping.",
+        "Global News reported on Tuesday that a teller at a Royal Bank of Canada branch in Ottawa said it ran out of cash last week as customers acted on the advice and withdrew money for Christmas gifts. The branch has since increased its cash deliveries and lifted its withdrawal restrictions. Of five TD Bank branches visited in Ottawa the same day, four had no withdrawal limits although demand had risen; the fifth had run out of $5 and $10 bills and could not arrange extra deliveries.",
+        "In Kelowna, British Columbia, Colin MacDonald said he asked for $20 bills to cover 72 hours of expenses and was told the teller had only $140 in twenties left. Another Kelowna customer could not get the $5 or $10 bills he asked for. Reuters, reporting from Toronto on Wednesday, likewise found branches with larger bills but out of C$5 or smaller bills in ATMs.",
+        "[[IMAGE: https://images.pexels.com/photos/5699376/pexels-photo-5699376.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A customer counts cash withdrawn from an ATM. Some Canadian branches ran short of $5, $10 and $20 bills after Ottawa advised households to keep emergency cash. Photo: RODNAE Productions / Pexels]]",
+        "The advice comes from a digital disruption checklist published by the Canadian Center for Cyber Security on December 15, with the federal Action Plan to Strengthen Canadian Cyber Resilience. Households should keep a small amount of emergency cash in small bills, more than one way to pay, printed copies of essential records, written phone numbers and meeting places, and supplies for at least 72 hours. The finance minister's office clarified that the cash should cover 72 hours of essential goods, in small amounts varying by household. Bank of Canada Governor Tiff Macklem gave similar advice that day. The point is three days of food, fuel, medicine and transport if cards and banking apps stop working, not emptying an account.",
+        "Prime Minister Mark Carney has warned cyberattacks could sever networks woven into daily life, including financial systems. \"There are possibilities of urban centers and others being shut off for a period of time because of cyberattacks, or some networks being shut off. So we have to prepare for that as individuals,\" he said in Ottawa last week, stressing this is preparation, not a warning of an imminent attack. The threat assessment behind the plan calls offensive cyber activity \"very likely\", 75 to 89 per cent probability on analysts' judgement, to harm Canada over the next two years, naming Russia and China. Britain made a similar claim this month, [[LINK: uk-accuses-russia-of-cyberattack-on-energy-sector-as-burnham-sanctions-fsb-center-16 | accusing Russia of attacking its energy sector]].",
+        "Confusion over deposit insurance added to the rush. On December 17 the Canada Deposit Insurance Corporation posted that it does not cover deposit losses caused by fraud or theft from cyberattacks. Its head later apologised for the confusion and clarified that deposit insurance would kick in if a member institution failed due to a cyberattack. Eligible deposits remain insured if a bank fails; money stolen through fraud is a different category.",
+        "Canada's big six banks, TD, CIBC, BMO, Scotiabank, National Bank and RBC, declined detailed questions and referred reporters to the Canadian Bankers Association, which said banks routinely forecast cash demand, keep branches and ATMs stocked, and have safeguards to protect funds and restore access after a disruption. Reuters reported the banks are spending millions on cybersecurity, including holiday security updates at TD and an extra login layer at RBC.",
+        "Wilfrid Laurier University professor Christos Shiamptanis told Global News the shortages are not a sign of weakness in the banks and should be temporary. No Canadian bank has been reported running out of money or blocking accounts. The Bank of Canada said notes in circulation were up 1.5 per cent by December 16 from early November, a rise that also happens before Christmas, and it had adequate cash for demand. Retailers face the same threat from the other side, as [[LINK: sainsburys-cyber-attack-what-data-was-taken-and-are-christmas-orders-safe | Sainsbury's cyber attack in Britain]] showed this month.",
+        "Conservative leader Pierre Poilievre criticised the mixed messages: \"Protecting our banks and our national security is a federal responsibility. That includes protecting your bank deposits,\" he said on X. Hack-Canada counted more than 500 publicly disclosed breaches in Canada this year, up from 450 in 2025.",
+        "For households the advice is modest: a small reserve in $5, $10 and $20 bills, shops may not break a $100 note in an emergency, a second way to pay, printed records kept securely, and three days of essentials. Anyone whose branch is short of small bills can ask when the next delivery arrives; at least one Ottawa branch has already restocked. Ottawa is asking Canadians to prepare for a digital disruption as they would for a storm. This week showed how quickly even that modest request can empty a branch's drawer of small bills.",
+        "Sources: Reuters (via Channel News Asia), December 23, 2026; Global News reporting on Ottawa and Kelowna branches, December 22-23 2026; Canadian Center for Cyber Security digital disruption checklist, December 15, 2026."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/5699385/pexels-photo-5699385.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A customer takes cash from an ATM. Canada's government has advised households to keep 72 hours of essential spending in small bills in case a cyberattack disrupts digital payments. Photo: RODNAE Productions / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april",
       "sections": [
@@ -7264,6 +7371,21 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 24, 14:20",
+      "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
+      "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
+    },
+    {
+      "time": "Dec 24, 04:46",
+      "text": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
+      "link": "articles/morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap.html"
+    },
+    {
+      "time": "Dec 23, 20:43",
+      "text": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
+      "link": "articles/canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills.html"
+    },
+    {
       "time": "Dec 23, 16:44",
       "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
       "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
@@ -7297,21 +7419,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 18, 04:44",
       "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
       "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
-    },
-    {
-      "time": "Dec 17, 20:42",
-      "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
-      "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
-    },
-    {
-      "time": "Dec 17, 16:43",
-      "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
-      "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
-    },
-    {
-      "time": "Dec 17, 08:53",
-      "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
-      "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
     }
   ],
   "liveUpdates": [

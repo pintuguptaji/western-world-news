@@ -9,13 +9,67 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april"
+    "heroSlug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee"
   },
   "breaking": {
-    "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
-    "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
+    "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
+    "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
   },
   "articles": [
+    {
+      "slug": "costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee",
+      "sections": [
+        "business-finance",
+        "us"
+      ],
+      "section": "business-finance",
+      "headline": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
+      "dek": "Costco has recovered $489 million in refunds from Trump's struck-down IEEPA tariffs and says most of it is going back to members as lower prices. Here are the 13 items named, the four exact price cuts, why there is no check to claim, and when the savings run out.",
+      "date": "December 24, 2026",
+      "source": "CFO Dive",
+      "source_url": "https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/4124939/pexels-photo-4124939.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A shopping cart in a supermarket. Costco says the majority of its $489 million in tariff refunds will reach members through lower prices on high-volume items such as ground beef, coffee and toilet paper. Photo: Christian Naccarato / Pexels",
+      "reviewed": true,
+      "words": 955
+    },
+    {
+      "slug": "morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
+      "dek": "New private parking rules covering Morrisons, Tesco, Asda and every other supermarket car park in England, Scotland and Wales took effect on December 21. Here is the time you now get to arrive and leave, and how an honest mistake is capped at £20 instead of £100.",
+      "date": "December 24, 2026",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/government/publications/private-parking-code-of-practice",
+      "related": [],
+      "image": "https://images.pexels.com/photos/4969878/pexels-photo-4969878.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A woman driving her car. New private parking rules at Morrisons, Tesco, Asda and other supermarket car parks give drivers five minutes to decide whether to park and a 10-minute grace period to leave. Photo: Maria Orlova / Pexels",
+      "reviewed": true,
+      "words": 915
+    },
+    {
+      "slug": "canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills",
+      "sections": [
+        "business-finance",
+        "world"
+      ],
+      "section": "business-finance",
+      "headline": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
+      "dek": "Ottawa told households to hold emergency cash in case a cyberattack knocks out digital payments. Some branches then ran out of small bills. Here is what the government actually advised, and why there is no attack and no bank run.",
+      "date": "December 24, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.channelnewsasia.com/business/canadas-banks-bolster-cyberattack-defenses-government-tells-consumers-keep-cash-hand-6734116",
+      "related": [],
+      "image": "https://images.pexels.com/photos/5699385/pexels-photo-5699385.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A customer takes cash from an ATM. Canada's government has advised households to keep 72 hours of essential spending in small bills in case a cyberattack disrupts digital payments. Photo: RODNAE Productions / Pexels",
+      "reviewed": true,
+      "words": 906
+    },
     {
       "slug": "benefit-increases-2027-universal-credit-pip-state-pension-rates-april",
       "sections": [
@@ -4522,6 +4576,21 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 24, 14:20",
+      "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
+      "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
+    },
+    {
+      "time": "Dec 24, 04:46",
+      "text": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
+      "link": "articles/morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap.html"
+    },
+    {
+      "time": "Dec 23, 20:43",
+      "text": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
+      "link": "articles/canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills.html"
+    },
+    {
       "time": "Dec 23, 16:44",
       "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
       "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
@@ -4555,21 +4624,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 18, 04:44",
       "text": "Micron stock falls 6% after record $63.6 billion earnings, why investors sold despite sales quadrupling",
       "link": "articles/micron-stock-falls-after-record-63-6-billion-earnings-why-investors-sold.html"
-    },
-    {
-      "time": "Dec 17, 20:42",
-      "text": "Congress overrides Trump's veto of Epstein files bill: House votes 415-5, Senate 98-1 as bill becomes law",
-      "link": "articles/congress-overrides-trump-veto-epstein-files-bill-becomes-law-house-415-5-senate-98-1.html"
-    },
-    {
-      "time": "Dec 17, 16:43",
-      "text": "Bank of England holds interest rates at 4% in surprise 5-4 vote, what it means for your mortgage",
-      "link": "articles/bank-of-england-holds-interest-rates-at-4-percent-surprise-vote-what-it-means-for-mortgage.html"
-    },
-    {
-      "time": "Dec 17, 08:53",
-      "text": "Trump vetoes Epstein files bill minutes before midnight deadline, Congress votes today on overriding him",
-      "link": "articles/trump-vetoes-epstein-files-bill-minutes-before-midnight-congress-votes-today-to-override.html"
     }
   ],
   "liveUpdates": [
