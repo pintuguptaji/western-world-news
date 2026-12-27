@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in &quot;next couple of weeks&quot; on military action</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html</loc>
     <news:news>
       <news:publication>

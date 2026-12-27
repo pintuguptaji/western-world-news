@@ -1,6 +1,37 @@
 {
   "articles": [
     {
+      "slug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision",
+      "headline": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
+      "dek": "The USS Hershel \"Woody\" Williams was filmed off Cuba's north coast on Christmas Eve, Florida flights are rerouted until Saturday night for \"special operations\", and Havana says it has raised combat readiness.",
+      "body": [
+        "A United States Navy warship has been filmed just 12 kilometres — about 7.5 miles — off the coast of Cuba, days after President Donald Trump said he would decide within the \"next couple of weeks\" whether military operations against the island are necessary. The sighting, verified by Reuters, has deepened fears in Havana of a possible American strike, while flights into southern Florida have been rerouted until Saturday night for unspecified \"special operations\".",
+        "The vessel is the USS Hershel \"Woody\" Williams, an expeditionary sea base designed to act as a floating staging hub for helicopters, special operations forces, mine countermeasures and command-and-control missions. Passengers aboard the cruise ship MS Volendam filmed it on Christmas Eve, Thursday 24 December, off Playa Covarrubias on the north coast of eastern Cuba, a town about a 10-hour drive from Havana, Reuters reported. Ship-tracking data showed the warship passing right alongside the cruise ship, and Reuters confirmed its identity by matching its stern and deck against archival images.",
+        "The US military's Southern Command did not immediately respond to requests for comment about the vessel's purpose, and Cuba's embassy in the United States also did not respond to Reuters' questions.",
+        "[[IMAGE: https://images.pexels.com/photos/4226101/pexels-photo-4226101.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: The Havana waterfront and cityscape. Cuba's government says it has raised combat readiness as US pressure mounts. Photo: alleksana / Pexels]]",
+        "Trump set the timetable himself on Thursday. In a phone call with NBC News, he said he would decide in the next couple of weeks whether launching military operations against Cuba was necessary, insisting the communist-led island cannot have offensive weapons that threaten the United States. \"We don't know if they are making weapons or anything, but we'll figure it out,\" he said, adding that \"nobody knows\" whether military action would bring a change in Cuba's leadership. Speaking to reporters later at his Mar-a-Lago estate in Florida, he said, \"We'll see what happens with Cuba,\" and predicted \"something very dramatic and positive\" within the next two years, adding: \"It could happen sooner.\" He also said Secretary of State Marco Rubio, who is Cuban American, \"has been speaking to Cuba a lot\". It is a harder edge than earlier this month, when [[LINK: trump-plays-down-cuba-military-action-but-warns-something-will-probably-happen | Trump played down military action against Cuba but warned something would probably happen]].",
+        "The warship is not operating in isolation. The US military has conducted a series of maritime and amphibious drills in the Caribbean in recent days, including near its naval base at Guantanamo Bay in south-eastern Cuba. At the same time, the Federal Aviation Administration has rerouted international flights bound for southern Florida — including Miami International Airport and the US Air Force's Homestead Air Reserve Base — until 9pm on Saturday local time, 02:00 GMT on Sunday, citing unspecified \"special operations\". The FAA put the probability of extending the measures as moderate, without explaining the nature of the operations.",
+        "Havana has responded by preparing for the worst. The Cuban government has updated its defence plans and stepped up military preparations for possible US attacks, and on Thursday evening President Miguel Diaz-Canel's office shared photos of him in military fatigues with members of the National Defence Council. \"We have achieved high levels of combat readiness, but we must continue to step up our preparedness,\" Diaz-Canel posted. Cuba's ambassador to the United Nations, Ernesto Soberon Guzman, told CBS News on Thursday that Cuba is \"an independent and sovereign country\" and the US does not have the right to tell it what to do, though he doubted US soldiers would set foot on the island in 2027. \"No one in Cuba is thinking to surrender,\" he said.",
+        "The pressure is diplomatic as well as military. On Thursday, Trinidad and Tobago announced it was pulling its diplomatic personnel out of Cuba and downgrading relations as concerns about a US strike mounted; its prime minister, Kamla Persad-Bissessar, is a vocal supporter of the Trump administration. China, meanwhile, urged Washington on Friday to \"immediately\" stop its threats of military intervention, and Russia warned against \"any further rash measures\", while UN Secretary-General Antonio Guterres expressed deep concern over the heightened rhetoric.",
+        "Behind the standoff is an economic squeeze that has been tightening for months. Washington has cut off fuel supplies to Cuba under what Al Jazeera described as a \"maximum pressure campaign\", deepening an economic crisis, devastating the island's tourism industry and leaving ordinary Cubans facing rolling blackouts. The Trump administration has repeatedly hinted at a possible invasion but has offered no public blueprint for governing Cuba if it succeeds, and Havana has vowed to resist any attempt to overturn its socialist system.",
+        "What happens next depends on decisions that have not yet been announced. The FAA flight rerouting is due to expire on Saturday night, though the agency itself says an extension is a moderate possibility. Trump's own window — a decision in the next couple of weeks — points to early January. Until then, the documented facts are a US sea base filmed within sight of the Cuban coast, drills around Guantanamo Bay, a government in Havana raising its combat readiness, and a president who has not ruled out military action. Whether that adds up to a strike, or to pressure designed to force concessions without one, is the question Cubans spent Christmas asking.",
+        "Sources: Reuters, \"US warship spotted off Cuba as fears of military strike mount\", 26 December 2026; Al Jazeera, \"US warship spotted off Cuban coast as fears of strike grow\" and \"US warship seen near Cuba after Trump's latest threat: What we know so far\", 26 December 2026."
+      ],
+      "date": "December 26, 2026",
+      "section": "politics",
+      "sections": [
+        "politics",
+        "war-conflict"
+      ],
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "image": "https://images.pexels.com/photos/35173620/pexels-photo-35173620.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A large warship sailing on a calm ocean. The USS Hershel \"Woody\" Williams was filmed 12km off Playa Covarrubias, Cuba, on Christmas Eve. Photo: Enzo Renz / Pexels",
+      "related": [],
+      "reviewed": true,
+      "auto": false
+    },
+    {
       "slug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut",
       "headline": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends — one killed, 13 wounded, water cut across capital",
       "dek": "Ballistic missiles and 73 drones struck Ukraine barely an hour after the 48-hour Christmas truce expired, killing one person in Kyiv, wounding 13 and cutting water to much of the capital. Two more holiday ceasefires are still scheduled.",
@@ -7584,6 +7615,11 @@
   ],
   "justIn": [
     {
+      "time": "26 Dec, 12:43",
+      "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
+      "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
+    },
+    {
       "time": "26 Dec, 08:46",
       "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends — one killed, 13 wounded, water cut across capital",
       "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
@@ -7627,11 +7663,6 @@
       "time": "19 Dec, 04:44",
       "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
       "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
-    },
-    {
-      "time": "18 Dec, 20:43",
-      "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
-      "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
     }
   ],
   "liveUpdates": [
@@ -7693,9 +7724,9 @@
     "russias-hybrid-war-on-europe-evolving-but-failing-iiss",
     "hackers-break-into-us-air-force-flagship-cloud-platform"
   ],
-  "heroSlug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut",
+  "heroSlug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision",
   "breaking": {
-    "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends — one killed, 13 wounded, water cut across capital",
-    "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
+    "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
+    "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
   }
 }

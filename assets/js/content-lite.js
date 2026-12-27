@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut"
+    "heroSlug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision"
   },
   "breaking": {
-    "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
-    "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
+    "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
+    "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
   },
   "articles": [
+    {
+      "slug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision",
+      "sections": [
+        "politics",
+        "war-conflict"
+      ],
+      "section": "politics",
+      "headline": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
+      "dek": "The USS Hershel \"Woody\" Williams was filmed off Cuba's north coast on Christmas Eve, Florida flights are rerouted until Saturday night for \"special operations\", and Havana says it has raised combat readiness.",
+      "date": "December 26, 2026",
+      "source": "Reuters",
+      "source_url": "https://www.reuters.com/world/americas/us-warship-spotted-off-cuba-fears-military-strike-mount-2026-12-26/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/35173620/pexels-photo-35173620.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A large warship sailing on a calm ocean. The USS Hershel \"Woody\" Williams was filmed 12km off Playa Covarrubias, Cuba, on Christmas Eve. Photo: Enzo Renz / Pexels",
+      "reviewed": true,
+      "words": 918
+    },
     {
       "slug": "russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut",
       "sections": [
@@ -4594,6 +4612,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 26, 12:43",
+      "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
+      "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
+    },
+    {
       "time": "Dec 26, 08:46",
       "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
       "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
@@ -4637,11 +4660,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 19, 04:44",
       "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
       "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
-    },
-    {
-      "time": "Dec 18, 20:43",
-      "text": "Cory Mills referred to Justice Department over $450,000 in cash deposits he cannot explain",
-      "link": "articles/cory-mills-referred-justice-department-450000-cash-deposits-house-ethics.html"
     }
   ],
   "liveUpdates": [
