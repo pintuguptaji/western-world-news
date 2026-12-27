@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>Nor&#x27;easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html</loc>
     <news:news>
       <news:publication>
@@ -21,39 +32,6 @@
       </news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes</news:title>
     </news:news>
   </url>
 </urlset>

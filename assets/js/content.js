@@ -9,13 +9,46 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision"
+    "heroSlug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia"
   },
   "breaking": {
-    "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
-    "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
+    "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
+    "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
   },
   "articles": [
+    {
+      "slug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
+      "dek": "A strengthening East Coast storm brings heavy rain, high winds and coastal flooding from Sunday night, with Monday the peak day in one of the busiest travel weeks of the year, and JetBlue already waiving change fees at 11 airports.",
+      "date": "December 27, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+      "body": [
+        "A powerful nor'easter strengthening off the East Coast is set to bring heavy rain, strong winds, coastal flooding and interior snow to the Northeast from Sunday night into Tuesday, just days after a pre-Christmas storm soaked the same ground. Monday is expected to be the peak impact day, landing in the middle of the hectic holiday travel stretch, with flight delays and cancellations possible out of New York City, Boston and possibly Philadelphia.",
+        "More than 63 million people are under a flood watch across the Mid-Atlantic and southern New England, CNN reported, with another 12 million under a winter storm watch inland. NPR put the flood-alert total at about 62 million from the Carolinas to Maine, including Washington, Philadelphia, New York City and Boston, either way, roughly one in five Americans.",
+        "\"We'll have heavy rain along coastal areas, strong winds as well, potentially some coastal flooding, maybe even some river and flash flooding, and then the snow,\" Marc Chenard, a meteorologist with the National Weather Service, told NPR. \"It's a relatively warm system, so for snow, you're going to have to probably be up there in northern New England, upstate New York, into northern New England to get any more significant snowfall with this.\"",
+        "The timing makes it dangerous: it tracks over ground still saturated from Christmas week's drenching storm, CNN reported, so heavy rain could quickly trigger flash flooding, particularly in urban areas where water has nowhere to drain.",
+        "[[IMAGE: https://images.pexels.com/photos/10941893/pexels-photo-10941893.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A traveller walks through heavy snowfall past snow-covered cars. Inland areas face snow while coastal cities face rain and flooding. Photo: Pexels]]",
+        "The storm will strengthen off the North Carolina and Virginia coasts on Sunday night and turn north toward New England, with steady rain and winds picking up overnight and gusting up to 30 mph, CNN reported. It intensifies further early Monday as it tracks north, pushing bands of rain and wind onshore across the Mid-Atlantic in the early morning hours and reaching southern New England by late morning.",
+        "Rain is the main hazard for the coastal cities. Flood watches cover Maryland, Delaware, eastern Virginia, Pennsylvania, North Carolina, New Jersey and southern New York, with 2 to 4 inches expected from Sunday evening through Monday night, CNN reported, citing the National Weather Service. A separate watch for Massachusetts, Connecticut, Rhode Island, southern New Hampshire and Maine runs Monday morning to Tuesday morning, calling for another 1 to 3 inches. NPR reported gusts over 40 mph could also cause beach erosion.",
+        "Wind and coastal water add to the risk on Monday. Coastal Maine and New Hampshire are under a high wind watch from Monday afternoon through evening, with gusts up to 60 mph possible, CNN said, powerful enough to bring down trees and cut power, particularly along the coast. Strong easterly winds will also pile water up along the shore, raising the risk of minor to moderate coastal flooding around the midday high tide on Monday.",
+        "Inland, it turns wintry: 1 to 3 inches of snow in lower elevations of Vermont, northern New Hampshire, Maine and eastern New York, rising to 8 to 12 inches at the highest elevations, CNN reported, with a winter storm watch for the southern Adirondacks, Catskills and Green Mountains from late Sunday night to Tuesday afternoon. It follows a season in which [[LINK: extreme-weather-threatens-thanksgiving-festivities-in-us | extreme weather threatened Thanksgiving travel]] too.",
+        "Whether the storm earns the name bomb cyclone is not settled. The term describes a low-pressure system strengthening rapidly over 24 hours or less, and forecasts have it straddling that threshold, so treat the label as possible rather than promised. What is not in doubt is that it will be potent either way, with the worst conditions on Monday.",
+        "JetBlue has already issued a Northeast coastal storm waiver for Monday 28 and Tuesday December 29 at 11 airports, including JFK, LaGuardia, Newark, Boston and Philadelphia: passengers booked before Saturday December 26 can change or cancel without fees or fare differences and rebook through Thursday December 31, before their original flight leaves. Other major carriers had not posted matching waivers as of Saturday afternoon, so check your airline's alerts page. It follows a brutal Christmas week, more than 8,200 US flights delayed and 1,400 canceled on Christmas Eve alone, NPR reported, citing FlightAware. Travellers have already faced [[LINK: norse-atlantic-airways-files-for-bankruptcy-and-cancels-all | mass cancellations from an airline collapse]] this season; this time it is the weather.",
+        "[[IMAGE: https://images.pexels.com/photos/6544058/pexels-photo-6544058.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Travellers move through an airport terminal under departure boards. JetBlue has waived change fees for Monday and Tuesday flights at 11 Northeast airports. Photo: Angelyn Sanjorjo / Pexels]]",
+        "More than 121 million Americans are expected to travel between December 23 and January 3, most by car, according to AAA figures reported by NPR, with Sunday and Monday among the busiest TSA checkpoint days. New York Governor Kathy Hochul urged people to pack emergency supplies, leave extra time and avoid travel during the worst of it.",
+        "The storm slows over the Gulf of Maine by Tuesday morning before pulling away later in the day, CNN reported, with colder air behind it possibly switching lingering rain back to snow. Watches can change as the track firms up, so check weather.gov for the latest for your town before you travel, and never drive into a flooded road.",
+        "Sources: CNN, \"Potent nor'easter threatens heavy rain, snow and wind across Northeast\", December 26, 2026; NPR via WCMU, \"Nor'easter could disrupt travel as millions head home after Christmas\", December 26, 2026; JetBlue Northeast Coastal Storm waiver details reported December 26, 2026. Flood-watch totals: CNN more than 63 million, NPR about 62 million."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/10941893/pexels-photo-10941893.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A traveller walks through heavy snowfall past snow-covered cars. A nor'easter brings rain and flooding to coastal cities and snow inland from Sunday night. Photo: Pexels",
+      "reviewed": true
+    },
     {
       "slug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision",
       "sections": [
@@ -7431,6 +7464,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 27, 11:06",
+      "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
+      "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
+    },
+    {
       "time": "Dec 26, 12:43",
       "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
       "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
@@ -7474,11 +7512,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 19, 12:44",
       "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
       "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
-    },
-    {
-      "time": "Dec 19, 04:44",
-      "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
-      "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
     }
   ],
   "liveUpdates": [

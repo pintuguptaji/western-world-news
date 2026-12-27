@@ -9,13 +9,30 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision"
+    "heroSlug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia"
   },
   "breaking": {
-    "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
-    "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
+    "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
+    "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
   },
   "articles": [
+    {
+      "slug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia",
+      "sections": [
+        "us"
+      ],
+      "section": "us",
+      "headline": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
+      "dek": "A strengthening East Coast storm brings heavy rain, high winds and coastal flooding from Sunday night, with Monday the peak day in one of the busiest travel weeks of the year, and JetBlue already waiving change fees at 11 airports.",
+      "date": "December 27, 2026",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2026/12/26/weather/developing-noreaster-after-christmas-climate",
+      "related": [],
+      "image": "https://images.pexels.com/photos/10941893/pexels-photo-10941893.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A traveller walks through heavy snowfall past snow-covered cars. A nor'easter brings rain and flooding to coastal cities and snow inland from Sunday night. Photo: Pexels",
+      "reviewed": true,
+      "words": 935
+    },
     {
       "slug": "donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision",
       "sections": [
@@ -4612,6 +4629,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 27, 11:06",
+      "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
+      "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
+    },
+    {
       "time": "Dec 26, 12:43",
       "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
       "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
@@ -4655,11 +4677,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 19, 12:44",
       "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
       "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
-    },
-    {
-      "time": "Dec 19, 04:44",
-      "text": "Rubio clears way to deport Somalis: 4,400 refugees without green cards face removal proceedings",
-      "link": "articles/rubio-clears-way-deport-somalis-4400-refugees-without-green-cards.html"
     }
   ],
   "liveUpdates": [
