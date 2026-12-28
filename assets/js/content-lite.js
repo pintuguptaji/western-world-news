@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27"
+    "heroSlug": "is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys"
   },
   "breaking": {
-    "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
-    "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
+    "text": "Is Aldi open today? Bank holiday Monday December 28 supermarket hours, Aldi, Tesco and Sainsbury's open 8am to 8pm",
+    "link": "articles/is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys.html"
   },
   "articles": [
+    {
+      "slug": "is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Is Aldi open today? Bank holiday Monday December 28 supermarket hours, Aldi, Tesco and Sainsbury's open 8am to 8pm",
+      "dek": "Yes: Aldi, Tesco and Sainsbury's are open 8am to 8pm on bank holiday Monday December 28, Asda and Morrisons stay open later, and banks are closed. Here are the full hours to New Year's Day, when Aldi and M&S shut.",
+      "date": "December 28, 2026",
+      "source": "The Sun",
+      "source_url": "https://www.thesun.co.uk/money/41477212/supermarket-boxing-day-opening-times-tesco-aldi/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/4971967/pexels-photo-4971967.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A shopper reaches for a bottle on a supermarket shelf, her trolley full of groceries. Aldi, Tesco and Sainsbury's are open 8am to 8pm on bank holiday Monday December 28. Photo: Gustavo Fring / Pexels",
+      "reviewed": true,
+      "words": 856
+    },
     {
       "slug": "canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27",
       "sections": [
@@ -4647,6 +4665,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 28, 09:27",
+      "text": "Is Aldi open today? Bank holiday Monday December 28 supermarket hours, Aldi, Tesco and Sainsbury's open 8am to 8pm",
+      "link": "articles/is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys.html"
+    },
+    {
       "time": "Dec 27, 17:55",
       "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
       "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
@@ -4690,11 +4713,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 23, 12:45",
       "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
       "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
-    },
-    {
-      "time": "Dec 19, 16:44",
-      "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
-      "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
     }
   ],
   "liveUpdates": [

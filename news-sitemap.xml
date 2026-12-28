@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>Is Aldi open today? Bank holiday Monday December 28 supermarket hours, Aldi, Tesco and Sainsbury&#x27;s open 8am to 8pm</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html</loc>
     <news:news>
       <news:publication>
