@@ -9,13 +9,42 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia"
+    "heroSlug": "canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27"
   },
   "breaking": {
-    "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
-    "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
+    "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
+    "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
   },
   "articles": [
+    {
+      "slug": "canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27",
+      "sections": [
+        "business-finance",
+        "world"
+      ],
+      "section": "business-finance",
+      "headline": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
+      "dek": "Canada's 2027 benefit calendar starts with the Groceries and Essentials Benefit on January 5, the child benefit on January 20 and CPP and OAS, with a 2.7% CPP increase, on January 27. Here are the January dates and the full year for every main payment.",
+      "date": "December 27, 2026",
+      "source": "Government of Canada",
+      "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+      "body": [
+        "Canada's first benefit payments of 2027 start almost as soon as the year does. The Canada Groceries and Essentials Benefit, the quarterly payment that used to be called the GST/HST credit, is paid on Tuesday, January 5, the Canada child benefit follows on Wednesday, January 20, and pensioners get their first Canada Pension Plan (CPP) and Old Age Security (OAS) payments of the year on Wednesday, January 27, according to the Government of Canada's official benefits payment calendar.",
+        "January is crowded. Ontario's trillium benefit is paid on Friday, January 8, the Advanced Canada workers benefit on Tuesday, January 12, the Canada Disability Benefit on Thursday, January 21, Newfoundland and Labrador's disability benefit on Monday, January 25, and the veteran disability pension on Thursday, January 28. For households budgeting around these deposits, the order matters: groceries money first, workers and child payments mid-month, pensions near the end.",
+        "The January 5 groceries payment is the one most likely to confuse people, because the name on the deposit has changed. The Canada Groceries and Essentials Benefit replaced the GST/HST credit in 2026, and there are no GST/HST credit payment dates for 2027 at all, the new benefit is the same quarterly slot under a new name. It is paid four times in 2027: January 5, April 5, July 5 and October 5. Anyone searching their bank account for a GST credit deposit in the first week of January should look for the groceries benefit instead.",
+        "[[IMAGE: https://images.pexels.com/photos/27176467/pexels-photo-27176467.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A mother and her baby look at a smartphone together at home. The first Canada child benefit payment of 2027 is issued on January 20. Photo: Helena Lopes / Pexels]]",
+        "Families face the longest wait of the year for the child benefit. December's payment went out early, on December 11, so the gap to January 20 is 40 days. After January, the 2027 dates are February 19, March 19, April 20, May 20, June 18, July 20, August 20, September 20, October 20, November 19 and December 13, when it again comes a week early for Christmas. The benefit is recalculated every July from tax returns, so January to June 2027 payments are based on 2025 returns, filing on time keeps the July recalculation on track.",
+        "Pensioners have a long wait too, and it is the same trap that catches budgets every winter. CPP and OAS were last paid early, on December 22, 2026, so the January 27 payment comes 36 days later, money that arrived before Christmas has to stretch through most of January. There is a small increase attached to the January deposit: CPP benefits paid in 2026 rise by 2.7% for 2027, based on the change in the Consumer Price Index, Service Canada has confirmed, while OAS benefits rise 0.4% for the January to March quarter. The CPP date covers the retirement pension plus disability, children's and survivor benefits, and the OAS date includes the Guaranteed Income Supplement and the allowances, so people receiving both see the money arrive the same day.",
+        "CPP and OAS share the same 12 payment dates throughout 2027: January 27, February 24, March 25, April 28, May 27, June 28, July 28, August 27, September 27, October 27, November 26 and December 22. The Canada Disability Benefit is paid monthly on January 21, February 18, March 18, April 15, May 20, June 17, July 15, August 19, September 16, October 21, November 18 and December 16. The Advanced Canada workers benefit, which pays part of the Canada workers benefit early to people who qualify through their tax return, comes in three instalments: January 12, July 12 and October 12. Ontario's trillium benefit is monthly, starting January 8 and then February 10 and March 10, while Alberta's child and family benefit is quarterly, on February 26, May 27, August 27 and November 26, there is no Alberta payment in January.",
+        "Two warnings from Ottawa are worth repeating. First, the calendar dates are the days payments are issued, not a guarantee of when money appears: payments may take a few days to arrive, mailed cheques take longer than direct deposit, and people should wait five to ten business days before contacting the program about a missing payment. Keeping direct deposit details and mailing addresses current, through Service Canada for pensions and the disability benefit, and the Canada Revenue Agency for the child, groceries, workers and trillium benefits, prevents most delays. Second, the calendar page opens with a warning about false information online and tells Canadians to check official government websites, a sign of how much wrong payment-date material circulates now. It is the same caution behind [[LINK: canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills | Ottawa's advice that households keep 72 hours of cash in small bills]]: trust the official source, not a screenshot.",
+        "For readers comparing systems, Canada's January-heavy calendar contrasts with the United Kingdom, where [[LINK: benefit-increases-2027-universal-credit-pip-state-pension-rates-april | benefit and pension rates rise from April 2027]] rather than at the start of the year. In Canada, the practical short version is this: groceries benefit on January 5, trillium benefit on January 8 for Ontario, workers benefit on January 12, child benefit on January 20, disability benefit on January 21, and CPP and OAS, with the 2.7% CPP increase included, on January 27.",
+        "Sources: Government of Canada, Benefits payment dates calendar, Canada.ca, checked December 27, 2026; Government of Canada, Canada Pension Plan amounts and the Consumer Price Index, Canada.ca; Refdesk Canada benefit payment dates guide, checked December 27, 2026."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/6874053/pexels-photo-6874053.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An older woman looks at her smartphone at home. The first CPP and OAS payments of 2027 are issued on January 27, 36 days after the early December payment. Photo: Teona Swift / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia",
       "sections": [
@@ -7464,6 +7493,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 27, 17:55",
+      "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
+      "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
+    },
+    {
       "time": "Dec 27, 11:06",
       "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
       "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
@@ -7507,11 +7541,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 19, 16:44",
       "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
       "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
-    },
-    {
-      "time": "Dec 19, 12:44",
-      "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
-      "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
     }
   ],
   "liveUpdates": [

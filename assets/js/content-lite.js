@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia"
+    "heroSlug": "canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27"
   },
   "breaking": {
-    "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
-    "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
+    "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
+    "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
   },
   "articles": [
+    {
+      "slug": "canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27",
+      "sections": [
+        "business-finance",
+        "world"
+      ],
+      "section": "business-finance",
+      "headline": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
+      "dek": "Canada's 2027 benefit calendar starts with the Groceries and Essentials Benefit on January 5, the child benefit on January 20 and CPP and OAS, with a 2.7% CPP increase, on January 27. Here are the January dates and the full year for every main payment.",
+      "date": "December 27, 2026",
+      "source": "Government of Canada",
+      "source_url": "https://www.canada.ca/en/services/benefits/calendar.html",
+      "related": [],
+      "image": "https://images.pexels.com/photos/6874053/pexels-photo-6874053.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An older woman looks at her smartphone at home. The first CPP and OAS payments of 2027 are issued on January 27, 36 days after the early December payment. Photo: Teona Swift / Pexels",
+      "reviewed": true,
+      "words": 907
+    },
     {
       "slug": "noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia",
       "sections": [
@@ -4629,6 +4647,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 27, 17:55",
+      "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
+      "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
+    },
+    {
       "time": "Dec 27, 11:06",
       "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
       "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
@@ -4672,11 +4695,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 19, 16:44",
       "text": "Luigi Mangione sentenced to 35 years in prison for killing UnitedHealthcare CEO Brian Thompson, and he still faces a state murder trial in February",
       "link": "articles/luigi-mangione-sentenced-to-35-years-killing-unitedhealthcare-ceo-brian-thompson.html"
-    },
-    {
-      "time": "Dec 19, 12:44",
-      "text": "Security clearance scheme: Navy employees sold top-secret clearances to 1,000 people for up to $3,000, prosecutors say",
-      "link": "articles/security-clearance-scheme-navy-employees-sold-top-secret-clearances-1000-people.html"
     }
   ],
   "liveUpdates": [
