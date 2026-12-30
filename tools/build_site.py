@@ -28,7 +28,7 @@ GOOGLE_ANALYTICS_ID = "G-1FTJR8MHNF"
 # subscribe anyone. No API key is needed: the embed form posts to
 # https://buttondown.com/api/emails/embed-subscribe/<username> and
 # Buttondown handles double opt-in and its own confirmation page.
-NEWSLETTER_BUTTONDOWN_USERNAME = "pintu"
+NEWSLETTER_BUTTONDOWN_USERNAME = "westernworldnews"
 
 # Contact form endpoint (Formspree recommended — free tier, no backend).
 # How to connect it: create a free form at https://formspree.io (sign up,
@@ -3258,11 +3258,11 @@ since 2026-11-28 — see `tools/auto_publish.py`, PUBLISHING_PAUSED.)
 ## Newsletter — Buttondown (live)
 
 The newsletter is wired for **Buttondown** (free tier) and live at
-`buttondown.com/pintu` ("Western World News"). The forms post to
+`buttondown.com/westernworldnews` ("Western World News"). The forms post to
 Buttondown's free embed endpoint
-(`buttondown.com/api/emails/embed-subscribe/pintu`), which handles
+(`buttondown.com/api/emails/embed-subscribe/westernworldnews`), which handles
 double opt-in and its own confirmation page. The username is set in
-`tools/build_site.py` as `NEWSLETTER_BUTTONDOWN_USERNAME = "pintu"`.
+`tools/build_site.py` as `NEWSLETTER_BUTTONDOWN_USERNAME = "westernworldnews"`.
 
 ## Advertising — not live yet
 
@@ -3276,7 +3276,7 @@ double opt-in and its own confirmation page. The username is set in
 
 ## Not yet connected — before launch
 
-- **Newsletter**: live via Buttondown (buttondown.com/pintu).
+- **Newsletter**: live via Buttondown (buttondown.com/westernworldnews).
 - **Contact email addresses**: lurenmira@gmail.com (used for both news tips
   and advertising inquiries).
 - **Privacy policy** is complete, including the future advertising
