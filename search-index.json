@@ -896,14 +896,6 @@
   "url": "articles/race-hate-exploded-in-this-spanish-town-last-year-now-its.html"
  },
  {
-  "slug": "asian-stock-markets-rise-after-earlier-tech-rout",
-  "headline": "Asian stock markets rise after earlier tech rout",
-  "dek": "Indices in Japan, South Korea, Australia and Hong Kong rise as New Zealand stocks dip on election uncertainty.",
-  "section": "Business & Finance",
-  "date": "November 27, 2026",
-  "url": "articles/asian-stock-markets-rise-after-earlier-tech-rout.html"
- },
- {
   "slug": "new-zealand-election-final-results-show-ruling-coalition",
   "headline": "New Zealand election: final results show ruling coalition needs minor party to govern",
   "dek": "Incumbent prime minister Christopher Luxon loses majority and needs support of Opportunity party to remain in power, or country faces another election.",
@@ -1520,30 +1512,6 @@
   "url": "articles/14-people-missing-after-russian-drone-strike-on-kyiv-region.html"
  },
  {
-  "slug": "trump-vows-to-work-with-democrats-to-cap-credit-card-interest",
-  "headline": "Trump vows to work with Democrats to cap credit card interest at 10%",
-  "dek": "Trump said he would work with the incoming Democratic Congress to cap credit card interest rates at 10%, reviving a campaign promise that banks fought and Republicans ignored.",
-  "section": "Business & Finance",
-  "date": "November 22, 2026",
-  "url": "articles/trump-vows-to-work-with-democrats-to-cap-credit-card-interest.html"
- },
- {
-  "slug": "at-least-24-dead-as-boat-carrying-funeral-mourners-capsizes-in-nigeria",
-  "headline": "At least 24 dead as boat carrying funeral mourners capsizes in Nigeria",
-  "dek": "NEMA said 24 bodies have been recovered and 24 survivors rescued after the boat overturned on Friday, with the search still going on.",
-  "section": "World",
-  "date": "November 22, 2026",
-  "url": "articles/at-least-24-dead-as-boat-carrying-funeral-mourners-capsizes-in-nigeria.html"
- },
- {
-  "slug": "pentagon-moves-to-restrict-defense-ties-with-canada-in-classified-memo",
-  "headline": "Pentagon moves to restrict defense ties with Canada in classified memo",
-  "dek": "Defense Secretary Pete Hegseth issued the classified memo last week, the Washington Post reported, but its precise scope is unclear and Canada says it has seen no change yet.",
-  "section": "US",
-  "date": "November 22, 2026",
-  "url": "articles/pentagon-moves-to-restrict-defense-ties-with-canada-in-classified-memo.html"
- },
- {
   "slug": "former-italian-police-chief-found-dead",
   "headline": "Former Italian police chief found dead",
   "dek": "Italian Prime Minister Giorgia Meloni has expressed shock following the death of a former national police chief, whose body was found on Saturday.",
@@ -1560,22 +1528,6 @@
   "url": "articles/europe-sees-new-protests-over-rising-costs-inequality-and.html"
  },
  {
-  "slug": "fbi-investigates-apparent-hack-of-national-crime-database",
-  "headline": "FBI investigates apparent hack of its national crime database",
-  "dek": "The FBI is investigating an apparent hack of the National Crime Information Center, a database used by police across the country. The scope of the incident is not yet clear.",
-  "section": "US",
-  "date": "November 22, 2026",
-  "url": "articles/fbi-investigates-apparent-hack-of-national-crime-database.html"
- },
- {
-  "slug": "russian-cargo-ship-still-on-fire-off-finland-after-drone-strike",
-  "headline": "Russian cargo ship Sparta II still on fire off Finland after drone strike",
-  "dek": "The Sparta II was struck by drones in the Gulf of Finland on Saturday and drifted into Finnish waters. Its 16 crew members were evacuated and the fire was still burning on Sunday.",
-  "section": "World",
-  "date": "November 22, 2026",
-  "url": "articles/russian-cargo-ship-still-on-fire-off-finland-after-drone-strike.html"
- },
- {
   "slug": "cop31-final-draft-drops-fossil-fuels-admits-1-5c-overshoot",
   "headline": "COP31 final draft drops fossil fuels and admits 1.5C overshoot",
   "dek": "COP31 closed on Sunday without a deal after governments rejected the final draft of the Antalya Pact, a text that never once mentioned fossil fuels. Here is what the draft actually contained, and how it got there.",
@@ -1584,44 +1536,12 @@
   "url": "articles/cop31-final-draft-drops-fossil-fuels-admits-1-5c-overshoot.html"
  },
  {
-  "slug": "trump-orders-contractors-to-notify-white-house-before-congress",
-  "headline": "Trump executive order: federal contractors must notify White House before sharing information with Congress",
-  "dek": "The executive order requires companies with federal contracts to tell the White House about congressional requests and to withhold material the administration deems protected by executive privilege.",
-  "section": "Politics",
-  "date": "November 22, 2026",
-  "url": "articles/trump-orders-contractors-to-notify-white-house-before-congress.html"
- },
- {
-  "slug": "theresa-may-aghast-at-burnham-eu-plans-brexit-is-done",
-  "headline": "Theresa May tells Burnham to 'accept Brexit and move on' after EU rejoin talk",
-  "dek": "The former prime minister told the BBC that reopening talks with the EU would mean years of fresh negotiations, and urged Andy Burnham to accept the referendum result and move on.",
-  "section": "Europe",
-  "date": "November 22, 2026",
-  "url": "articles/theresa-may-aghast-at-burnham-eu-plans-brexit-is-done.html"
- },
- {
   "slug": "washington-governor-condemns-ice-arrests-at-seattle-airport",
   "headline": "Governor Bob Ferguson condemns ICE arrest of Ricardo Larrondo Mendoza and daughter at Seattle airport",
   "dek": "Two people were arrested on a jet bridge at Seattle-Tacoma airport as they boarded a flight to Los Angeles, and Governor Bob Ferguson called the operation out of control.",
   "section": "US",
   "date": "November 22, 2026",
   "url": "articles/washington-governor-condemns-ice-arrests-at-seattle-airport.html"
- },
- {
-  "slug": "eleven-killed-as-mexican-forces-capture-cartel-boss-el-chapo-isidro",
-  "headline": "El Chapo Isidro captured: Mexican forces seize FBI most-wanted cartel boss, 11 killed in Sinaloa",
-  "dek": "Seven alleged cartel gunmen and four soldiers died in the overnight operation in Sinaloa, and Fausto Isidro Meza Flores was flown to Mexico City after his arrest.",
-  "section": "World",
-  "date": "November 22, 2026",
-  "url": "articles/eleven-killed-as-mexican-forces-capture-cartel-boss-el-chapo-isidro.html"
- },
- {
-  "slug": "verstappen-wins-las-vegas-grand-prix-as-ferraris-collide",
-  "headline": "Verstappen wins extraordinary Las Vegas Grand Prix as Ferraris collide",
-  "dek": "Max Verstappen won in Las Vegas for the third time in four years after a 50-lap race full of lead changes, while Ferrari teammates Lewis Hamilton and Charles Leclerc collided.",
-  "section": "Sport",
-  "date": "November 22, 2026",
-  "url": "articles/verstappen-wins-las-vegas-grand-prix-as-ferraris-collide.html"
  },
  {
   "slug": "china-asean-countries-struggle-over-south-china-sea-code-of",
@@ -1848,124 +1768,12 @@
   "url": "articles/better-educated-than-ever-yet-germany-s-gen-z-is-being-shut.html"
  },
  {
-  "slug": "youth-protests-sweep-europe",
-  "headline": "Youth-led protests sweep Europe over wages, schools and military spending",
-  "dek": "Tens of thousands of young people marched in more than 25 countries on Friday, calling for more money for schools and public services and less for the military.",
-  "section": "Europe",
-  "date": "November 20, 2026",
-  "url": "articles/youth-protests-sweep-europe.html"
- },
- {
-  "slug": "anthropic-shares-fall-after-ipo",
-  "headline": "Anthropic shares fall after blockbuster opening as wider tech sell-off continues",
-  "dek": "The AI firm’s shares dropped more than 12% on Friday, a day after a record $81bn debut that ended 17% higher.",
-  "section": "Business & Finance",
-  "date": "November 20, 2026",
-  "url": "articles/anthropic-shares-fall-after-ipo.html"
- },
- {
-  "slug": "eu-rwanda-return-hub",
-  "headline": "Five EU countries plan Rwanda ‘return hub’ for rejected asylum seekers",
-  "dek": "Austria, Denmark, Germany, Greece and the Netherlands want to send people with no right to stay in Europe to a center in Rwanda, drawing criticism from rights groups.",
-  "section": "Europe",
-  "date": "November 20, 2026",
-  "url": "articles/eu-rwanda-return-hub.html"
- },
- {
-  "slug": "russia-ukraine-missile-attack",
-  "headline": "Russia launches one of the largest missile attacks of the war on Ukraine",
-  "dek": "At least nine people were killed and 28 injured as Russia fired more than 110 missiles and around 400 drones at Ukraine overnight, hours after Trump said a ‘tired’ Putin was ready for a deal.",
-  "section": "War & Conflict",
-  "date": "November 20, 2026",
-  "url": "articles/russia-ukraine-missile-attack.html"
- },
- {
-  "slug": "eu-uk-reset-deal",
-  "headline": "EU-UK reset deal agreed: what the Brexit reset means for trade, travel and youth mobility",
-  "dek": "Trade checks scrapped, carbon markets linked and 100,000 young people to get the chance to live and work on either side of the Channel, but university fees are still unresolved.",
-  "section": "Europe",
-  "date": "November 20, 2026",
-  "url": "articles/eu-uk-reset-deal.html"
- },
- {
-  "slug": "shenzhen-aftermath-europe-pushback",
-  "headline": "After Shenzhen, Europe pushes back, and Moscow rules out NATO-style guarantees for Ukraine",
-  "dek": "Russia rejected the idea of Article 5-style security guarantees a day after the US team claimed Moscow was ‘comfortable’ with them, as Kyiv’s allies in Berlin pledged €70 billion for next year.",
-  "section": "World",
-  "date": "November 20, 2026",
-  "url": "articles/shenzhen-aftermath-europe-pushback.html"
- },
- {
-  "slug": "democrats-document-preservation",
-  "headline": "Democrats warn Trump administration over alleged destruction of records before they take Congress",
-  "dek": "Preservation letters went to the Justice Department, FBI and Homeland Security on Friday, as the incoming majority says it fears evidence for future investigations is being deleted.",
-  "section": "US",
-  "date": "November 20, 2026",
-  "url": "articles/democrats-document-preservation.html"
- },
- {
-  "slug": "wall-street-selloff",
-  "headline": "Wall Street tumbles as Dow drops 1,100 points in AI-led sell-off",
-  "dek": "The S&P 500 fell for a sixth straight session, its longest losing streak in two and a half years, even as Anthropic’s record IPO soared on its debut.",
-  "section": "Business & Finance",
-  "date": "November 20, 2026",
-  "url": "articles/wall-street-selloff.html"
- },
- {
-  "slug": "nations-league-draw",
-  "headline": "Nations League draw: Spain face France, England take on Norway in quarter-finals",
-  "dek": "World champions Spain meet France in a World Cup semi-final rematch, while England’s reward for topping their group is a two-legged tie with Norway in March.",
-  "section": "Sport",
-  "date": "November 20, 2026",
-  "url": "articles/nations-league-draw.html"
- },
- {
-  "slug": "raye-grammy-nominations",
-  "headline": "RAYE leads Grammy nominations with 11, tying Beyoncé’s record",
-  "dek": "The British singer tops the field for the 69th Grammy Awards, with her album ‘This Music May Contain Hope’ and single ‘Where Is My Husband!’ both up for the top prizes.",
-  "section": "Culture",
-  "date": "November 20, 2026",
-  "url": "articles/raye-grammy-nominations.html"
- },
- {
-  "slug": "gaza-yellow-line-raid",
-  "headline": "Israel ends first major Gaza ground raid across the ceasefire line since the truce",
-  "dek": "Tanks crossed the Yellow Line to demolish a Hamas tunnel in central Gaza, displacing thousands, the biggest Israeli ground operation since the October 2025 ceasefire began.",
-  "section": "War & Conflict",
-  "date": "November 19, 2026",
-  "url": "articles/gaza-yellow-line-raid.html"
- },
- {
-  "slug": "icj-myanmar-genocide-ruling",
-  "headline": "World court rules Myanmar committed genocide against the Rohingya",
-  "dek": "In a historic first, the International Court of Justice held a state responsible for genocide, ordering Myanmar to pay reparations to the Rohingya.",
-  "section": "World",
-  "date": "November 19, 2026",
-  "url": "articles/icj-myanmar-genocide-ruling.html"
- },
- {
   "slug": "bank-of-england-raises-rates",
   "headline": "Bank of England raises rates to 4%, first increase since 2023",
   "dek": "The Bank acted as energy prices pushed by the Middle East conflict drive inflation higher, and warned it could reach around 5% by mid-2027.",
   "section": "Business & Finance",
   "date": "November 5, 2026",
   "url": "articles/bank-of-england-raises-rates.html"
- },
- {
-  "slug": "democrats-win-congress-midterms",
-  "headline": "Democrats seal 56-44 Senate majority as final midterm race is called",
-  "dek": "Mary Peltola's win in Alaska completes a sweeping Democratic victory in the US midterms, control of both chambers of Congress, and a divided government for Trump's final two years.",
-  "section": "US",
-  "date": "November 19, 2026",
-  "url": "articles/democrats-win-congress-midterms.html"
- },
- {
-  "slug": "denmark-greenland-security-deal",
-  "headline": "Denmark approves US-Greenland security deal, easing Arctic tensions",
-  "dek": "All 109 lawmakers present voted in favor of the agreement, which lets the US build two bases in Greenland while keeping the island under Danish sovereignty.",
-  "section": "Europe",
-  "date": "November 19, 2026",
-  "url": "articles/denmark-greenland-security-deal.html"
  },
  {
   "slug": "eu-ukraine-loan-45-billion",
@@ -1976,14 +1784,6 @@
   "url": "articles/eu-ukraine-loan-45-billion.html"
  },
  {
-  "slug": "gaza-ceasefire-collapse-warning",
-  "headline": "Gaza ceasefire at risk of collapse, Board of Peace warns UN Security Council",
-  "dek": "The body overseeing the US-brokered truce says the gap between what was agreed and what is happening on the ground is now the main threat to the deal.",
-  "section": "War & Conflict",
-  "date": "November 18, 2026",
-  "url": "articles/gaza-ceasefire-collapse-warning.html"
- },
- {
   "slug": "japan-beats-brazil-3-2",
   "headline": "Japan stun Brazil 3-2 in Moriyasu's farewell friendly",
   "dek": "A stoppage-time winner from Tatsuhito Sakamoto sealed victory in Singapore, a final win for the coach who has led Japan for eight years.",
@@ -1992,27 +1792,11 @@
   "url": "articles/japan-beats-brazil-3-2.html"
  },
  {
-  "slug": "trump-xi-putin-shenzhen-summit",
-  "headline": "Trump, Xi and Putin hold historic trilateral talks, but no breakthrough on Ukraine",
-  "dek": "The leaders of the three biggest nuclear powers met in Shenzhen for the first time, agreeing a joint declaration on the UN, nuclear weapons and oil, while the war in Ukraine went on.",
-  "section": "World",
-  "date": "November 19, 2026",
-  "url": "articles/trump-xi-putin-shenzhen-summit.html"
- },
- {
   "slug": "uk-inflation-3-6-percent",
   "headline": "UK inflation hits 12-month high of 3.6% as fuel costs climb",
   "dek": "Consumer prices rose for a fourth month in a row in October, driven by motor fuel and tobacco duty, complicating the Bank of England's fight against inflation.",
   "section": "Business & Finance",
   "date": "November 18, 2026",
   "url": "articles/uk-inflation-3-6-percent.html"
- },
- {
-  "slug": "van-gogh-record-190-million",
-  "headline": "Van Gogh sells for record $190.4 million at Sotheby's",
-  "dek": "“Châtaigniers en fleurs”, unseen in public for more than 50 years, became the fourth most expensive painting ever sold at auction, a day after a dispute over its Nazi-era sale was settled.",
-  "section": "Culture",
-  "date": "November 19, 2026",
-  "url": "articles/van-gogh-record-190-million.html"
  }
 ]

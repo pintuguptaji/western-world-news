@@ -50,7 +50,6 @@ NAV = [
     ("war-conflict.html", "War &amp; Conflict"),
     ("business-finance.html", "Business"),
     ("technology.html", "Technology"),
-    ("culture.html", "Culture"),
 ]
 
 SECTIONS = {
@@ -848,7 +847,6 @@ def footer_html(prefix=""):
 <li><a href="{prefix}war-conflict.html">War &amp; Conflict</a></li>
 <li><a href="{prefix}business-finance.html">Business</a></li>
 <li><a href="{prefix}technology.html">Technology</a></li>
-<li><a href="{prefix}culture.html">Culture</a></li>
 <li><a href="{prefix}sport.html">Sport</a></li>
 <li><a href="{prefix}live.html">Live</a></li>
 </ul>
@@ -1195,31 +1193,37 @@ def mini_list_html(stories, prefix=""):
     return f'<ul class="mini-list">{items}</ul>'
 
 
+def _sidebar_section_rows(prefix="", limit=5, wrap_div=False):
+    # Crawler/no-JS fallback: link to section pages (which list the newest
+    # stories) instead of a fixed set of old articles. The browser script
+    # replaces these rows with the true newest stories from
+    # data/articles.json, so readers see stories and publishing a new
+    # article still rewrites no existing page (one-tap publishing).
+    keys = ["us", "politics", "world", "europe", "war-conflict",
+            "business-finance", "technology", "culture", "sport"]
+    rows = []
+    for key in keys:
+        if not stories_for(key):
+            continue
+        link = f'<a href="{prefix}{key}.html">{SECTIONS[key]}</a>'
+        small = "<small>Latest stories</small>"
+        rows.append(f"<li><div>{link}{small}</div></li>" if wrap_div
+                    else f"<li>{link}{small}</li>")
+        if len(rows) >= limit:
+            break
+    return "".join(rows)
+
+
 def trending_html(prefix="", limit=10):
-    # Stable server render: only the fixed MOST_READ list. The browser
-    # script tops this up to 10 from data/articles.json, so publishing a
-    # new article no longer rewrites the sidebar of every existing page.
-    slugs = [s for s in MOST_READ if s in BY_SLUG]
-    items = "".join(
-        f'<li><div><a href="{prefix}articles/{s["slug"]}.html">{s["headline"]}</a>'
-        f'<small>{SECTIONS[s["section"]]} &middot; {s["date"]}</small></div></li>'
-        for s in (BY_SLUG[slug] for slug in slugs[:limit])
-    )
-    return f"""<aside class="sidebar-block" aria-label="Trending stories">
-<h2>Trending Stories</h2>
+    items = _sidebar_section_rows(prefix=prefix, limit=limit, wrap_div=True)
+    return f"""<aside class="sidebar-block" aria-label="Top stories">
+<h2>Top Stories</h2>
 <ol class="trending-list" id="most-read-list">{items}</ol>
 </aside>"""
 
 
 def latest_sidebar_html(prefix="", exclude_slug="", limit=5):
-    # Stable server render (fixed MOST_READ fallback); the browser script
-    # replaces this with the true latest stories from data/articles.json.
-    items = [BY_SLUG[slug] for slug in MOST_READ if slug in BY_SLUG][:limit]
-    rows = "".join(
-        f'<li><a href="{prefix}articles/{s["slug"]}.html">{s["headline"]}</a>'
-        f'<small>{SECTIONS[s["section"]]} &middot; {s["date"]}</small></li>'
-        for s in items
-    )
+    rows = _sidebar_section_rows(prefix=prefix, limit=limit)
     return f"""<aside class="sidebar-block" aria-label="Latest news">
 <h2>Latest News</h2>
 <ul class="side-list" id="latest-sidebar-list" data-exclude="{exclude_slug}">{rows}</ul>
@@ -1597,7 +1601,7 @@ def build_live():
 <h1 class="section-head"><span class="live-dot"></span>Live: Ukraine war</h1>
 <p>Latest updates on Russia's war in Ukraine and Europe's response, newest first. {last_line}</p>
 <div id="live-updates">{updates}</div>
-<p><a class="btn" href="articles/russia-ukraine-missile-attack.html">Read the full story</a></p>
+<p><a class="btn" href="war-conflict.html">More war &amp; conflict coverage</a></p>
 {newsletter_html()}
 """
     return page(

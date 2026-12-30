@@ -229,7 +229,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg",
       "imageCaption": "Illustrative photo: The J. Edgar Hoover Building, headquarters of the FBI in Washington, DC. Buyers who paid for a security clearance have until January 17, 2027 to turn themselves in to the FBI. Photo: Wikimedia Commons (CC BY 2.0)",
       "reviewed": true,
-      "words": 942
+      "words": 936
     },
     {
       "slug": "rubio-clears-way-deport-somalis-4400-refugees-without-green-cards",
@@ -445,7 +445,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "imageCaption": "Illustrative photo: A customer is handed a contract to sign. The FCA has dropped its car finance compensation scheme, so drivers must now claim from their lender. Photo: Andrea Piacquadio / Pexels",
       "reviewed": true,
-      "words": 933
+      "words": 930
     },
     {
       "slug": "trump-signs-trade-deal-with-india-worth-500-billion-but-final-tariff-rate-still-not-announced",
@@ -566,7 +566,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/14529288/pexels-photo-14529288.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "imageCaption": "Illustrative photo: A firefighter works to extinguish a large fire from a crane. The blast at the Prva Iskra explosives factory in Baric injured more than 1,000 people. Photo: Onur Uslu / Pexels",
       "reviewed": true,
-      "words": 1054
+      "words": 1051
     },
     {
       "slug": "gadi-eisenkot-becomes-israels-prime-minister-as-netanyahu-era-ends",
@@ -740,7 +740,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/6534073/pexels-photo-6534073.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "imageCaption": "Illustrative photo: The Federal Reserve building in Washington, D.C. The central bank raised its benchmark interest rate on Wednesday. Photo: K / Pexels",
       "reviewed": true,
-      "words": 913
+      "words": 907
     },
     {
       "slug": "afghanistan-launches-retaliatory-airstrikes-on-pakistan-as-cross-border-fighting-escalates",
@@ -859,7 +859,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/129112/pexels-photo-129112.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "imageCaption": "Illustrative photo: The White House in Washington, DC. Photo: Aaron Kittredge / Pexels",
       "reviewed": true,
-      "words": 931
+      "words": 928
     },
     {
       "slug": "nidal-hasan-executed-by-firing-squad-at-fort-hood",
@@ -959,13 +959,12 @@ window.WWN_DEFAULT_CONTENT = {
       "source_url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison",
       "related": [
         "trump-signs-permitting-reform-bill-into-law-1-5-trillion-energy-investment",
-        "pentagon-moves-to-restrict-defense-ties-with-canada-in-classified-memo",
         "trump-says-us-no-longer-seeking-agreement-with-iran"
       ],
       "image": "https://images.pexels.com/photos/29536257/pexels-photo-29536257/free-photo-of-historic-courthouse-in-downtown-houston-texas.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: a historic courthouse building in downtown Houston, Texas. The sentencing took place in a federal court in Greenbelt, Maryland. Photo: Eddie O. / Pexels",
       "reviewed": true,
-      "words": 934
+      "words": 931
     },
     {
       "slug": "us-f-16-fighter-jet-crashes-near-strait-of-hormuz-pilot-rescued",
@@ -1002,13 +1001,12 @@ window.WWN_DEFAULT_CONTENT = {
       "source_url": "https://www.straitstimes.com/asia/se-asia/riots-linked-to-papua-independence-kill-62-in-indonesia-police",
       "related": [
         "turkey-thousands-protest-closure-of-critical-media-outlets",
-        "frances-sixth-consecutive-saturday-of-protests-draw-lower",
-        "youth-protests-sweep-europe"
+        "frances-sixth-consecutive-saturday-of-protests-draw-lower"
       ],
       "image": "https://images.pexels.com/photos/11428872/pexels-photo-11428872.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: crowds gather for a nighttime street protest. No photographs of the Papua riots have been released for free use. Photo: Davide Davide / Pexels",
       "reviewed": true,
-      "words": 883
+      "words": 880
     },
     {
       "slug": "syrias-navy-commander-killed-in-houthi-strike-on-saudi-naval-base",
@@ -1067,7 +1065,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/4488456/pexels-photo-4488456.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: The US Capitol in Washington, DC. Congress passed the permitting reform bill this week after a four-year effort. Photo: Thomas Lin / Pexels",
       "reviewed": true,
-      "words": 919
+      "words": 916
     },
     {
       "slug": "jensen-huang-admits-nvidia-chips-are-being-smuggled-to-china-in-senate-grilling",
@@ -1147,7 +1145,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/39049423/pexels-photo-39049423/free-photo-of-european-flags-against-clear-blue-sky.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: European flags flying in Brussels, where NATO foreign ministers met on Wednesday. Photo: Tim Diercks / Pexels",
       "reviewed": true,
-      "words": 931
+      "words": 928
     },
     {
       "slug": "senate-unanimously-passes-second-epstein-files-bill-sends-it-to-trump",
@@ -1164,7 +1162,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/20417783/pexels-photo-20417783/free-photo-of-us-capitol-in-washington-dc.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: the US Capitol dome in Washington, DC. Photo: Ivan Dražić / Pexels",
       "reviewed": true,
-      "words": 917
+      "words": 914
     },
     {
       "slug": "trump-says-us-no-longer-seeking-agreement-with-iran",
@@ -1199,7 +1197,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/36984943/pexels-photo-36984943/free-photo-of-sunny-day-at-the-united-states-supreme-court.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "imageCaption": "The US Supreme Court building in Washington, D.C. Photo: Mark Stebnicki / Pexels",
       "reviewed": true,
-      "words": 916
+      "words": 913
     },
     {
       "slug": "kim-jong-un-meets-xi-jinping-in-beijing-as-leaders-agree-to-defend-sovereignty",
@@ -1234,7 +1232,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/8735108/pexels-photo-8735108.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
       "imageCaption": "Illustrative photo: An aerial view of Kyiv and the Dnipro River. Photo: Daniel Eliashevsky / Pexels",
       "reviewed": true,
-      "words": 934
+      "words": 931
     },
     {
       "slug": "eisenkot-signs-coalition-deal-with-bennett-and-lapid-to-oust-netanyahu",
@@ -1288,7 +1286,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/18119106/pexels-photo-18119106.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: F-35 fighter jets on the tarmac at an air show. Photo: Soly Moses / Pexels",
       "reviewed": true,
-      "words": 842
+      "words": 839
     },
     {
       "slug": "white-house-removes-cyber-security-chief-after-series-of",
@@ -1305,7 +1303,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/16701076/pexels-photo-16701076.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: The White House in Washington, DC. Photo: Soly Moses / Pexels",
       "reviewed": true,
-      "words": 751
+      "words": 748
     },
     {
       "slug": "trump-blocks-netanyahu-plan-to-strike-iran-this-week",
@@ -1395,7 +1393,7 @@ window.WWN_DEFAULT_CONTENT = {
       "image": "https://images.pexels.com/photos/10906970/pexels-photo-10906970.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: West Palm Beach, Florida, where Donald Trump's Mar-a-Lago resort hosted the talks. Photo: Lauren Hedges / Pexels",
       "reviewed": true,
-      "words": 888
+      "words": 885
     },
     {
       "slug": "duterte-pleads-not-guilty-at-icc-trial-philippines-drug-war-killings",
@@ -1559,13 +1557,12 @@ window.WWN_DEFAULT_CONTENT = {
       "related": [
         "zelensky-criticises-strange-trump-putin-friendship-in-bbc",
         "sanctions-summits-and-strikes-the-war-in-ukraine-shows-no",
-        "russia-ukraine-missile-attack",
         "italy-watches-worryingly-as-ukraine-strikes-russian-boats"
       ],
       "image": "https://images.pexels.com/photos/8735108/pexels-photo-8735108.jpeg?auto=compress&cs=tinysrgb&w=1200",
       "imageCaption": "Illustrative photo: Kyiv's skyline and the Dnipro River. Photo: Daniel Eliashevsky / Pexels",
       "reviewed": true,
-      "words": 923
+      "words": 920
     },
     {
       "slug": "magnitude-5-0-earthquake-rattles-los-angeles-plane-aborts-landing-at-lax",
@@ -1641,8 +1638,6 @@ window.WWN_DEFAULT_CONTENT = {
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
       "related": [
-        "gaza-ceasefire-collapse-warning",
-        "gaza-yellow-line-raid",
         "israeli-strikes-on-gaza-kill-senior-hamas-security-official"
       ],
       "image": "https://img.msf.org/AssetLink/60tq34s4c10j27511e582eovma0ek544.jpg",
@@ -1682,9 +1677,7 @@ window.WWN_DEFAULT_CONTENT = {
       "date": "November 28, 2026",
       "source": "Al Jazeera",
       "source_url": "https://www.aljazeera.com/amp/news/2026/11/27/canadas-top-court-largely-upholds-quebecs-religious-symbols-ban",
-      "related": [
-        "pentagon-moves-to-restrict-defense-ties-with-canada-in-classified-memo"
-      ],
+      "related": [],
       "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Supreme_Court_of_Canada%2C_Ottawa.jpg/1280px-Supreme_Court_of_Canada%2C_Ottawa.jpg",
       "imageCaption": "The Supreme Court of Canada building in Ottawa, where the court handed down its ruling on Quebec's secularism law. Photo: D. Gordon E. Robertson / Wikimedia Commons (CC BY-SA 3.0)",
       "reviewed": true,
@@ -2103,24 +2096,6 @@ window.WWN_DEFAULT_CONTENT = {
       "imageCaption": "Illustrative photo: A street in an Andalusian town. Photo: Jocelyn Erskine-Kellie / Pexels",
       "reviewed": true,
       "words": 830
-    },
-    {
-      "slug": "asian-stock-markets-rise-after-earlier-tech-rout",
-      "sections": [
-        "business-finance",
-        "world"
-      ],
-      "section": "business-finance",
-      "headline": "Asian stock markets rise after earlier tech rout",
-      "dek": "Indices in Japan, South Korea, Australia and Hong Kong rise as New Zealand stocks dip on election uncertainty.",
-      "date": "November 27, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/economy/2026/11/27/asian-stock-markets-rise-after-earlier-tech-rout",
-      "related": [],
-      "image": "https://images.pexels.com/photos/6802049/pexels-photo-6802049.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "imageCaption": "Illustrative photo: A person holds a smartphone displaying a financial chart, with stock market data on a laptop behind. Photo: Pexels",
-      "reviewed": true,
-      "words": 175
     },
     {
       "slug": "new-zealand-election-final-results-show-ruling-coalition",
@@ -3482,65 +3457,6 @@ window.WWN_DEFAULT_CONTENT = {
       "words": 629
     },
     {
-      "slug": "trump-vows-to-work-with-democrats-to-cap-credit-card-interest",
-      "sections": [
-        "business-finance"
-      ],
-      "section": "business-finance",
-      "headline": "Trump vows to work with Democrats to cap credit card interest at 10%",
-      "dek": "Trump said he would work with the incoming Democratic Congress to cap credit card interest rates at 10%, reviving a campaign promise that banks fought and Republicans ignored.",
-      "date": "November 22, 2026",
-      "source": "Associated Press",
-      "source_url": "https://economictimes.indiatimes.com/news/international/world-news/trump-vows-to-work-with-democrats-to-cap-credit-card-interest-rates-at-10/articleshow/136065785.cms",
-      "related": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Credit-cards.jpg/1280px-Credit-cards.jpg",
-      "imageCaption": "Credit cards. Photo: Wikimedia Commons (CC BY-SA 2.5)",
-      "reviewed": true,
-      "words": 298
-    },
-    {
-      "slug": "at-least-24-dead-as-boat-carrying-funeral-mourners-capsizes-in-nigeria",
-      "sections": [
-        "world"
-      ],
-      "section": "world",
-      "headline": "At least 24 dead as boat carrying funeral mourners capsizes in Nigeria",
-      "dek": "NEMA said 24 bodies have been recovered and 24 survivors rescued after the boat overturned on Friday, with the search still going on.",
-      "date": "November 22, 2026",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/africa/death-toll-nigeria-boat-accident-rises-24-2026-11-22/",
-      "related": [
-        "nigerian-youth-have-shown-their-power-in-the-past-why-aren",
-        "cop31-final-draft-drops-fossil-fuels-admits-1-5c-overshoot",
-        "gadi-eisenkot-invites-netanyahu-s-likud-party-for-marathon"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Wooden_boat_River_Niger.jpg/1280px-Wooden_boat_River_Niger.jpg",
-      "imageCaption": "A wooden boat on the River Niger in Nigeria. This is not the boat in the accident. Photo: Wikimedia Commons (CC BY-SA 4.0)",
-      "reviewed": true,
-      "words": 265
-    },
-    {
-      "slug": "pentagon-moves-to-restrict-defense-ties-with-canada-in-classified-memo",
-      "sections": [
-        "us"
-      ],
-      "section": "us",
-      "headline": "Pentagon moves to restrict defense ties with Canada in classified memo",
-      "dek": "Defense Secretary Pete Hegseth issued the classified memo last week, the Washington Post reported, but its precise scope is unclear and Canada says it has seen no change yet.",
-      "date": "November 22, 2026",
-      "source": "Dawn",
-      "source_url": "https://www.dawn.com/news/2046246/pentagon-moves-to-restrict-defense-ties-with-canada",
-      "related": [
-        "fbi-investigates-apparent-hack-of-national-crime-database",
-        "trump-orders-contractors-to-notify-white-house-before-congress",
-        "gadi-eisenkot-invites-netanyahu-s-likud-party-for-marathon"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/The_Pentagon_US_Department_of_Defense_building.jpg/1280px-The_Pentagon_US_Department_of_Defense_building.jpg",
-      "imageCaption": "The Pentagon, headquarters of the US Department of Defense, in Arlington, Virginia. Photo: Wikimedia Commons (Public domain)",
-      "reviewed": true,
-      "words": 241
-    },
-    {
       "slug": "former-italian-police-chief-found-dead",
       "sections": [
         "world"
@@ -3575,44 +3491,6 @@ window.WWN_DEFAULT_CONTENT = {
       "words": 799
     },
     {
-      "slug": "fbi-investigates-apparent-hack-of-national-crime-database",
-      "sections": [
-        "us"
-      ],
-      "section": "us",
-      "headline": "FBI investigates apparent hack of its national crime database",
-      "dek": "The FBI is investigating an apparent hack of the National Crime Information Center, a database used by police across the country. The scope of the incident is not yet clear.",
-      "date": "November 22, 2026",
-      "source": "Associated Press",
-      "source_url": "https://www.securityweek.com/fbi-investigating-apparent-hack-of-its-key-national-criminal-justice-database-ap-source-says/",
-      "related": [
-        "trump-orders-contractors-to-notify-white-house-before-congress",
-        "republican-senator-blocks-trump-cyber-nominee-over-january",
-        "white-house-removes-cyber-security-chief-after-series-of"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg/1280px-FBI_Headquarters_-_J._Edgar_Hoover_Building_%2853840035941%29.jpg",
-      "imageCaption": "The J. Edgar Hoover Building, the headquarters of the FBI in Washington, D.C. Photo: Wikimedia Commons (CC BY 2.0)",
-      "reviewed": true,
-      "words": 255
-    },
-    {
-      "slug": "russian-cargo-ship-still-on-fire-off-finland-after-drone-strike",
-      "sections": [
-        "world"
-      ],
-      "section": "world",
-      "headline": "Russian cargo ship Sparta II still on fire off Finland after drone strike",
-      "dek": "The Sparta II was struck by drones in the Gulf of Finland on Saturday and drifted into Finnish waters. Its 16 crew members were evacuated and the fire was still burning on Sunday.",
-      "date": "November 22, 2026",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/europe/russian-cargo-ship-still-fire-off-finland-after-attack-2026-11-22/",
-      "related": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Patrol_vessel_Turva_from_air.jpg/1280px-Patrol_vessel_Turva_from_air.jpg",
-      "imageCaption": "Finnish Coast Guard patrol vessel Turva. Finland's coast guard is fighting the fire on the Russian cargo ship Sparta II in the Gulf of Finland. Photo: Wikimedia Commons (CC BY 2.0)",
-      "reviewed": true,
-      "words": 245
-    },
-    {
       "slug": "cop31-final-draft-drops-fossil-fuels-admits-1-5c-overshoot",
       "sections": [
         "world"
@@ -3634,44 +3512,6 @@ window.WWN_DEFAULT_CONTENT = {
       "words": 924
     },
     {
-      "slug": "trump-orders-contractors-to-notify-white-house-before-congress",
-      "sections": [
-        "politics"
-      ],
-      "section": "politics",
-      "headline": "Trump executive order: federal contractors must notify White House before sharing information with Congress",
-      "dek": "The executive order requires companies with federal contracts to tell the White House about congressional requests and to withhold material the administration deems protected by executive privilege.",
-      "date": "November 22, 2026",
-      "source": "Reuters",
-      "source_url": "https://srnnews.com/trump-order-says-contractors-must-notify-white-house-of-congressional-probes/",
-      "related": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Donald_Trump_boards_on_the_South_Lawn_of_the_White_House_on_October_6%2C_2026_-_14.jpg/1280px-Donald_Trump_boards_on_the_South_Lawn_of_the_White_House_on_October_6%2C_2026_-_14.jpg",
-      "imageCaption": "President Donald Trump waves to guests on the South Lawn of the White House in October 2026. Photo: Wikimedia Commons (Public domain)",
-      "reviewed": true,
-      "words": 231
-    },
-    {
-      "slug": "theresa-may-aghast-at-burnham-eu-plans-brexit-is-done",
-      "sections": [
-        "europe"
-      ],
-      "section": "europe",
-      "headline": "Theresa May tells Burnham to 'accept Brexit and move on' after EU rejoin talk",
-      "dek": "The former prime minister told the BBC that reopening talks with the EU would mean years of fresh negotiations, and urged Andy Burnham to accept the referendum result and move on.",
-      "date": "November 22, 2026",
-      "source": "BBC",
-      "source_url": "https://www.bbc.co.uk/news/articles/cvj6l8y3x1x4o",
-      "related": [
-        "misty-eyed-burnham-gambles-on-closer-ties-with-eu-as-he",
-        "eu-uk-reset-deal",
-        "thousands-protest-across-europe-demanding-better-wages-and"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg/1280px-Official_portrait_of_Baroness_May_of_Maidenhead_crop_2.jpg",
-      "imageCaption": "Former prime minister Theresa May, now Baroness May of Maidenhead. Photo: Wikimedia Commons (CC BY 3.0)",
-      "reviewed": true,
-      "words": 252
-    },
-    {
       "slug": "washington-governor-condemns-ice-arrests-at-seattle-airport",
       "sections": [
         "us"
@@ -3685,53 +3525,12 @@ window.WWN_DEFAULT_CONTENT = {
       "related": [
         "video-of-ice-detaining-father-and-daughter-while-boarding",
         "florida-mechanic-found-guilty-of-murdering-british-woman",
-        "democrats-document-preservation",
         "white-house-removes-cyber-security-chief-after-series-of"
       ],
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Sea-Tac_Airport_International_Terminal_%28South_Satellite%29_aerial_view%2C_2016.jpg/1280px-Sea-Tac_Airport_International_Terminal_%28South_Satellite%29_aerial_view%2C_2016.jpg",
       "imageCaption": "Seattle-Tacoma International Airport, where the arrests took place on Saturday. Photo: Wikimedia Commons (CC BY-SA 4.0)",
       "reviewed": true,
       "words": 631
-    },
-    {
-      "slug": "eleven-killed-as-mexican-forces-capture-cartel-boss-el-chapo-isidro",
-      "sections": [
-        "world"
-      ],
-      "section": "world",
-      "headline": "El Chapo Isidro captured: Mexican forces seize FBI most-wanted cartel boss, 11 killed in Sinaloa",
-      "dek": "Seven alleged cartel gunmen and four soldiers died in the overnight operation in Sinaloa, and Fausto Isidro Meza Flores was flown to Mexico City after his arrest.",
-      "date": "November 22, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/22/eleven-killed-in-burst-of-violence-during-mexican-cartel-leaders-capture",
-      "related": [
-        "mexican-special-forces-arrest-drug-kingpin-chapo-isidro",
-        "iran-attacks-us-bases-in-bahrain-as-its-tankers-get-ready",
-        "anc-fights-to-keep-control-of-south-africa-s-key-cities"
-      ],
-      "image": "https://images.pexels.com/photos/18273586/pexels-photo-18273586.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "imageCaption": "Illustrative photo: Uniformed police officers walk down a narrow cobblestone street. Photo: Pexels",
-      "reviewed": true,
-      "words": 237
-    },
-    {
-      "slug": "verstappen-wins-las-vegas-grand-prix-as-ferraris-collide",
-      "sections": [
-        "sport"
-      ],
-      "section": "sport",
-      "headline": "Verstappen wins extraordinary Las Vegas Grand Prix as Ferraris collide",
-      "dek": "Max Verstappen won in Las Vegas for the third time in four years after a 50-lap race full of lead changes, while Ferrari teammates Lewis Hamilton and Charles Leclerc collided.",
-      "date": "November 22, 2026",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/sports/formula1/verstappen-wins-las-vegas-third-time-four-years-2026-11-22/",
-      "related": [
-        "nations-league-draw"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2025_Japan_GP_-_Red_Bull_-_Max_Verstappen_-_Race.jpg/1280px-2025_Japan_GP_-_Red_Bull_-_Max_Verstappen_-_Race.jpg",
-      "imageCaption": "Max Verstappen racing for Red Bull at the 2025 Japanese Grand Prix. Photo: Wikimedia Commons (CC BY-SA 4.0)",
-      "reviewed": true,
-      "words": 218
     },
     {
       "slug": "china-asean-countries-struggle-over-south-china-sea-code-of",
@@ -4263,236 +4062,6 @@ window.WWN_DEFAULT_CONTENT = {
       "words": 884
     },
     {
-      "slug": "youth-protests-sweep-europe",
-      "sections": [
-        "europe",
-        "world"
-      ],
-      "section": "europe",
-      "headline": "Youth-led protests sweep Europe over wages, schools and military spending",
-      "dek": "Tens of thousands of young people marched in more than 25 countries on Friday, calling for more money for schools and public services and less for the military.",
-      "date": "November 20, 2026",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/student-protests-held-across-europe-with-demands-school-funding-climate-2026-11-20/",
-      "related": [
-        "anthropic-shares-fall-after-ipo",
-        "eu-rwanda-return-hub"
-      ],
-      "image": "https://images.pexels.com/photos/10204174/pexels-photo-10204174.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      "imageCaption": "Illustrative photo: A diverse group of protesters hold signs in a city street rally demanding change. Photo: Yelena from Pexels / Pexels",
-      "reviewed": true,
-      "words": 217
-    },
-    {
-      "slug": "anthropic-shares-fall-after-ipo",
-      "sections": [
-        "business-finance",
-        "world"
-      ],
-      "section": "business-finance",
-      "headline": "Anthropic shares fall after blockbuster opening as wider tech sell-off continues",
-      "dek": "The AI firm’s shares dropped more than 12% on Friday, a day after a record $81bn debut that ended 17% higher.",
-      "date": "November 20, 2026",
-      "source": "BBC",
-      "source_url": "https://www.bbc.com/news/articles/c6808ym10vzgo",
-      "related": [],
-      "image": "https://images.pexels.com/photos/534216/pexels-photo-534216.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      "imageCaption": "Illustrative photo: A stock market screen showing numbers and data. Photo: Pixabay / Pexels",
-      "reviewed": true,
-      "words": 296
-    },
-    {
-      "slug": "eu-rwanda-return-hub",
-      "sections": [
-        "europe",
-        "world"
-      ],
-      "section": "europe",
-      "headline": "Five EU countries plan Rwanda ‘return hub’ for rejected asylum seekers",
-      "dek": "Austria, Denmark, Germany, Greece and the Netherlands want to send people with no right to stay in Europe to a center in Rwanda, drawing criticism from rights groups.",
-      "date": "November 20, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/11/17/why-are-five-eu-countries-reviving-plans-to-deport-migrants-to-rwanda",
-      "related": [
-        "youth-protests-sweep-europe",
-        "anthropic-shares-fall-after-ipo"
-      ],
-      "image": "https://images.pexels.com/photos/31466702/pexels-photo-31466702.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
-      "imageCaption": "Illustrative photo: Aerial view of Kigali's modern skyline. Photo: Faustin NKURUNZIZA / Pexels",
-      "reviewed": true,
-      "words": 297
-    },
-    {
-      "slug": "russia-ukraine-missile-attack",
-      "sections": [
-        "war-conflict",
-        "world"
-      ],
-      "section": "war-conflict",
-      "headline": "Russia launches one of the largest missile attacks of the war on Ukraine",
-      "dek": "At least nine people were killed and 28 injured as Russia fired more than 110 missiles and around 400 drones at Ukraine overnight, hours after Trump said a ‘tired’ Putin was ready for a deal.",
-      "date": "November 20, 2026",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/11/20/europe/russia-ukraine-putin-trump-intl-hnk",
-      "related": [
-        "eu-uk-reset-deal",
-        "shenzhen-aftermath-europe-pushback",
-        "gaza-yellow-line-raid"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Kyiv_skyline_%2815688086793%29.jpg/1280px-Kyiv_skyline_%2815688086793%29.jpg",
-      "imageCaption": "The Kyiv skyline across the Dnipro river at dawn. Photo: Wikimedia Commons (CC BY-SA 2.0)",
-      "reviewed": true,
-      "words": 297
-    },
-    {
-      "slug": "eu-uk-reset-deal",
-      "sections": [
-        "europe",
-        "politics",
-        "business-finance"
-      ],
-      "section": "europe",
-      "headline": "EU-UK reset deal agreed: what the Brexit reset means for trade, travel and youth mobility",
-      "dek": "Trade checks scrapped, carbon markets linked and 100,000 young people to get the chance to live and work on either side of the Channel, but university fees are still unresolved.",
-      "date": "November 20, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/20/eu-and-uk-seal-reset-deal",
-      "related": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/European_Parliament_-_Hemicycle.jpg/1280px-European_Parliament_-_Hemicycle.jpg",
-      "imageCaption": "The European Parliament hemicycle in Brussels. Photo: Wikimedia Commons (CC BY-SA 3.0)",
-      "reviewed": true,
-      "words": 285
-    },
-    {
-      "slug": "shenzhen-aftermath-europe-pushback",
-      "sections": [
-        "world",
-        "politics"
-      ],
-      "section": "world",
-      "headline": "After Shenzhen, Europe pushes back, and Moscow rules out NATO-style guarantees for Ukraine",
-      "dek": "Russia rejected the idea of Article 5-style security guarantees a day after the US team claimed Moscow was ‘comfortable’ with them, as Kyiv’s allies in Berlin pledged €70 billion for next year.",
-      "date": "November 20, 2026",
-      "source": "The Times",
-      "source_url": "https://www.thetimes.com/world/asia/article/trump-putin-ukraine-russia-coalition-of-willing-btlls0fhr",
-      "related": [
-        "russia-ukraine-missile-attack",
-        "eu-uk-reset-deal",
-        "icj-myanmar-genocide-ruling"
-      ],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Skyline_of_Shenzhen_from_Hong_Kong.jpg/1280px-Skyline_of_Shenzhen_from_Hong_Kong.jpg",
-      "imageCaption": "The Shenzhen skyline, seen from across the border in Hong Kong. Photo: Wikimedia Commons (CC BY-SA 4.0)",
-      "reviewed": true,
-      "words": 288
-    },
-    {
-      "slug": "democrats-document-preservation",
-      "sections": [
-        "us",
-        "politics"
-      ],
-      "section": "us",
-      "headline": "Democrats warn Trump administration over alleged destruction of records before they take Congress",
-      "dek": "Preservation letters went to the Justice Department, FBI and Homeland Security on Friday, as the incoming majority says it fears evidence for future investigations is being deleted.",
-      "date": "November 20, 2026",
-      "source": "CNN",
-      "source_url": "https://www.cnn.com/2026/11/20/politics/democrats-trump-administration-documents-destruction",
-      "related": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Capitol_at_Dusk_2.jpg/1280px-Capitol_at_Dusk_2.jpg",
-      "imageCaption": "The United States Capitol in Washington at dusk. Photo: Wikimedia Commons (CC BY-SA 3.0)",
-      "reviewed": true,
-      "words": 253
-    },
-    {
-      "slug": "wall-street-selloff",
-      "sections": [
-        "business-finance"
-      ],
-      "section": "business-finance",
-      "headline": "Wall Street tumbles as Dow drops 1,100 points in AI-led sell-off",
-      "dek": "The S&P 500 fell for a sixth straight session, its longest losing streak in two and a half years, even as Anthropic’s record IPO soared on its debut.",
-      "date": "November 20, 2026",
-      "source": "Associated Press",
-      "source_url": "https://www.manilatimes.net/2026/11/20/business/foreign-business/wall-street-tumbles-to-its-longest-losing-streak-since-2024-as-the-dow-drops-1100-points/2474698",
-      "related": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wall_Street_-_New_York_Stock_Exchange.jpg/1280px-Wall_Street_-_New_York_Stock_Exchange.jpg",
-      "imageCaption": "The New York Stock Exchange on Wall Street. Photo: Wikimedia Commons (CC BY-SA 3.0)",
-      "reviewed": true,
-      "words": 225
-    },
-    {
-      "slug": "nations-league-draw",
-      "sections": [
-        "sport"
-      ],
-      "section": "sport",
-      "headline": "Nations League draw: Spain face France, England take on Norway in quarter-finals",
-      "dek": "World champions Spain meet France in a World Cup semi-final rematch, while England’s reward for topping their group is a two-legged tie with Norway in March.",
-      "date": "November 20, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/sports/2026/11/20/nations-league-knockouts-spain-france-england-norway-quarterfinals",
-      "related": [],
-      "image": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1200&q=80",
-      "imageCaption": "A football stadium under lights during a match. Illustrative photo. Photo: Unsplash",
-      "reviewed": true,
-      "words": 220
-    },
-    {
-      "slug": "raye-grammy-nominations",
-      "sections": [
-        "culture"
-      ],
-      "section": "culture",
-      "headline": "RAYE leads Grammy nominations with 11, tying Beyoncé’s record",
-      "dek": "The British singer tops the field for the 69th Grammy Awards, with her album ‘This Music May Contain Hope’ and single ‘Where Is My Husband!’ both up for the top prizes.",
-      "date": "November 20, 2026",
-      "source": "Associated Press",
-      "source_url": "https://cnalifestyle.channelnewsasia.com/entertainment/grammy-nominations-2027-raye-rosalia-olivia-rodrigo-591851",
-      "related": [],
-      "image": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=80",
-      "imageCaption": "A singer performs on stage. Illustrative photo. Photo: Unsplash",
-      "reviewed": true,
-      "words": 190
-    },
-    {
-      "slug": "gaza-yellow-line-raid",
-      "sections": [
-        "war-conflict",
-        "world"
-      ],
-      "section": "war-conflict",
-      "headline": "Israel ends first major Gaza ground raid across the ceasefire line since the truce",
-      "dek": "Tanks crossed the Yellow Line to demolish a Hamas tunnel in central Gaza, displacing thousands, the biggest Israeli ground operation since the October 2025 ceasefire began.",
-      "date": "November 19, 2026",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/world/middle-east/israel-says-it-concludes-gaza-tank-raid-2026-11-19/",
-      "related": [
-        "russia-ukraine-missile-attack",
-        "icj-myanmar-genocide-ruling"
-      ],
-      "image": "https://images.pexels.com/photos/34454411/pexels-photo-34454411.jpeg?auto=compress&cs=tinysrgb&w=1200",
-      "imageCaption": "Illustrative photo: Gaza City under dark clouds. Photo: Mohamed Zarandah / Pexels",
-      "reviewed": true,
-      "words": 254
-    },
-    {
-      "slug": "icj-myanmar-genocide-ruling",
-      "sections": [
-        "world"
-      ],
-      "section": "world",
-      "headline": "World court rules Myanmar committed genocide against the Rohingya",
-      "dek": "In a historic first, the International Court of Justice held a state responsible for genocide, ordering Myanmar to pay reparations to the Rohingya.",
-      "date": "November 19, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/11/19/what-the-icj-ruling-means-for-the-rohingya",
-      "related": [],
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Friedenspalast_Den_Haag.jpg/1280px-Friedenspalast_Den_Haag.jpg",
-      "imageCaption": "The Peace Palace in The Hague, home of the International Court of Justice. Photo: Wikimedia Commons (CC BY-SA 3.0)",
-      "reviewed": true,
-      "words": 257
-    },
-    {
       "slug": "bank-of-england-raises-rates",
       "sections": [
         "business-finance"
@@ -4513,45 +4082,6 @@ window.WWN_DEFAULT_CONTENT = {
       "words": 744
     },
     {
-      "slug": "democrats-win-congress-midterms",
-      "sections": [
-        "us",
-        "politics"
-      ],
-      "section": "us",
-      "headline": "Democrats seal 56-44 Senate majority as final midterm race is called",
-      "dek": "Mary Peltola's win in Alaska completes a sweeping Democratic victory in the US midterms, control of both chambers of Congress, and a divided government for Trump's final two years.",
-      "date": "November 19, 2026",
-      "source": "Nikkei Asia",
-      "source_url": "https://asia.nikkei.com/politics/u.s.-midterm-elections/us-midterms-democrats-seal-56-44-senate-majority-with-alaska-win",
-      "related": [],
-      "image": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=1600&q=80",
-      "imageCaption": "A parliament chamber in session. Illustrative photo. Photo: Unsplash",
-      "reviewed": true,
-      "words": 188
-    },
-    {
-      "slug": "denmark-greenland-security-deal",
-      "sections": [
-        "europe",
-        "world"
-      ],
-      "section": "europe",
-      "headline": "Denmark approves US-Greenland security deal, easing Arctic tensions",
-      "dek": "All 109 lawmakers present voted in favor of the agreement, which lets the US build two bases in Greenland while keeping the island under Danish sovereignty.",
-      "date": "November 19, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/news/2026/11/19/denmark-parliament-approves-security-deal-with-greenland-and-us",
-      "related": [
-        "trump-xi-putin-shenzhen-summit",
-        "eu-ukraine-loan-45-billion"
-      ],
-      "image": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80",
-      "imageCaption": "Snow-covered mountains under a night sky. Illustrative photo. Photo: Unsplash",
-      "reviewed": true,
-      "words": 162
-    },
-    {
       "slug": "eu-ukraine-loan-45-billion",
       "sections": [
         "europe",
@@ -4570,27 +4100,6 @@ window.WWN_DEFAULT_CONTENT = {
       "words": 874
     },
     {
-      "slug": "gaza-ceasefire-collapse-warning",
-      "sections": [
-        "war-conflict",
-        "world"
-      ],
-      "section": "war-conflict",
-      "headline": "Gaza ceasefire at risk of collapse, Board of Peace warns UN Security Council",
-      "dek": "The body overseeing the US-brokered truce says the gap between what was agreed and what is happening on the ground is now the main threat to the deal.",
-      "date": "November 18, 2026",
-      "source": "Al Jazeera",
-      "source_url": "https://www.aljazeera.com/amp/news/2026/11/18/board-of-peace-warns-gaza-ceasefire-faces-imminent-collapse-without-action",
-      "related": [
-        "russia-ukraine-missile-attack",
-        "trump-xi-putin-shenzhen-summit"
-      ],
-      "image": "https://images.unsplash.com/photo-1547234935-80c7145ec969?auto=format&fit=crop&w=1600&q=80",
-      "imageCaption": "Desert landscape in the Middle East. Illustrative photo. Photo: Unsplash",
-      "reviewed": true,
-      "words": 218
-    },
-    {
       "slug": "japan-beats-brazil-3-2",
       "sections": [
         "sport"
@@ -4606,24 +4115,6 @@ window.WWN_DEFAULT_CONTENT = {
       "imageCaption": "A football stadium under lights. Illustrative photo. Photo: Unsplash",
       "reviewed": true,
       "words": 839
-    },
-    {
-      "slug": "trump-xi-putin-shenzhen-summit",
-      "sections": [
-        "world",
-        "war-conflict"
-      ],
-      "section": "world",
-      "headline": "Trump, Xi and Putin hold historic trilateral talks, but no breakthrough on Ukraine",
-      "dek": "The leaders of the three biggest nuclear powers met in Shenzhen for the first time, agreeing a joint declaration on the UN, nuclear weapons and oil, while the war in Ukraine went on.",
-      "date": "November 19, 2026",
-      "source": "The Times",
-      "source_url": "https://www.thetimes.com/world/asia/article/trump-xi-putin-summit-shenzhen-latest-news-ddskr7pcx",
-      "related": [],
-      "image": "https://images.unsplash.com/photo-1444723121867-7a241cacace9?auto=format&fit=crop&w=1600&q=80",
-      "imageCaption": "A modern city skyline at dusk. Illustrative photo. Photo: Unsplash",
-      "reviewed": true,
-      "words": 178
     },
     {
       "slug": "uk-inflation-3-6-percent",
@@ -4644,23 +4135,6 @@ window.WWN_DEFAULT_CONTENT = {
       "imageCaption": "A food market. Illustrative photo. Photo: Unsplash",
       "reviewed": true,
       "words": 816
-    },
-    {
-      "slug": "van-gogh-record-190-million",
-      "sections": [
-        "culture"
-      ],
-      "section": "culture",
-      "headline": "Van Gogh sells for record $190.4 million at Sotheby's",
-      "dek": "“Châtaigniers en fleurs”, unseen in public for more than 50 years, became the fourth most expensive painting ever sold at auction, a day after a dispute over its Nazi-era sale was settled.",
-      "date": "November 19, 2026",
-      "source": "Reuters",
-      "source_url": "https://www.reuters.com/lifestyle/van-goghs-chataigniers-en-fleurs-sells-auction-record-1904-million-2026-11-19/",
-      "related": [],
-      "image": "https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=1600&q=80",
-      "imageCaption": "An abstract painting. Illustrative photo. Photo: Unsplash",
-      "reviewed": true,
-      "words": 180
     }
   ],
   "justIn": [
