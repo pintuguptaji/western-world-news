@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys"
+    "heroSlug": "morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january"
   },
   "breaking": {
-    "text": "Is Aldi open today? Bank holiday Monday December 28 supermarket hours, Aldi, Tesco and Sainsbury's open 8am to 8pm",
-    "link": "articles/is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys.html"
+    "text": "Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13",
+    "link": "articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html"
   },
   "articles": [
+    {
+      "slug": "morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13",
+      "dek": "Twelve Morrisons Daily shops close in January 2027, starting with Pant and Perton on January 13. Morrisons has not published a list, here are the 12 named shops and dates from Post Office letters, plus four more closing in May.",
+      "date": "December 30, 2026",
+      "source": "ShopAppy",
+      "source_url": "https://shopappy.com/retail/supermarkets-grocers/morrisons-daily-36-store-closures",
+      "related": [],
+      "image": "https://images.pexels.com/photos/4199397/pexels-photo-4199397.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A shopper pushes a trolley full of groceries through a supermarket aisle. Twelve Morrisons Daily convenience shops are closing in January 2027, with the first two going on January 13. Photo: Jack Sparrow / Pexels",
+      "reviewed": true,
+      "words": 925
+    },
     {
       "slug": "is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys",
       "sections": [
@@ -4139,6 +4157,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 30, 12:44",
+      "text": "Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13",
+      "link": "articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html"
+    },
+    {
       "time": "Dec 28, 09:27",
       "text": "Is Aldi open today? Bank holiday Monday December 28 supermarket hours, Aldi, Tesco and Sainsbury's open 8am to 8pm",
       "link": "articles/is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys.html"
@@ -4182,11 +4205,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 23, 16:44",
       "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
       "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
-    },
-    {
-      "time": "Dec 23, 12:45",
-      "text": "Trump Accounts: how to claim the $1,000 for a baby born in 2025 or 2026, and check if two SpaceX shares already landed",
-      "link": "articles/trump-accounts-how-to-claim-1000-for-baby-born-2025-2026-check-spacex-shares.html"
     }
   ],
   "liveUpdates": [
