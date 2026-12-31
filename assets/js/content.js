@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january"
+    "heroSlug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension"
   },
   "breaking": {
-    "text": "Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13",
-    "link": "articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html"
+    "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
+    "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
   },
   "articles": [
+    {
+      "slug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
+      "dek": "Universal Credit, PIP, State Pension and other DWP benefits due on Friday January 1 are being paid today, Thursday December 31. In Scotland most payments due January 4 also arrive today, but Universal Credit there stays on January 4.",
+      "date": "December 31, 2026",
+      "source": "Thetford & Brandon Times",
+      "source_url": "https://www.thetfordandbrandontimes.co.uk/news/26850954.people-urged-check-benefit-payment-dates-amid-dwp-change/",
+      "body": [
+        "Millions of people who were expecting a benefit or State Pension payment on New Year's Day should check their bank account today. The Department for Work and Pensions (DWP) has confirmed that payments due on Friday January 1, 2027 are being paid a day early, on Thursday December 31, because January 1 is a bank holiday across the UK.",
+        "The change covers Universal Credit and the other main DWP benefits, including the State Pension, Pension Credit, Personal Independence Payment (PIP), Carer's Allowance, Attendance Allowance, Disability Living Allowance (DLA), Employment and Support Allowance (ESA), Jobseeker's Allowance (JSA) and Maternity Allowance. If your normal payment date is January 1, the money should land today instead, you do not need to apply or contact anyone to get it early.",
+        "Payments due on Tuesday 29, Wednesday 30 or Thursday December 31 are not affected and should arrive on their normal dates, as those are ordinary working days. The early payment only applies to people whose scheduled date falls on the bank holiday itself, so if your money was never due on January 1, nothing about your payment has changed.",
+        "Scotland has one extra date to watch. Monday January 4 is a substitute bank holiday there, and most DWP payments due that day, including PIP and the State Pension, are also being paid today, December 31. Universal Credit is the exception: Scottish claimants whose Universal Credit is due on January 4 will still be paid on January 4, so they should not expect that money early. In England and Wales, January 4 is a normal working day and payments due then arrive as usual.",
+        "[[IMAGE: https://images.pexels.com/photos/5699385/pexels-photo-5699385.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A customer takes cash from an ATM. DWP benefits due on January 1 are being paid today, December 31, because of the New Year bank holiday. Photo: RODNAE Productions / Pexels]]",
+        "The move follows the DWP's usual rule for bank holidays and weekends: a payment that falls on a day when banks are closed is normally made on the working day before, so people are not left waiting over the break. The same rule shifted Christmas payments earlier this month, when Universal Credit due on 25 or December 28 was paid on December 24 and other benefits due on those dates were paid on December 23.",
+        "One warning matters for January budgeting. An early payment is not extra money, it is the same payment arriving sooner, and the next one still comes on its usual date. That means today's money may have to stretch further than normal: a Universal Credit payment brought forward from January 1 still has to last until the February payment, and a four-weekly PIP or State Pension payment paid today will not be followed by another until late January. With [[LINK: morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january | 12 Morrisons Daily shops closing in January]] and energy bills rising, it is worth planning the longer gap now rather than treating today's payment as a bonus.",
+        "How often you are paid depends on the benefit. Universal Credit is normally paid once a month, the State Pension, Pension Credit, PIP, Attendance Allowance and DLA are generally paid every four weeks, and ESA and JSA usually come every two weeks. Whatever your cycle, the early payment does not reset it, your following payment date stays where it always was.",
+        "Child Benefit is separate. It is run by HM Revenue and Customs rather than the DWP and follows its own bank holiday arrangements, so do not assume a Child Benefit payment due around New Year moves on the same day as a DWP payment. Check the HMRC timetable for your own date if you receive both.",
+        "If your money has not arrived today and you were due to be paid on January 1, first check your usual payment date, Universal Credit claimants can see their next payment date and amount in their online account. The DWP advises anyone who does not get a payment on the day it is scheduled to contact the office that pays their benefit. Normal payment schedules resume after the bank holiday, and the next change most claimants will notice is in April, when [[LINK: benefit-increases-2027-universal-credit-pip-state-pension-rates-april | benefit and State Pension rates rise for 2027]], our full guide lists the new Universal Credit, PIP and State Pension amounts.",
+        "Sources: Department for Work and Pensions New Year payment timetable, reported by The Independent (December 29, 2026) and the Thetford & Brandon Times (December 29, 2026); DWP guidance that payments due between December 24 20January 26 and 4 2027 may be made earlier."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/6874053/pexels-photo-6874053.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An older woman looks at her smartphone at home. DWP benefits and State Pension payments due on January 1 are being paid today, December 31, because of the New Year bank holiday. Photo: Teona Swift / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january",
       "sections": [
@@ -6862,6 +6892,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 31, 08:38",
+      "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
+      "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
+    },
+    {
       "time": "Dec 30, 12:44",
       "text": "Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13",
       "link": "articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html"
@@ -6905,11 +6940,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 23, 20:43",
       "text": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
       "link": "articles/canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills.html"
-    },
-    {
-      "time": "Dec 23, 16:44",
-      "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
-      "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
     }
   ],
   "liveUpdates": [

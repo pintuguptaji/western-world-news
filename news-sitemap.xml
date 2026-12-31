@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html</loc>
     <news:news>
       <news:publication>
@@ -10,17 +21,6 @@
       </news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
       <news:title>Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/is-aldi-open-today-bank-holiday-monday-28-december-supermarket-hours-tesco-sainsburys.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28</news:publication_date>
-      <news:title>Is Aldi open today? Bank holiday Monday December 28 supermarket hours, Aldi, Tesco and Sainsbury&#x27;s open 8am to 8pm</news:title>
     </news:news>
   </url>
 </urlset>

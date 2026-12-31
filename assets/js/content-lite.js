@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january"
+    "heroSlug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension"
   },
   "breaking": {
-    "text": "Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13",
-    "link": "articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html"
+    "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
+    "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
   },
   "articles": [
+    {
+      "slug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
+      "dek": "Universal Credit, PIP, State Pension and other DWP benefits due on Friday January 1 are being paid today, Thursday December 31. In Scotland most payments due January 4 also arrive today, but Universal Credit there stays on January 4.",
+      "date": "December 31, 2026",
+      "source": "Thetford & Brandon Times",
+      "source_url": "https://www.thetfordandbrandontimes.co.uk/news/26850954.people-urged-check-benefit-payment-dates-amid-dwp-change/",
+      "related": [],
+      "image": "https://images.pexels.com/photos/6874053/pexels-photo-6874053.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An older woman looks at her smartphone at home. DWP benefits and State Pension payments due on January 1 are being paid today, December 31, because of the New Year bank holiday. Photo: Teona Swift / Pexels",
+      "reviewed": true,
+      "words": 754
+    },
     {
       "slug": "morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january",
       "sections": [
@@ -4157,6 +4175,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 31, 08:38",
+      "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
+      "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
+    },
+    {
       "time": "Dec 30, 12:44",
       "text": "Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13",
       "link": "articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html"
@@ -4200,11 +4223,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 23, 20:43",
       "text": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
       "link": "articles/canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills.html"
-    },
-    {
-      "time": "Dec 23, 16:44",
-      "text": "Benefit increases 2027: Universal Credit, PIP and state pension rates from April, full list",
-      "link": "articles/benefit-increases-2027-universal-credit-pip-state-pension-rates-april.html"
     }
   ],
   "liveUpdates": [
