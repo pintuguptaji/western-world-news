@@ -9,13 +9,44 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension"
+    "heroSlug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today"
   },
   "breaking": {
-    "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
-    "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
+    "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
+    "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
   },
   "articles": [
+    {
+      "slug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
+      "dek": "Ofgem's energy price cap rises 26% on January 1, 2027, taking a typical Direct Debit bill from £1,723 to £2,166 a year. Households on standard variable tariffs without a working smart meter should send a meter reading today, December 31, and millions in England also qualify for a £100 payment from January 4.",
+      "date": "December 31, 2026",
+      "source": "Ofgem",
+      "source_url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+      "body": [
+        "Energy bills for around 20 million households rise sharply tomorrow. Ofgem's energy price cap goes up by 26% on Friday January 1, 2027 and stays at the new level until March 31, taking the annualised bill for a typical household paying by Direct Debit for gas and electricity from £1,723 to £2,166, a difference of £443 over a full year at that level.",
+        "The rise hits households on standard variable tariffs, which is what you are on if you have never switched supplier or your fixed deal has ended. Around 10 million households on fixed tariffs will not be affected while their fixed deal remains in place, Ofgem says. The cap covers England, Scotland and Wales; it does not apply in Northern Ireland, which has its own arrangements.",
+        "The £2,166 figure is not a maximum bill. The cap limits the unit rates and standing charges suppliers can charge on default tariffs, so what you actually pay depends on how much energy you use, where you live and how you pay. On Ofgem's Great Britain averages for Direct Debit customers, the electricity unit rate rises from 26.32p to 32.69p per kWh and the gas unit rate from 7.97p to 10.96p per kWh. Standing charges barely move, at about 54.77p a day for electricity and 29.65p a day for gas, so almost all of the increase comes from the price of each unit you use.",
+        "Ofgem blames the continued conflict in the Middle East for pushing up international gas prices, and says gas wholesale prices have roughly tripled since the conflict began. That is why gas bills in the new cap rise by 33% while electricity bills rise by 19%: gas is still used to generate part of Britain's electricity, but a growing share comes from renewables, which softens the increase. Neil Kenward, Ofgem's Director General for Markets, said the regulator knows \"this price increase will be a worry for many households as winter approaches\" and urged anyone struggling to contact their supplier, which must offer support.",
+        "[[IMAGE: https://images.pexels.com/photos/12644994/pexels-photo-12644994.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A hand adjusts a radiator thermostat at home. Gas bills rise by 33% under the new price cap from January 1, while electricity bills rise by 19%. Photo: BOOM Photography / Pexels]]",
+        "One job is worth doing today if it applies to you. If you are on a standard variable tariff and do not have a working smart meter, take gas and electricity meter readings today, December 31, or tomorrow, January 1, and send them to your supplier through its app, website or phone line. That way December's energy is billed at the old, lower rates instead of being estimated at January's higher prices. Keep a dated photo of each meter.",
+        "You do not need to do this if your smart meter is sending readings automatically, if you are on a fixed tariff, or if you prepay. One check is still worthwhile: if your latest bill shows \"estimated\" readings, or an \"E\" next to them, your smart meter may have stopped sending readings, in which case you should read the meter yourself and tell your supplier. If your fixed deal ends around now and you move onto a variable tariff, send a reading on the day it ends.",
+        "Most big suppliers accept readings taken around the change for a few days afterwards, British Gas allows up to 14 days, E.ON Next five days either side, and ScottishPower until January 5, but OVO customers are advised to send theirs by today, December 31. Every 100 kWh of December gas billed at January's average price costs about £2.99 more, and every 100 kWh of electricity about £6.37 more. If you miss the window, send a reading anyway.",
+        "There is some help alongside the rise. In England, the government's one-off £100 Household Energy Payment goes to households whose sole or main home is in council tax bands A to D on January 4, 2027, around 20 million households, about 80% of homes in England, according to GOV.UK. Payments start on January 4, most are expected by March 31, and Direct Debit council tax payers should receive it automatically, showing on bank statements as \"GOV ENERGY PAYMENT\". If your council does not have your bank details by March 1, the £100 can be paid as a credit on your council tax account instead. It comes in the same week as [[LINK: dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension | DWP benefits due on January 1 being paid early today]], so check both your bank account and your council tax band.",
+        "If the higher rates will leave you struggling, Ofgem says suppliers must identify customers who need help early, make support easy to access and keep repayment plans affordable, so contact your supplier rather than quietly falling behind. The regulator also suggests checking whether a fixed tariff's predictability suits you, and notes that moving from paying on receipt of bill to Direct Debit would save the average customer about £160 over a year. For households on benefits, [[LINK: benefit-increases-2027-universal-credit-pip-state-pension-rates-april | Universal Credit, PIP and State Pension rates rise again in April]], our guide lists the new amounts.",
+        "The new cap runs from January 1 to March 31, 2027, covering the coldest part of winter, and Ofgem updates it every three months to reflect the underlying costs of supplying energy. What happens in April will depend largely on wholesale gas prices in the weeks ahead. For now: send a meter reading today if you need one, check the £100 payment, and talk to your supplier early if the new rates are unaffordable.",
+        "Sources: Ofgem, \"Energy price cap to rise by 26% from January 2027\" (November 25, 2026), including unit rates and standing charges; GOV.UK, \"Household Energy Payment 2027: factsheet for households\"; Prepared Britain meter-reading guide updated December 31, 2026, sourced to Ofgem, Citizens Advice, GOV.UK and suppliers' own pages."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/34558045/pexels-photo-34558045/free-photo-of-man-adjusting-thermostat-in-modern-home-interior.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A man adjusts the thermostat at home. Ofgem's energy price cap rises 26% on January 1, 2027, taking a typical bill from £1,723 to £2,166 a year. Photo: HONG SON / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension",
       "sections": [
@@ -6892,6 +6923,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 31, 12:44",
+      "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
+      "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
+    },
+    {
       "time": "Dec 31, 08:38",
       "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
       "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
@@ -6935,11 +6971,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 24, 04:46",
       "text": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
       "link": "articles/morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap.html"
-    },
-    {
-      "time": "Dec 23, 20:43",
-      "text": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
-      "link": "articles/canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills.html"
     }
   ],
   "liveUpdates": [

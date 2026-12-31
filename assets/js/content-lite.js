@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension"
+    "heroSlug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today"
   },
   "breaking": {
-    "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
-    "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
+    "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
+    "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
   },
   "articles": [
+    {
+      "slug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
+      "dek": "Ofgem's energy price cap rises 26% on January 1, 2027, taking a typical Direct Debit bill from £1,723 to £2,166 a year. Households on standard variable tariffs without a working smart meter should send a meter reading today, December 31, and millions in England also qualify for a £100 payment from January 4.",
+      "date": "December 31, 2026",
+      "source": "Ofgem",
+      "source_url": "https://www.ofgem.gov.uk/press-release/energy-price-cap-rise-26-january-2027",
+      "related": [],
+      "image": "https://images.pexels.com/photos/34558045/pexels-photo-34558045/free-photo-of-man-adjusting-thermostat-in-modern-home-interior.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A man adjusts the thermostat at home. Ofgem's energy price cap rises 26% on January 1, 2027, taking a typical bill from £1,723 to £2,166 a year. Photo: HONG SON / Pexels",
+      "reviewed": true,
+      "words": 967
+    },
     {
       "slug": "dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension",
       "sections": [
@@ -4175,6 +4193,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 31, 12:44",
+      "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
+      "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
+    },
+    {
       "time": "Dec 31, 08:38",
       "text": "DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates",
       "link": "articles/dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension.html"
@@ -4218,11 +4241,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 24, 04:46",
       "text": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
       "link": "articles/morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap.html"
-    },
-    {
-      "time": "Dec 23, 20:43",
-      "text": "Canada banks cyberattack warning: keep 72 hours of cash in small bills, some branches run short of $5, $10 and $20 notes",
-      "link": "articles/canada-banks-cyberattack-warning-keep-72-hours-cash-small-bills.html"
     }
   ],
   "liveUpdates": [
