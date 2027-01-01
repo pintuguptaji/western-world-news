@@ -9,13 +9,45 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet"
+    "heroSlug": "100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically"
   },
   "breaking": {
-    "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
-    "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
+    "text": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
+    "link": "articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html"
   },
   "articles": [
+    {
+      "slug": "100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
+      "dek": "Payments start Monday for about 20 million households in England. Direct Debit payers should get the £100 automatically; everyone else must give their council bank details by March 1 or take it as council tax credit.",
+      "date": "January 1, 2027",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+      "body": [
+        "Millions of households in England will start receiving a one-off £100 payment towards their energy bills from Monday, January 4, days after the energy price cap jumped by 26%. The government's Household Energy Payment goes to homes in council tax bands A to D, and for most people who pay council tax by Direct Debit there is nothing to apply for, the money should arrive automatically.",
+        "GOV.UK says the payment covers about 20 million households, roughly 80% of homes in England. The test is simple: your sole or main home must be in council tax band A, B, C or D on January 4, 2027. It is your council, not your energy supplier, that pays it, and the payment should show on bank statements as 'GOV ENERGY PAYMENT'.",
+        "[[IMAGE: https://images.pexels.com/photos/34558045/pexels-photo-34558045/free-photo-of-man-adjusting-thermostat-in-modern-home-interior.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A man adjusts the thermostat at home. The £100 payment arrives days after the price cap rose 26% on January 1, taking a typical bill from £1,723 to £2,166 a year. Photo: HONG SON / Pexels]]",
+        "The timing is deliberate. That cap rose on January 1, taking a typical dual-fuel bill paid by Direct Debit from £1,723 to £2,166 a year if the new rates lasted a full year, see [[LINK: energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today | our guide to the 26% price cap increase]]. The £100 will not cover that rise, but it is meant to take some of the sting out of the first winter bills under the new rates.",
+        "Who gets it automatically? If your council already holds verified bank details because you pay council tax by Direct Debit, and it confirms you are eligible, GOV.UK says you should receive the £100 straight into that bank account. There is one payment per eligible household: where two people are jointly liable for the council tax, the council pays one of them, and the household decides how to share it.",
+        "Who must act? Households that do not pay by Direct Debit should have had a letter from their council in December explaining how to provide bank details, and every eligible band A to D household is also due a letter in January saying how it will receive the payment. If your council has not received your bank details by March 1, 2027, it should normally put the £100 on your council tax account as a credit instead, taken off your bill, or reclaimable if you ask. Households that would rather not share bank details get the credit route as well.",
+        "Not seeing the money on Monday morning does not mean you have missed out. Councils have been asked to pay as quickly as possible, but each sets its own timetable, the vast majority of payments are expected by March 31, 2027, and the scheme does not close until May 31, 2027. GOV.UK does not promise a payment date for any individual household, so the January letter from your council is the one to watch.",
+        "Some households that pay no council tax are still included. The payment covers people whose bill is reduced to zero through local council tax support, student-only households in bands A to D, eligible households on the disabled band reduction scheme, and certain exempt homes, including those occupied only by under-18s or by people assessed as having a severe mental impairment. The Ministry of Defense is funding equivalent support for military personnel in exempt accommodation. Second homes and businesses do not qualify, and in a house of multiple occupation where the landlord is liable for the council tax, nobody at the property receives the main payment.",
+        "If your home is in bands E to H, there is no main payment, but councils share a separate £100 million Discretionary Fund for households facing hardship who miss out on the core scheme, including larger families in higher bands and tenants in shared houses. Councils have been asked to publish their discretionary fund details, including who can apply, by February 12, 2027, and each council sets its own rules, so help is not guaranteed.",
+        "The £100 is not taxable, does not need to be reported to HMRC, and is paid on top of other support rather than replacing it. That matters for pensioners and benefit claimants already counting January payments, see [[LINK: dwp-payments-benefits-due-1-january-paid-today-31-december-universal-credit-pip-state-pension | when DWP benefits and the State Pension due on January 1 were paid]] and [[LINK: benefit-increases-2027-universal-credit-pip-state-pension-rates-april | the benefit increases coming in April 2027]].",
+        "Wales and Scotland run their own £100 schemes with different rules. In Wales, households in bands A to D get £100 from January, and households receiving Council Tax Reduction or a disabled band reduction qualify whatever their band. In Scotland the support is an automatic £100 credit on council tax accounts for bands A to D, plus bands E to H households receiving Council Tax Reduction.",
+        "This weekend, the useful checks are quick ones: find your latest council tax bill and confirm your band, make sure your council has the right details if you have moved recently, eligibility depends on where you live on January 4, and look for the December letter if you do not pay by Direct Debit. And be wary of unexpected messages asking for bank details: GOV.UK advises against giving out private information or clicking links if you are unsure a message is genuine. If nothing arrives and you believe your household qualifies, contact your council directly.",
+        "Sources: GOV.UK Household Energy Payment factsheet for households and £100 Household Energy Payment factsheet; Dadsnet guide to the January 2027 payment, published January 1, 2027."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/12644994/pexels-photo-12644994.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A hand adjusts a radiator thermostat at home. The one-off £100 Household Energy Payment starts reaching council tax band A to D households in England from January 4, 2027. Photo: BOOM Photography / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet",
       "sections": [
@@ -6953,6 +6985,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Jan 01, 12:43",
+      "text": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
+      "link": "articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html"
+    },
+    {
       "time": "Dec 31, 16:43",
       "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
       "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
@@ -6996,11 +7033,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 26, 08:46",
       "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
       "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
-    },
-    {
-      "time": "Dec 24, 14:20",
-      "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
-      "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
     }
   ],
   "liveUpdates": [

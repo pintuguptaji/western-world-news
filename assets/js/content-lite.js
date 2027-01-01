@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet"
+    "heroSlug": "100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically"
   },
   "breaking": {
-    "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
-    "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
+    "text": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
+    "link": "articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html"
   },
   "articles": [
+    {
+      "slug": "100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically",
+      "sections": [
+        "business-finance",
+        "europe"
+      ],
+      "section": "business-finance",
+      "headline": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
+      "dek": "Payments start Monday for about 20 million households in England. Direct Debit payers should get the £100 automatically; everyone else must give their council bank details by March 1 or take it as council tax credit.",
+      "date": "January 1, 2027",
+      "source": "GOV.UK",
+      "source_url": "https://www.gov.uk/government/publications/household-energy-payment-2027-factsheet-for-households/household-energy-payment-2027-factsheet-for-households",
+      "related": [],
+      "image": "https://images.pexels.com/photos/12644994/pexels-photo-12644994.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A hand adjusts a radiator thermostat at home. The one-off £100 Household Energy Payment starts reaching council tax band A to D households in England from January 4, 2027. Photo: BOOM Photography / Pexels",
+      "reviewed": true,
+      "words": 914
+    },
     {
       "slug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet",
       "sections": [
@@ -4211,6 +4229,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Jan 01, 12:43",
+      "text": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
+      "link": "articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html"
+    },
+    {
       "time": "Dec 31, 16:43",
       "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
       "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
@@ -4254,11 +4277,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 26, 08:46",
       "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
       "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
-    },
-    {
-      "time": "Dec 24, 14:20",
-      "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
-      "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
     }
   ],
   "liveUpdates": [

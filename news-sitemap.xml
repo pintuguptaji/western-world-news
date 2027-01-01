@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html</loc>
     <news:news>
       <news:publication>
