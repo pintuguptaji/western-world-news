@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today"
+    "heroSlug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet"
   },
   "breaking": {
-    "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
-    "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
+    "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
+    "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
   },
   "articles": [
+    {
+      "slug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet",
+      "sections": [
+        "war-conflict",
+        "business-finance"
+      ],
+      "section": "war-conflict",
+      "headline": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
+      "dek": "Brent crude rose 5.83% to $89.24 on the last trading day of 2026 after reports that President Trump met his national security team at Mar-a-Lago to weigh renewed major strikes on Iran. Officials say no final decision has been made, while Iran says 13 tankers have hit mines near the Strait of Hormuz in two days.",
+      "date": "December 31, 2026",
+      "source": "Reuters via Channel News Asia",
+      "source_url": "https://www.channelnewsasia.com/business/oil-prices-up-over-5-after-report-us-weighing-new-iran-strikes-6744011",
+      "body": [
+        "Oil prices jumped more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is seriously weighing a fresh round of major military strikes on Iran. Brent crude, the international benchmark that helps set petrol and diesel prices in Britain and Europe, rose $4.92, or 5.83%, to $89.24 a barrel by 14:27 GMT, while US West Texas Intermediate crude rose $4.25, or 5.57%, to $80.61, Reuters reported.",
+        "The rise followed reports in The New York Times and Axios that Trump met his national security team at Mar-a-Lago on Wednesday evening to discuss resuming major combat operations against Tehran. The Times, citing US and Israeli officials, said he has yet to make a final call, although the Pentagon has options ready; the scale and timing were unclear, and Trump has considered strikes and pulled back several times this year. No strikes have been announced.",
+        "Officials in Washington have grown frustrated over Iranian attacks on shipping in the Strait of Hormuz and Tehran's silence on talks to end the 10-month conflict, the reports said. Reuters reported on December 27 that Vice President JD Vance had proposed direct US-Iran talks earlier in December; Tehran had yet to respond and was demanding an end to hostilities, the lifting of the US naval blockade and the removal of sanctions on its oil exports. As recently as December 22, Trump said he and Israeli Prime Minister Gadi Eisenkot had \"no immediate plans\" for further military action against Iran.",
+        "[[IMAGE: https://images.pexels.com/photos/3812750/pexels-photo-3812750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: A woman fills up her car at a petrol station. Oil prices jumped over 5% on December 31 after reports that President Trump is weighing new strikes on Iran, a move that could feed through to fuel prices if it is sustained. Photo: Andrea Piacquadio / Pexels]]",
+        "The Strait of Hormuz is why markets react so sharply. The waterway carried about one-fifth of global oil supply before the war, and Iranian forces have largely blocked it to Gulf tanker traffic since US and Israeli strikes last February. On Thursday, Iran's military said seven oil tankers struck naval mines near the strait overnight and caught fire, bringing the total it says hit mines over two days to 13. Those claims, from Iranian state media, have not been independently verified; they follow similar claims this month, including [[LINK: strait-of-hormuz-news-iran-says-four-oil-tankers-are-on-fire-as-brent-jumps-to-88-dollars | Iran saying four tankers were on fire in the strait earlier in December]].",
+        "Saudi Arabia also came under fire. Authorities briefly issued a danger alert on Thursday after Yemen's Houthis urged people to evacuate Al Majdoul Tower in Riyadh, then said about 10 minutes later that the danger had passed. The Saudi-led coalition said it destroyed a ballistic missile launched by the Iran-aligned group that targeted a commercial tower in the capital, and an explosion was heard in Riyadh early on Thursday, an AFP journalist reported. The Houthis also claimed intensifying attacks on energy facilities in Najran and Jazan and on an Aramco pumping station east of Yanbu, Saudi Arabia's key Red Sea oil export hub.",
+        "Iran's response was defiant. Foreign Minister Abbas Araghchi said on Thursday: \"Our powerful armed forces are loaded and locked to confront any new aggression.\" President Masoud Pezeshkian said on X that Iran's security is \"non-negotiable\" and that disruption in the strait \"serves no one\".",
+        "For households, the question is what this means at the pump. Thursday's move came in thin holiday trading, which analysts say exaggerates swings. \"Any key geopolitical headlines can quickly move the prices upwards,\" said June Goh of Sparta Commodities in Singapore, warning fresh US strikes could bring stronger Iranian retaliation against the ship-to-ship transfers keeping some oil flowing through Hormuz. Ole Hansen of Saxo Bank said 2027 is likely to start with \"a great deal of geopolitical uncertainty that will potentially underpin prices.\" A one-day spike does not by itself change pump prices, but a sustained rise in Brent would feed into petrol, diesel and heating costs, on top of the [[LINK: energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today | 26% rise in Britain's energy price cap taking effect on January 1]].",
+        "Thursday capped an extraordinary year for oil. Brent is up 46% in 2026 and US crude about 40%, both on track for their biggest annual gains since 2021. Prices soared from about $72 a barrel to more than $122 at their peak after the war began in late February, Al Jazeera reported. Even a figure that would normally push prices down was brushed aside: US crude stocks rose by 5 million barrels to 428.3 million in the week ended December 25, the Energy Information Administration said, against the 2.1 million-barrel draw analysts polled by Reuters had expected.",
+        "What happens next depends on a decision Trump has not yet made. Options are prepared, the reports say, but strikes are neither ordered nor scheduled. Markets are closed on January 1, so the next test comes when trading resumes. The deliberations also come days after the US struck a military facility in Cuba, [[LINK: donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision | the latest escalation in that standoff]]. For now, Thursday's jump is a warning light rather than a bill: it shows how little room there is in the oil market if the Iran conflict flares again in the first days of 2027.",
+        "Sources: Reuters via Channel News Asia, Al Jazeera and Gulf News live coverage, all December 31, 2026, reporting The New York Times and Axios. Iranian and Houthi claims are attributed as reported and not independently verified."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/33333666/pexels-photo-33333666/free-photo-of-massive-oil-tanker-sailing-on-open-sea.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An oil tanker at sea. Oil prices jumped over 5% on December 31, 2026 after reports that President Trump is weighing new strikes on Iran, while Iran said tankers had hit mines near the Strait of Hormuz. Photo: Eyüpcan Timur / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today",
       "sections": [
@@ -6923,6 +6953,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 31, 16:43",
+      "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
+      "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
+    },
+    {
       "time": "Dec 31, 12:44",
       "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
       "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
@@ -6966,11 +7001,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 24, 14:20",
       "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
       "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
-    },
-    {
-      "time": "Dec 24, 04:46",
-      "text": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
-      "link": "articles/morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap.html"
     }
   ],
   "liveUpdates": [

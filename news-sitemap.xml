@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html</loc>
     <news:news>
       <news:publication>

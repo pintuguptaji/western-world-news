@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today"
+    "heroSlug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet"
   },
   "breaking": {
-    "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
-    "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
+    "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
+    "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
   },
   "articles": [
+    {
+      "slug": "trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet",
+      "sections": [
+        "war-conflict",
+        "business-finance"
+      ],
+      "section": "war-conflict",
+      "headline": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
+      "dek": "Brent crude rose 5.83% to $89.24 on the last trading day of 2026 after reports that President Trump met his national security team at Mar-a-Lago to weigh renewed major strikes on Iran. Officials say no final decision has been made, while Iran says 13 tankers have hit mines near the Strait of Hormuz in two days.",
+      "date": "December 31, 2026",
+      "source": "Reuters via Channel News Asia",
+      "source_url": "https://www.channelnewsasia.com/business/oil-prices-up-over-5-after-report-us-weighing-new-iran-strikes-6744011",
+      "related": [],
+      "image": "https://images.pexels.com/photos/33333666/pexels-photo-33333666/free-photo-of-massive-oil-tanker-sailing-on-open-sea.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An oil tanker at sea. Oil prices jumped over 5% on December 31, 2026 after reports that President Trump is weighing new strikes on Iran, while Iran said tankers had hit mines near the Strait of Hormuz. Photo: Eyüpcan Timur / Pexels",
+      "reviewed": true,
+      "words": 907
+    },
     {
       "slug": "energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today",
       "sections": [
@@ -4193,6 +4211,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Dec 31, 16:43",
+      "text": "Trump weighs new Iran strikes as oil prices jump over 5% to $89, no decision yet, officials say",
+      "link": "articles/trump-weighs-new-iran-strikes-oil-prices-jump-over-5-percent-brent-89-no-decision-yet.html"
+    },
+    {
       "time": "Dec 31, 12:44",
       "text": "Energy price cap rises 26% tomorrow, January 1: typical bill £1,723 to £2,166, send a meter reading today",
       "link": "articles/energy-price-cap-rises-26-percent-1-january-2027-typical-bill-2166-meter-reading-today.html"
@@ -4236,11 +4259,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 24, 14:20",
       "text": "Costco tariff refunds: $489 million back, 13 items cheaper, full list from ribeye and ground beef to Kirkland coffee and toilet paper",
       "link": "articles/costco-tariff-refunds-489-million-13-items-cheaper-ribeye-ground-beef-kirkland-coffee.html"
-    },
-    {
-      "time": "Dec 24, 04:46",
-      "text": "Morrisons, Tesco and Asda car park rules now in force: 5 minutes to decide, 10-minute grace period and £20 cap for honest mistakes",
-      "link": "articles/morrisons-tesco-asda-car-park-rules-now-in-force-grace-period-20-cap.html"
     }
   ],
   "liveUpdates": [
