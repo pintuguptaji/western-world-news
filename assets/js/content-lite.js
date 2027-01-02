@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning"
+    "heroSlug": "jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated"
   },
   "breaking": {
-    "text": "Iran news: US and Israel launch joint strikes on Iran, Trump warns energy will be \"obliterated\" if Tehran hits Gulf oil",
-    "link": "articles/iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning.html"
+    "text": "JetBlue plane crash-landing at Fort Lauderdale: flight lands with nose gear up, 5 passengers taken to hospital",
+    "link": "articles/jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated.html"
   },
   "articles": [
+    {
+      "slug": "jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated",
+      "sections": [
+        "us",
+        "world"
+      ],
+      "section": "us",
+      "headline": "JetBlue plane crash-landing at Fort Lauderdale: flight lands with nose gear up, 5 passengers taken to hospital",
+      "dek": "All 141 people aboard escaped down emergency slides after the JetBlue Airbus A320 from Cartagena landed on its nose at Fort Lauderdale on Friday. Remarkably, it is the same aircraft that made a televised emergency landing in Los Angeles in 2005.",
+      "date": "January 2, 2027",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale?cid=external-feeds_iluminar_meta",
+      "related": [],
+      "image": "https://images.pexels.com/photos/32306159/pexels-photo-32306159.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A passenger plane landing at an airport. A JetBlue Airbus A320 carrying 141 people landed with its nose gear up at Fort Lauderdale-Hollywood International Airport on Friday, January 1, 2027, and five passengers were taken to hospital. Photo: Tristan / Pexels",
+      "reviewed": true,
+      "words": 864
+    },
     {
       "slug": "iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning",
       "sections": [
@@ -4265,6 +4283,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Jan 02, 08:43",
+      "text": "JetBlue plane crash-landing at Fort Lauderdale: flight lands with nose gear up, 5 passengers taken to hospital",
+      "link": "articles/jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated.html"
+    },
+    {
       "time": "Jan 02, 05:21",
       "text": "Iran news: US and Israel launch joint strikes on Iran, Trump warns energy will be \"obliterated\" if Tehran hits Gulf oil",
       "link": "articles/iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning.html"
@@ -4308,11 +4331,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 27, 17:55",
       "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
       "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
-    },
-    {
-      "time": "Dec 27, 11:06",
-      "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
-      "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
     }
   ],
   "liveUpdates": [

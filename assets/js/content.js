@@ -9,13 +9,43 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning"
+    "heroSlug": "jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated"
   },
   "breaking": {
-    "text": "Iran news: US and Israel launch joint strikes on Iran, Trump warns energy will be \"obliterated\" if Tehran hits Gulf oil",
-    "link": "articles/iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning.html"
+    "text": "JetBlue plane crash-landing at Fort Lauderdale: flight lands with nose gear up, 5 passengers taken to hospital",
+    "link": "articles/jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated.html"
   },
   "articles": [
+    {
+      "slug": "jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated",
+      "sections": [
+        "us",
+        "world"
+      ],
+      "section": "us",
+      "headline": "JetBlue plane crash-landing at Fort Lauderdale: flight lands with nose gear up, 5 passengers taken to hospital",
+      "dek": "All 141 people aboard escaped down emergency slides after the JetBlue Airbus A320 from Cartagena landed on its nose at Fort Lauderdale on Friday. Remarkably, it is the same aircraft that made a televised emergency landing in Los Angeles in 2005.",
+      "date": "January 2, 2027",
+      "source": "CNN",
+      "source_url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale?cid=external-feeds_iluminar_meta",
+      "body": [
+        "A JetBlue passenger jet landed on its nose at Fort Lauderdale-Hollywood International Airport in Florida on Friday after its front landing gear failed to come down, forcing all 141 people aboard to escape down emergency slides. Five passengers were taken to hospital, the airline said, and the airport temporarily halted flights at one of America's busiest travel hubs.",
+        "The Airbus A320 had flown in from Cartagena, Colombia, with 135 passengers and six crew members aboard. As it approached Fort Lauderdale shortly before 5pm local time, the crew reported a problem with the landing gear. \"We have a hydraulic issue. Our landing gear is not coming out,\" the pilot told the control tower, according to a recording of air traffic control radio calls captured by LiveATC.net and reported by CNN. JetBlue later described the fault as a \"mechanical issue with the nose landing gear\".",
+        "The Federal Aviation Administration (FAA) said the aircraft landed at around 4:50pm with \"its nose gear up\". Video of the landing shows the jet touching down on its rear wheels, slowing, then tipping forward until its nose scraped along the runway in a shower of sparks. The aircraft slid partially off the runway before coming to a stop, the FAA said, largely intact despite the damage to its nose.",
+        "[[IMAGE: https://images.pexels.com/photos/6544058/pexels-photo-6544058.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1 | Illustrative photo: Travellers move through an airport terminal under departure boards. Fort Lauderdale-Hollywood International Airport temporarily halted flights after the JetBlue emergency landing on Friday, and more than 200 flights were delayed. Photo: Angelyn Sanjorjo / Pexels]]",
+        "Emergency doors opened and inflatable slides deployed, and passengers and crew slid to the tarmac as fire crews surrounded the aircraft and sprayed its nose. Those who were unhurt were taken by bus to the terminal, the Broward County Sheriff's Office said. JetBlue said five passengers were taken to hospital but did not disclose the extent of their injuries; Broward Health Medical Center told CNN it received four patients, all in stable condition. No deaths were reported.",
+        "For those on board, the minutes before touchdown were frightening. Cristina Mendoza, a passenger on the flight, told CNN affiliate WSVN she felt \"absolute terror\" when the pilot announced the emergency landing, and tried to text her parents and husband to say she loved them before the connection failed. \"I'm just so grateful to be alive and I get to go home,\" she said afterwards.",
+        "\"Safety is our #1 priority,\" JetBlue said in a statement. \"We have activated our care team and our focus is on supporting the customers and crewmembers involved.\" The airline has not yet explained what caused the gear to fail, and CNN said it had asked JetBlue about the aircraft's history, for a reason that quickly became clear once the plane's identity was confirmed.",
+        "The jet is the same aircraft, nicknamed Canyon Blue, that made a famous televised emergency landing in Los Angeles in 2005. On that occasion, JetBlue Flight 292, flying from Burbank to New York, could not retract its nose gear, which was jammed at an angle. The pilots circled Southern California for hours burning off fuel while passengers watched live television coverage of their own emergency, then landed at Los Angeles International Airport with the sideways nose wheels shredding in sparks. Nobody was hurt. The National Transportation Safety Board (NTSB) later blamed fatigue failure of parts designed to stop the gear spinning, the design of the brake control unit, and a lack of procedures to reset the system. The Airbus was manufactured in 2002, according to FAA records.",
+        "The disruption at Fort Lauderdale spread well beyond one runway. The airport was closed because of the incident, JetBlue asked the FAA for a ground stop on its flights into the airport on Friday night to manage arrivals, and more than 200 inbound and outbound flights were delayed on Friday, according to FlightAware. The runway where the plane skidded to a stop is expected to stay closed until January 8. Travellers through Florida this weekend should expect knock-on delays, at a time when winter weather is already threatening flights elsewhere in the United States, including [[LINK: noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia | a nor'easter bringing flight cancellation risks to New York, Boston and Philadelphia]].",
+        "The FAA said it will investigate, and the NTSB said it is \"gathering additional information to better understand the circumstances surrounding the event\". Investigators will want to know why the nose gear would not deploy on an aircraft whose gear had failed before, whether the hydraulic problem reported by the pilot was the cause or a symptom, and how the evacuation left five people needing hospital treatment. For now, the striking fact is the outcome: a full passenger jet came down on its nose at a major airport, and everyone aboard walked or slid away. The episode adds to a difficult start to the year for air travellers, days after [[LINK: norse-atlantic-airways-files-for-bankruptcy-and-cancels-all | Norse Atlantic Airways filed for bankruptcy and canceled all its future flights]].",
+        "Sources: CNN and Associated Press reporting, January 1-2 2027, including statements by JetBlue, the Federal Aviation Administration, the National Transportation Safety Board, the Broward County Sheriff's Office and Broward Health Medical Center. Injury details beyond the hospital figures above had not been disclosed at publication."
+      ],
+      "related": [],
+      "image": "https://images.pexels.com/photos/32306159/pexels-photo-32306159.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A passenger plane landing at an airport. A JetBlue Airbus A320 carrying 141 people landed with its nose gear up at Fort Lauderdale-Hollywood International Airport on Friday, January 1, 2027, and five passengers were taken to hospital. Photo: Tristan / Pexels",
+      "reviewed": true
+    },
     {
       "slug": "iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning",
       "sections": [
@@ -7049,6 +7079,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Jan 02, 08:43",
+      "text": "JetBlue plane crash-landing at Fort Lauderdale: flight lands with nose gear up, 5 passengers taken to hospital",
+      "link": "articles/jetblue-plane-crash-landing-fort-lauderdale-nose-gear-up-passengers-evacuated.html"
+    },
+    {
       "time": "Jan 02, 05:21",
       "text": "Iran news: US and Israel launch joint strikes on Iran, Trump warns energy will be \"obliterated\" if Tehran hits Gulf oil",
       "link": "articles/iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning.html"
@@ -7092,11 +7127,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 27, 17:55",
       "text": "Canadian benefit cheques 2027: full payment dates, Groceries benefit January 5, child benefit January 20, CPP and OAS January 27",
       "link": "articles/canadian-benefit-cheques-2027-payment-dates-groceries-benefit-january-5-child-benefit-cpp-oas-january-27.html"
-    },
-    {
-      "time": "Dec 27, 11:06",
-      "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
-      "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
     }
   ],
   "liveUpdates": [
