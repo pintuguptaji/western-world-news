@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically"
+    "heroSlug": "january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola"
   },
   "breaking": {
-    "text": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
-    "link": "articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html"
+    "text": "January Social Security payment schedule 2027: payments on 13, January 20 and 27, 3.6% COLA, average check up $75",
+    "link": "articles/january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola.html"
   },
   "articles": [
+    {
+      "slug": "january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola",
+      "sections": [
+        "business-finance",
+        "us"
+      ],
+      "section": "business-finance",
+      "headline": "January Social Security payment schedule 2027: payments on 13, January 20 and 27, 3.6% COLA, average check up $75",
+      "dek": "The first Social Security payments with the 3.6% cost-of-living increase land on three Wednesdays this month. SSI recipients, though, will see no payment dated in January at all, theirs already arrived on December 31.",
+      "date": "January 2, 2027",
+      "source": "Social Security Administration",
+      "source_url": "https://www.ssa.gov/cola/factsheets/2027.html",
+      "related": [],
+      "image": "https://images.pexels.com/photos/6874053/pexels-photo-6874053.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: An older woman looks at her smartphone at home. January 2027 Social Security payments, the first with the 3.6% cost-of-living increase, land on 13, January 20 and 27 depending on birth date. Photo: Teona Swift / Pexels",
+      "reviewed": true,
+      "words": 802
+    },
     {
       "slug": "100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically",
       "sections": [
@@ -4229,6 +4247,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Jan 02, 00:43",
+      "text": "January Social Security payment schedule 2027: payments on 13, January 20 and 27, 3.6% COLA, average check up $75",
+      "link": "articles/january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola.html"
+    },
+    {
       "time": "Jan 01, 12:43",
       "text": "£100 energy payment from January 4: council tax bands A to D qualify, who gets it automatically and who must act by March 1",
       "link": "articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html"
@@ -4272,11 +4295,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 26, 12:43",
       "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
       "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
-    },
-    {
-      "time": "Dec 26, 08:46",
-      "text": "Russian missiles hit Kyiv an hour after Christmas ceasefire ends, one killed, 13 wounded, water cut across capital",
-      "link": "articles/russian-missiles-hit-kyiv-christmas-ceasefire-ends-one-killed-13-wounded-water-cut.html"
     }
   ],
   "liveUpdates": [

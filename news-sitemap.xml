@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://westernworldnews.com/articles/january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Western World News</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02</news:publication_date>
+      <news:title>January Social Security payment schedule 2027: payments on 13, January 20 and 27, 3.6% COLA, average check up $75</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://westernworldnews.com/articles/100-energy-payment-4-january-2027-council-tax-bands-a-to-d-who-gets-it-automatically.html</loc>
     <news:news>
       <news:publication>
@@ -43,17 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-31</news:publication_date>
       <news:title>DWP payments: benefits due January 1 are paid today, December 31, Universal Credit, PIP and State Pension dates</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://westernworldnews.com/articles/morrisons-daily-closures-january-2027-12-shops-closing-full-list-dates-13-january.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Western World News</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>Morrisons Daily closures January 2027: 12 shops closing, full list and dates from January 13</news:title>
     </news:news>
   </url>
 </urlset>
