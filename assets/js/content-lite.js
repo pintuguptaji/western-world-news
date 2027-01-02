@@ -9,13 +9,31 @@ window.WWN_DEFAULT_CONTENT = {
   "settings": {
     "siteName": "Western World News",
     "tagline": "Western and European news, live: politics, war, business and culture.",
-    "heroSlug": "january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola"
+    "heroSlug": "iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning"
   },
   "breaking": {
-    "text": "January Social Security payment schedule 2027: payments on 13, January 20 and 27, 3.6% COLA, average check up $75",
-    "link": "articles/january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola.html"
+    "text": "Iran news: US and Israel launch joint strikes on Iran, Trump warns energy will be \"obliterated\" if Tehran hits Gulf oil",
+    "link": "articles/iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning.html"
   },
   "articles": [
+    {
+      "slug": "iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning",
+      "sections": [
+        "war-conflict",
+        "business-finance"
+      ],
+      "section": "war-conflict",
+      "headline": "Iran news: US and Israel launch joint strikes on Iran, Trump warns energy will be \"obliterated\" if Tehran hits Gulf oil",
+      "dek": "Explosions rocked Tehran overnight as the United States and Israel resumed major strikes after months of quiet, and Iran fired missiles toward Israel in reply. Trump says the bombing is not finished \"by a long shot\", and warns Iran's energy will be \"obliterated\" if it attacks Gulf oil.",
+      "date": "January 2, 2027",
+      "source": "Reuters via Channel News Asia",
+      "source_url": "https://www.channelnewsasia.com/world/us-israel-new-military-strikes-against-iran-6746186",
+      "related": [],
+      "image": "https://images.pexels.com/photos/3812750/pexels-photo-3812750.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1",
+      "imageCaption": "Illustrative photo: A woman fills up her car at a petrol station. US and Israeli strikes on Iran resumed overnight on January 2, 2027, with President Trump warning Iran's energy infrastructure will be \"obliterated\" if Tehran attacks regional energy, a threat that could feed through to fuel prices. Photo: Andrea Piacquadio / Pexels",
+      "reviewed": true,
+      "words": 939
+    },
     {
       "slug": "january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola",
       "sections": [
@@ -4247,6 +4265,11 @@ window.WWN_DEFAULT_CONTENT = {
   ],
   "justIn": [
     {
+      "time": "Jan 02, 05:21",
+      "text": "Iran news: US and Israel launch joint strikes on Iran, Trump warns energy will be \"obliterated\" if Tehran hits Gulf oil",
+      "link": "articles/iran-news-us-israel-launch-joint-strikes-iran-trump-obliterated-energy-warning.html"
+    },
+    {
       "time": "Jan 02, 00:43",
       "text": "January Social Security payment schedule 2027: payments on 13, January 20 and 27, 3.6% COLA, average check up $75",
       "link": "articles/january-social-security-payment-schedule-2027-payment-dates-13-20-27-january-cola.html"
@@ -4290,11 +4313,6 @@ window.WWN_DEFAULT_CONTENT = {
       "time": "Dec 27, 11:06",
       "text": "Nor'easter bomb cyclone Sunday night into Monday: flights canceled risk, flood watches for 63 million, New York, Boston and Philadelphia warning",
       "link": "articles/noreaster-bomb-cyclone-sunday-night-monday-flights-canceled-flood-watch-new-york-boston-philadelphia.html"
-    },
-    {
-      "time": "Dec 26, 12:43",
-      "text": "Donald Trump Cuba: US warship spotted 7.5 miles off Cuba as Trump decides in \"next couple of weeks\" on military action",
-      "link": "articles/donald-trump-cuba-us-warship-spotted-7-5-miles-off-cuba-military-action-decision.html"
     }
   ],
   "liveUpdates": [
